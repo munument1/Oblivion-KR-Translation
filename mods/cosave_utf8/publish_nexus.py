@@ -77,7 +77,7 @@ def main():
         "version": VERSION, "file_category": "optional",
         "primary_mod_manager_download": False, "allow_mod_manager_download": True,
         "show_requirements_pop_up": False, "update_mod_version": False,
-        "description": "한글 파일명의 .obse 생성·읽기·백업 이름 변경·삭제 교정. xOBSE 22.15, obCJK 20261104 UTF8 및 xOBSE_CJKFix 환경에서 게임 완전 재시작 후 재로드와 보조 데이터 복원을 검증했습니다. MO2에서 별도 모드로 설치하세요. 과거 누락 데이터는 복구되지 않습니다. 생성형 AI로 제작한 비공식 교정입니다. 소스 https://github.com/munument1/Oblivion-KR-Translation/tree/main/mods/cosave_utf8",
+        "description": "한글 파일명 .obse 교정. xOBSE 22.15·obCJK UTF8용. MO2 별도 설치. 재시작 후 검증 완료. AI 사용. 소스·설명은 ZIP 참조.",
     })
     assert result["name"] == NAME and result["file_category"] == "optional"
     verified = api(f"mod-files/{result['id']}")
