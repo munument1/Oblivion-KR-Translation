@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import time
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 from xml.sax.saxutils import escape
 import zipfile
 
@@ -24,8 +25,11 @@ def api(path, body=None):
                  "Content-Type": "application/json",
                  "User-Agent": "Oblivion-KR-Translation"},
     )
-    with urlopen(request, timeout=60) as response:
-        return json.load(response)["data"]
+    try:
+        with urlopen(request, timeout=60) as response:
+            return json.load(response)["data"]
+    except HTTPError as error:
+        raise RuntimeError(f"Nexus {path} returned {error.code}: {error.read().decode()}") from None
 
 
 def main():
