@@ -45,7 +45,12 @@ def main():
     matches = [file for file in files if file["name"] == NAME and file["is_active"]]
     # A rerun must inspect the existing upload instead of creating a duplicate.
     if matches:
-        raise RuntimeError(f"File already exists. Inspect Nexus file {matches[0]['id']} before publishing again.")
+        verified = api("games/oblivion/mod-file-versions/1000047452")
+        assert len(matches) == 1 and verified["version"] == VERSION
+        assert str(verified["file"]["id"]) == str(matches[0]["id"])
+        assert verified["category"] == "optional"
+        print(json.dumps({"verified_existing": verified}, ensure_ascii=False))
+        return
 
     upload = api("uploads/multipart", {"filename": ARCHIVE.name,
                                       "size_bytes": str(ARCHIVE.stat().st_size)})
@@ -80,8 +85,8 @@ def main():
         "description": "한글 파일명 .obse 교정. xOBSE 22.15·obCJK UTF8용. MO2 별도 설치. 재시작 후 검증 완료. AI 사용. 소스·설명은 ZIP 참조.",
     })
     assert result["name"] == NAME and result["file_category"] == "optional"
-    verified = api(f"mod-files/{result['id']}")
-    assert verified["name"] == NAME
+    verified = api(f"games/oblivion/mod-file-versions/{result['game_scoped_id']}")
+    assert verified["name"] == NAME and verified["version"] == VERSION
     print(json.dumps({"file_id": result["id"], "game_scoped_id": result["game_scoped_id"],
                       "version": VERSION, "sha256": digest}))
 
