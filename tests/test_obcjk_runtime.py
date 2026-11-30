@@ -11,7 +11,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 from build_obcjk_release import default_ini
-from obcjk_runtime import BUNDLE, VERIFIED_SHA256, bundle_manifest, install_runtime
+from obcjk_runtime import BUNDLE, VERIFIED_SHA256, COSAVE_SHA256, bundle_manifest, install_runtime
 from package_obcjk_installer import package
 
 
@@ -31,6 +31,8 @@ class ObCJKRuntimeTests(unittest.TestCase):
             target = Path(folder) / report['file']
             self.assertEqual(target.read_bytes(), (BUNDLE / 'obCJK.dll').read_bytes())
             self.assertEqual(hashlib.sha256(target.read_bytes()).hexdigest(), VERIFIED_SHA256)
+            cosave = target.with_name('xOBSE_CosaveUtf8.dll')
+            self.assertEqual(hashlib.sha256(cosave.read_bytes()).hexdigest(), COSAVE_SHA256)
             target.write_bytes(b'existing runtime')
             with self.assertRaises(FileExistsError):
                 install_runtime(folder)
@@ -46,6 +48,16 @@ class ObCJKRuntimeTests(unittest.TestCase):
                 install_runtime(root / 'output', bundle)
             self.assertFalse((root / 'output').exists())
 
+    def test_modified_cosave_is_rejected_before_output_creation(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            bundle = root / 'bundle'
+            shutil.copytree(BUNDLE, bundle)
+            (bundle / 'xOBSE_CosaveUtf8.dll').write_bytes(b'wrong DLL')
+            with self.assertRaisesRegex(ValueError, 'checksum mismatch'):
+                install_runtime(root / 'output', bundle)
+            self.assertFalse((root / 'output').exists())
+
     def test_installer_package_preserves_runtime_provenance_and_source(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -57,7 +69,7 @@ class ObCJKRuntimeTests(unittest.TestCase):
             with ZipFile(output) as archive:
                 manifest = json.loads(archive.read('obcjk_runtime/manifest.json'))
                 self.assertEqual(manifest['sha256'], VERIFIED_SHA256)
-                self.assertIn('obcjk_runtime/source_changes/obCJK_XOBSEStringUtf8.h', archive.namelist())
+                self.assertFalse(any('/source_changes/' in name for name in archive.namelist()))
                 self.assertIn('obcjk_runtime/NOTICE_KO.txt', archive.namelist())
                 self.assertFalse(any(Path(name).suffix in {'.esm', '.esp', '.dll'}
                                      for name in archive.namelist()))

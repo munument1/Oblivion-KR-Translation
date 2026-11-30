@@ -23,8 +23,6 @@ def package(exe, output, version):
              (BUNDLE / 'manifest.json', 'font_sources.json')]
     files += [(RUNTIME_BUNDLE / 'manifest.json', 'obcjk_runtime/manifest.json'),
               (RUNTIME_BUNDLE / 'NOTICE_KO.txt', 'obcjk_runtime/NOTICE_KO.txt')]
-    files += [(p, 'obcjk_runtime/source_changes/' + p.name)
-              for p in sorted((RUNTIME_BUNDLE / 'source_changes').iterdir()) if p.is_file()]
     files += [(p, 'licenses/' + p.name) for p in sorted((BUNDLE / 'licenses').iterdir()) if p.is_file()]
     for p, _ in files:
         if not p.is_file():

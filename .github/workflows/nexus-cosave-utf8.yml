@@ -20,9 +20,35 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download cosave-utf8-v0.1 --pattern 'xOBSE_CosaveUtf8_0.1.zip' --pattern 'xOBSE_CosaveUtf8_0.1.zip.sha256'
-          sha256sum --check xOBSE_CosaveUtf8_0.1.zip.sha256
-      - name: Publish optional file and verify Nexus response
+          gh release download cosave-utf8-v0.1.1 --pattern 'xOBSE_CosaveUtf8_0.1.1.zip' --pattern 'xOBSE_CosaveUtf8_0.1.1.zip.sha256'
+          sha256sum --check xOBSE_CosaveUtf8_0.1.1.zip.sha256
+          python - <<'PY'
+          from zipfile import ZipFile
+          with ZipFile('xOBSE_CosaveUtf8_0.1.1.zip') as z:
+              assert z.testzip() is None
+              assert set(z.namelist()) == {'OBSE/plugins/xOBSE_CosaveUtf8.dll', 'README_KO.txt'}
+          PY
+      - name: Replace optional download with runtime-only package
+        id: nexus
+        uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          file_id: '8491812'
+          mod_id: '433791753584'
+          filename: xOBSE_CosaveUtf8_0.1.1.zip
+          version: '0.1.1'
+          display_name: xOBSE Korean Filename Co-save Fix
+          description: '한글 파일명 .obse 교정. DLL과 설치 안내를 포함합니다. 소스는 GitHub에서 제공합니다. AI 사용.'
+          changelog: '배포 ZIP을 DLL과 설치 안내로 정리했습니다. 메인 설치기 v1.2.4에도 자동 통합됩니다. 한글 세이브의 게임 재시작 후 복원을 검증했습니다.'
+          category: optional
+          archive_existing_version: 'true'
+          primary_mod_manager_download: 'false'
+          allow_mod_manager_download: 'true'
+          update_mod_version: 'false'
+      - name: Verify published optional version
         env:
-          NEXUSMODS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
-        run: python mods/cosave_utf8/publish_nexus.py
+          KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+          VERSION_ID: ${{ steps.nexus.outputs.version_id }}
+        run: |
+          curl --fail-with-body --silent --show-error --header "apikey: $KEY" "https://api.nexusmods.com/v3/mod-file-versions/$VERSION_ID" |
+            jq -e '.data.version == "0.1.1" and (.data.file.id | tostring) == "8491812" and .data.category == "optional"'

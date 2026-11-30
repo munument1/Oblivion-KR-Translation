@@ -10,5 +10,14 @@
   "schema": 1,
   "upstream_author": "AophMiSaki",
   "upstream_url": "https://github.com/AophMiSaki/obCJK",
-  "upstream_commit": "0718caf4764d23b3f141e6ae2e7edb89b2edb385"
+  "upstream_commit": "0718caf4764d23b3f141e6ae2e7edb89b2edb385",
+  "cosave_utf8": {
+    "file": "OBSE/plugins/xOBSE_CosaveUtf8.dll",
+    "version": "0.1",
+    "sha256": "a2b679f680e6fb136660788eb53dca0459afa6f44990ec68d869f52e214d9369",
+    "tested_xobse": "22.15",
+    "tested_obcjk": "20261104",
+    "full_restart_reload_verified": true,
+    "source": "https://github.com/munument1/Oblivion-KR-Translation/tree/main/mods/cosave_utf8"
+  }
 }

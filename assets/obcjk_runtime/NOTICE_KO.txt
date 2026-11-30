@@ -52,4 +52,6 @@ DLL을 직접 덮어썼다면 원본 obCJK 배포 DLL로 복원하고 XOBSEStrin
 https://github.com/AophMiSaki/obCJK
 https://github.com/llde/xOBSE/blob/22.13/obse/obse/StringVar.cpp
 https://github.com/llde/xOBSE/blob/22.13/obse/obse/Commands_Menu.cpp
-수정 소스 및 시험 코드는 docs/source_changes에 포함했습니다.
+수정 소스와 시험 코드는 GitHub 저장소의 assets/obcjk_runtime/source_changes 및 mods/cosave_utf8에서 제공합니다.
+
+설치기 v1.2.4부터 xOBSE_CosaveUtf8.dll도 함께 배치합니다. 이 보조 저장 교정은 xOBSE 22.15·obCJK 20261104 UTF8 환경에서 한글 이름 .obse 생성과 게임 완전 재시작 후 복원을 확인했습니다. 위 임시 해결본의 기존 검증 범위와 별도로 기록한 결과입니다.

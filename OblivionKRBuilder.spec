@@ -1,4 +1,5 @@
 # OBCJK UTF-8 installer. Release builds do not include legacy translation inventories.
+from pathlib import Path
 tables = [
     'canonical_translation_v2.csv',
     'canonical_ui_supplement_v1.csv',
@@ -12,7 +13,9 @@ tables = [
 ]
 a = Analysis(['install_obcjk.py'], pathex=[], binaries=[],
     datas=[(name, '.') for name in tables] + [
-        ('assets', 'assets'), ('video_subtitles', 'video_subtitles')],
+        (str(path), str(path.parent)) for path in Path('assets').rglob('*')
+        if path.is_file() and 'source_changes' not in path.parts
+    ] + [('video_subtitles', 'video_subtitles')],
     hiddenimports=['build_vanilla_overlay', 'build_obcjk_release', 'build_obcjk_locations',
                    'build_gate_messages', 'diagnose_display',
                    'master_layout', 'build_script_messages', 'build_shrine_messages', 'build_video_subtitles', 'obcjk_runtime', 'winreg',
