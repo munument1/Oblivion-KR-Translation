@@ -1,0 +1,13 @@
+{
+  "tested": "2026-11-30",
+  "xobse": "22.15",
+  "obcjk": "20261104",
+  "codepage": "UTF8",
+  "sha256": "a2b679f680e6fb136660788eb53dca0459afa6f44990ec68d869f52e214d9369",
+  "unit_tests": "Patched CreateFileA/DeleteFileA/rename imports in a Win32 test process. Korean file creation, reading, backup rename, deletion passed.",
+  "in_game": "User saved slots 6 and 7 using the normal menu and loaded slot 7. ESS and 49933-byte OBSE files exist. OBSE chunk structures validated. Log shows successful read and restore of strings, arrays, globals. Game responds.",
+  "full_restart_reload_tested": true,
+  "initial_test_failure": "Premature IAT page protection restoration caused plugin load exception and crash. Fixed by completing all writes before reverse-order page protection restoration. Import patch regression test passes.",
+  "automated_qa": "Disabled. Automated save/load attempts crashed and are excluded from this package. Real-game verification used user menu actions.",
+  "restart_verification": "Fresh xOBSE 22.15 process loaded Korean-named slot 7. Co-save reads returned error=0. xOBSE restored strings, arrays and globals. User confirmed movement works. New slot 8 co-save write also returned error=0."
+}

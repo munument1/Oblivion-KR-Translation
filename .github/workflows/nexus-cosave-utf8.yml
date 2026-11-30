@@ -1,0 +1,28 @@
+name: Publish UTF8 co-save fix to Nexus
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-cosave-utf8
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download verified release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download cosave-utf8-v0.1 --pattern 'xOBSE_CosaveUtf8_0.1.zip' --pattern 'xOBSE_CosaveUtf8_0.1.zip.sha256'
+          sha256sum --check xOBSE_CosaveUtf8_0.1.zip.sha256
+      - name: Publish optional file and verify Nexus response
+        env:
+          NEXUSMODS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+        run: python mods/cosave_utf8/publish_nexus.py
