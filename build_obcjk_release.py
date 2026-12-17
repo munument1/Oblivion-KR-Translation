@@ -25,6 +25,7 @@ from build_script_messages import build as build_script_messages
 from build_shrine_messages import build as build_shrine_messages
 from build_gate_messages import build as build_gate_messages
 from obcjk_runtime import bundle_manifest as runtime_manifest, install_runtime
+import reviewed_dialogue
 
 ORIGINAL_FONT_SETTINGS = (
     '[Fonts]\n'
@@ -228,6 +229,17 @@ def build(args):
         copied_gate.replace(master)
         reports[MASTER]['gate_messages'] = gate_report
         reports[MASTER]['output_sha256'] = gate_report['output_sha256']
+
+        review_table = HERE / 'reviewed_dialogue_v125.json'
+        if args.csv.resolve() == (HERE / 'canonical_translation_v2.csv').resolve():
+            for name, rows in reviewed_dialogue.load(review_table).items():
+                if name not in reports:
+                    continue
+                report = reviewed_dialogue.apply(source / name, output / name, temp / name, rows)
+                reports[name]['reviewed_dialogue'] = report
+                reports[name]['output_sha256'] = report['output_sha256']
+                print(f"{name}: {report['applied']} reviewed dialogue lines; "
+                      f"{report['source_or_prior_mismatch']} skipped by source guards")
 
         shutil.copyfile(locations / 'location_validation.json', output / 'location_validation.json')
 
