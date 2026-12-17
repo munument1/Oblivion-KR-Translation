@@ -2,7 +2,7 @@ name: Publish Oblivion v1.2.5 unofficial dialogue sync
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: nexus-unofficial-v125
   cancel-in-progress: false
