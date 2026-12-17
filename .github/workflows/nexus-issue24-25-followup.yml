@@ -17,30 +17,30 @@ jobs:
           - patch: 'UOP'
             nexus: '56639'
             file_id: '8036688'
-            prior: '3.5.9a-KR1.16'
-            version: '3.5.9a-KR1.17'
+            prior: '3.5.9a-KR1.17'
+            version: '3.5.9a-KR1.18'
             original: '5296'
-            count: '1512'
-            sha: '5f490be4d6d8c97ca8aaa5c870550f31f3aa9037ae1e49845391111a197da0b0'
-            filename: 'UOP_KR_UTF8_obCJK_3.5.9a-KR1.17.zip'
+            count: '388'
+            sha: '11ff31407deda5a5a9e38c167b93cc837ff3603b6304bdcc8a57227ab0f9ce1a'
+            filename: 'UOP_KR_UTF8_obCJK_3.5.9a-KR1.18.zip'
           - patch: 'USIP'
             nexus: '56640'
             file_id: '8036700'
-            prior: '1.6.2-KR1.12'
-            version: '1.6.2-KR1.13'
+            prior: '1.6.2-KR1.13'
+            version: '1.6.2-KR1.14'
             original: '10739'
-            count: '223'
-            sha: '6991e2fcd7d37161c3794838a3939979f9759b79a1ae315e6ed00232c9a8ad7c'
-            filename: 'USIP_KR_UTF8_obCJK_1.6.2-KR1.13.zip'
+            count: '60'
+            sha: '4a5b8f8bb253f683bb4182f051672040d3ef490638e7b0b1e218d20aaa46aee7'
+            filename: 'USIP_KR_UTF8_obCJK_1.6.2-KR1.14.zip'
           - patch: 'UODP'
             nexus: '56641'
             file_id: '8036709'
-            prior: '27-KR1.13'
-            version: '27-KR1.14'
+            prior: '27-KR1.14'
+            version: '27-KR1.15'
             original: '9969'
-            count: '110'
-            sha: '0fd8aca4e107cc21d924369ede245df1b2d464bb321b353c9ee133f369b2c2d0'
-            filename: 'UODP_KR_UTF8_obCJK_27-KR1.14.zip'
+            count: '23'
+            sha: '9a8c283cb1e39f5680ae661ea57df91147bb8284a9ec871634c72ff76527827d'
+            filename: 'UODP_KR_UTF8_obCJK_27-KR1.15.zip'
     steps:
       - name: Verify staged archive and current Nexus version
         id: target
@@ -56,7 +56,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          tag='nexus-staging-v1.2.5-unofficial'
+          tag='nexus-staging-v1.2.5-unofficial-r2'
           [[ $(gh release view "$tag" --json isDraft --jq .isDraft) == true ]]
           file="$FILENAME"
           gh release download "$tag" --pattern "$file" --pattern "$file.sha256"
@@ -78,7 +78,7 @@ jobs:
           version: ${{ matrix.version }}
           display_name: ${{ steps.target.outputs.display }}
           description: '원본이 필요한 한국어 번역 교체본입니다. 원본: https://www.nexusmods.com/oblivion/mods/${{ matrix.original }}. 생성형 AI를 번역 검수에 사용했습니다.'
-          changelog: '본편 v1.2.5와 원문이 같은 대사 ${{ matrix.count }}줄의 번역을 동기화했습니다. 언오피셜 패치에서 원문을 수정한 대사와 스크립트는 유지했습니다. 인게임 플레이 미검증.'
+          changelog: '영문 오타·표기 차이와 패치 고유 문구를 추가 검수해 대사 ${{ matrix.count }}줄의 번역을 수정했습니다. 패치에서 바뀐 대사는 패치 원문에 맞췄고, 스크립트는 유지했습니다. 인게임 플레이 미검증.'
           category: main
           archive_existing_version: 'false'
           primary_mod_manager_download: 'true'
