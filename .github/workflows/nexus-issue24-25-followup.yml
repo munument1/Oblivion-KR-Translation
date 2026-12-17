@@ -1,15 +1,11 @@
-name: Upload issue 24–25 translation follow-up to Nexus
-
+name: Publish Oblivion v1.2.5 unofficial dialogue sync
 on:
   workflow_dispatch:
-
 permissions:
-  contents: write
-
+  contents: read
 concurrency:
-  group: nexus-issue24-25-followup
+  group: nexus-unofficial-v125
   cancel-in-progress: false
-
 jobs:
   upload:
     runs-on: ubuntu-latest
@@ -18,79 +14,71 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - patch: Steps
-            nexus: '56709'
-            version: '3.8.6-KR1.2'
-            source: https://www.nexusmods.com/oblivion/mods/16316
-            changelog: 백금 탑 표기를 통일했습니다.
-          - patch: Spires
-            nexus: '56708'
-            version: '14-KR1.2'
-            source: https://www.nexusmods.com/oblivion/mods/12997
-            changelog: 백금 탑 표기를 통일했습니다.
-          - patch: OOO
-            nexus: '56710'
-            version: '1.7.2-KR1.4'
-            source: https://www.nexusmods.com/oblivion/mods/46199
-            changelog: 계급·채집 재료·주문·장비·강령술 표기를 본편과 맞췄습니다.
-          - patch: UOP
+          - patch: 'UOP'
             nexus: '56639'
             file_id: '8036688'
-            version: '3.5.9a-KR1.16'
-            source: https://www.nexusmods.com/oblivion/mods/5296
-            changelog: 주문·무기·퀘스트 등 교체 레코드의 용어를 본편과 맞췄습니다.
-          - patch: USIP
+            prior: '3.5.9a-KR1.16'
+            version: '3.5.9a-KR1.17'
+            original: '5296'
+            count: '1512'
+            sha: '5f490be4d6d8c97ca8aaa5c870550f31f3aa9037ae1e49845391111a197da0b0'
+            filename: 'UOP_KR_UTF8_obCJK_3.5.9a-KR1.17.zip'
+          - patch: 'USIP'
             nexus: '56640'
-            version_ref: '1000046772'
-            version: '1.6.2-KR1.12'
-            source: https://www.nexusmods.com/oblivion/mods/10739
-            changelog: 단검과 단도 표기를 본편과 맞췄습니다.
-          - patch: UODP
+            file_id: '8036700'
+            prior: '1.6.2-KR1.12'
+            version: '1.6.2-KR1.13'
+            original: '10739'
+            count: '223'
+            sha: '6991e2fcd7d37161c3794838a3939979f9759b79a1ae315e6ed00232c9a8ad7c'
+            filename: 'USIP_KR_UTF8_obCJK_1.6.2-KR1.13.zip'
+          - patch: 'UODP'
             nexus: '56641'
             file_id: '8036709'
-            version: '27-KR1.13'
-            source: https://www.nexusmods.com/oblivion/mods/9969
-            changelog: 배틀혼 성 무기 이름을 본편과 맞췄습니다.
+            prior: '27-KR1.13'
+            version: '27-KR1.14'
+            original: '9969'
+            count: '110'
+            sha: '0fd8aca4e107cc21d924369ede245df1b2d464bb321b353c9ee133f369b2c2d0'
+            filename: 'UODP_KR_UTF8_obCJK_27-KR1.14.zip'
     steps:
-      - name: Verify archive and resolve the current Nexus file
+      - name: Verify staged archive and current Nexus version
         id: target
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           KEY: ${{ secrets.NEXUSMODS_API_KEY }}
-          PATCH: ${{ matrix.patch }}
+          FILENAME: ${{ matrix.filename }}
           NEXUS: ${{ matrix.nexus }}
           FILE_ID: ${{ matrix.file_id }}
-          VERSION_REF: ${{ matrix.version_ref }}
+          PRIOR: ${{ matrix.prior }}
+          SHA: ${{ matrix.sha }}
         shell: bash
         run: |
           set -euo pipefail
-          [[ $(gh release view nexus-staging-issue24-25-followup --json isDraft --jq .isDraft) == true ]]
-          filename="${PATCH}_KR_issue24-25.zip"
-          gh release download nexus-staging-issue24-25-followup --pattern "$filename" --pattern "$filename.sha256"
-          sha256sum --check "$filename.sha256"
-          api() { curl --fail-with-body --silent --show-error --retry 2 --header "apikey: $KEY" "https://api.nexusmods.com/v3/$1"; }
-          mod_id=$(api "games/oblivion/mods/$NEXUS" | jq -er '.data.id')
-          if [[ -n "$VERSION_REF" ]]; then
-            FILE_ID=$(api "games/oblivion/mod-file-versions/$VERSION_REF" | jq -er '.data | select(.version == "1.6.2-KR1.5") | .file.id | tostring')
-          fi
-          groups=$(api "mods/$mod_id/files" | jq -c --arg id "$FILE_ID" '[.data.mod_files[] | select(.is_active and ($id == "" or (.id | tostring) == $id))]')
-          jq -e 'length == 1' <<< "$groups"
-          file_id=$(jq -er '.[0].id' <<< "$groups")
-          display=$(jq -er '.[0].name' <<< "$groups")
-          printf 'filename=%s\nfile_id=%s\nmod_id=%s\ndisplay=%s\n' "$filename" "$file_id" "$mod_id" "$display" >> "$GITHUB_OUTPUT"
-      - name: Upload Korean translation update
+          tag='nexus-staging-v1.2.5-unofficial'
+          [[ $(gh release view "$tag" --json isDraft --jq .isDraft) == true ]]
+          file="$FILENAME"
+          gh release download "$tag" --pattern "$file" --pattern "$file.sha256"
+          sha256sum --check "$file.sha256"
+          printf '%s  %s\n' "$SHA" "$file" | sha256sum --check
+          api() { curl --fail-with-body --silent --show-error --retry 2 --header "apikey: $KEY" "https://api.nexusmods.com/$1"; }
+          api "v1/games/oblivion/mods/$NEXUS.json" | jq -e --arg v "$PRIOR" '.version == $v'
+          mod_id=$(api "v3/games/oblivion/mods/$NEXUS" | jq -er '.data.id')
+          display=$(api "v3/mods/$mod_id/files" | jq -er --arg id "$FILE_ID" '.data.mod_files[] | select(.is_active and (.id | tostring) == $id) | .name')
+          printf 'filename=%s\nmod_id=%s\ndisplay=%s\n' "$file" "$mod_id" "$display" >> "$GITHUB_OUTPUT"
+      - name: Upload to existing Nexus file
         id: nexus
         uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2
         with:
           api_key: ${{ secrets.NEXUSMODS_API_KEY }}
-          file_id: ${{ steps.target.outputs.file_id }}
+          file_id: ${{ matrix.file_id }}
           mod_id: ${{ steps.target.outputs.mod_id }}
           filename: ${{ steps.target.outputs.filename }}
           version: ${{ matrix.version }}
           display_name: ${{ steps.target.outputs.display }}
-          description: '원본 모드가 필요한 한국어 번역 교체본입니다. 원작과 제작자 정보는 ${{ matrix.source }} 및 ZIP의 안내문을 참조하세요. 생성형 AI를 번역 교정에 사용했습니다.'
-          changelog: 'GitHub #24·#25 교정. ${{ matrix.changelog }} 레코드와 ZIP 해시를 검증했으며 실게임 플레이 검증은 생략했습니다.'
+          description: '원본이 필요한 한국어 번역 교체본입니다. 원본: https://www.nexusmods.com/oblivion/mods/${{ matrix.original }}. 생성형 AI를 번역 검수에 사용했습니다.'
+          changelog: '본편 v1.2.5와 원문이 같은 대사 ${{ matrix.count }}줄의 번역을 동기화했습니다. 언오피셜 패치에서 원문을 수정한 대사와 스크립트는 유지했습니다. 인게임 플레이 미검증.'
           category: main
           archive_existing_version: 'false'
           primary_mod_manager_download: 'true'
@@ -101,9 +89,11 @@ jobs:
           KEY: ${{ secrets.NEXUSMODS_API_KEY }}
           VERSION_ID: ${{ steps.nexus.outputs.version_id }}
           VERSION: ${{ matrix.version }}
-          FILE_ID: ${{ steps.target.outputs.file_id }}
+          FILE_ID: ${{ matrix.file_id }}
         shell: bash
         run: |
           set -euo pipefail
+          [[ "$VERSION_ID" =~ ^[0-9]+$ ]]
           curl --fail-with-body --silent --show-error --retry 2 --header "apikey: $KEY" "https://api.nexusmods.com/v3/mod-file-versions/$VERSION_ID" |
             jq -e --arg v "$VERSION" --arg id "$FILE_ID" '.data.version == $v and (.data.file.id | tostring) == $id'
+          echo "Verified published version $VERSION (Nexus version ID $VERSION_ID)" >> "$GITHUB_STEP_SUMMARY"
