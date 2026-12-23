@@ -18,6 +18,7 @@ jobs:
           set -uo pipefail
           for id in 56688 56639 56640 56641; do
             curl -sS --header "apikey: $KEY" "https://api.nexusmods.com/v1/games/oblivion/mods/$id.json" | jq -r '"\(.mod_id) page=\(.version) status=\(.status)"'
+            curl -sS --header "apikey: $KEY" "https://api.nexusmods.com/v3/games/oblivion/mods/$id" | jq -c '.data | {id, version, updated_at}'
             curl -sS --header "apikey: $KEY" "https://api.nexusmods.com/v1/games/oblivion/mods/$id/files.json" |
               jq -r '.files | sort_by(.uploaded_timestamp) | .[-2:][] | "   \(.version) \(.category_name) primary=\(.is_primary) \(.file_name) \(.uploaded_time)"'
           done > docs/deploy_v1.2.6/nexus-check.log 2>&1
