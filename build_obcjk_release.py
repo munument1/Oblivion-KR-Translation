@@ -26,6 +26,7 @@ from build_shrine_messages import build as build_shrine_messages
 from build_gate_messages import build as build_gate_messages
 from obcjk_runtime import bundle_manifest as runtime_manifest, install_runtime
 import reviewed_dialogue
+import script_message_literals
 
 ORIGINAL_FONT_SETTINGS = (
     '[Fonts]\n'
@@ -241,6 +242,15 @@ def build(args):
                 print(f"{name}: {report['applied']} reviewed dialogue lines; "
                       f"{report['source_or_prior_mismatch']} skipped by source guards")
 
+        # Variable-length script text comes last: earlier stages pin original scripts.
+        script_table = script_message_literals.load()
+        for name in reports:
+            report = script_message_literals.apply(output / name, temp / name, script_table)
+            reports[name]['script_literals'] = report
+            reports[name]['output_sha256'] = report['output_sha256']
+            print(f"{name}: {report['messages']} script messages in {report['scripts']} scripts; "
+                  f"{report['labels']} rank/marker names")
+
         shutil.copyfile(locations / 'location_validation.json', output / 'location_validation.json')
 
     ui_report = build_ui(HERE / 'assets/menus/strings.xml', output / 'menus/strings.xml')
@@ -267,6 +277,7 @@ def build(args):
             **({'script_messages': report['script_messages']} if 'script_messages' in report else {}),
             **({'shrine_messages': report['shrine_messages']} if 'shrine_messages' in report else {}),
             **({'gate_messages': report['gate_messages']} if 'gate_messages' in report else {}),
+            'script_literals': report['script_literals'],
         }
         for name, report in reports.items()
     }

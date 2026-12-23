@@ -1,10 +1,10 @@
-> 최신 본편 설치기: [v1.2.1](https://github.com/munument1/Oblivion-KR-Translation/releases/tag/v1.2.1). UOP KR1.14 포함. 자세한 변경은 release_notes_v1.2.1.md 참조.
+> 최신 본편 설치기: [v1.2.6](https://github.com/munument1/Oblivion-KR-Translation/releases/tag/v1.2.6). 언오피셜 패치 사용자는 Nexus의 UOP 3.5.9a-KR1.19 / USIP 1.6.2-KR1.15 / UODP 27-KR1.16을 함께 사용하세요. 자세한 변경은 [v1.2.6 릴리즈 노트](release_notes_v1.2.6.md)를 참조하세요.
 
 > **번역 데이터 주의:** `canonical_translation_v2.csv`에는 과거 초안이 혼재합니다. 신규 모드 번역 메모리로 직접 쓰지 마세요. [검수 출처 규칙](docs/translation_memory/README.md)을 따르세요.
 
 > 모드 번역: [OOO Enhanced 6.9a-KR1.0](mods/ooo_enhanced/README.md) · [Oblivion Content Restoration Project OCRP 한국어 번역](mods/ocrp/README.md) — 한영 대조표·검증 빌더 포함. OOO 6.9a는 xEdit 원본 대비 추가 진단 0건이며 게임 실행은 미검증입니다. OCRP는 게임 내 실증 전입니다.
 
-# Oblivion Original 한국어 번역 v1.2.0
+# Oblivion Original 한국어 번역
 
 오리지널 Oblivion (2006) 본편과 공식 확장팩/DLC용 한국어 번역입니다. obCJK UTF-8 방식과 한글 위치명을 적용하며, 본명조·이롭게바탕체를 자동 설치합니다.
 
@@ -13,7 +13,7 @@
 ## 설치
 
 1. MO2를 준비하고 [xOBSE](https://www.nexusmods.com/oblivion/mods/37952)와 [obCJK](https://www.nexusmods.com/oblivion/mods/56434) **20261003 이상**을 별도로 설치합니다.
-2. 제공받거나 직접 빌드한 v1.2.0 설치기 ZIP의 전체 압축을 풉니다.
+2. 제공받거나 직접 빌드한 최신 설치기 ZIP의 전체 압축을 풉니다.
 3. `install.bat`을 실행하고 원본 게임의 **Data 폴더**를 지정합니다. Python은 필요하지 않습니다.
 4. 생성된 `output\Oblivion_KR_Mod` 폴더를 MO2에 모드로 넣고 활성화합니다.
 5. MO2 왼쪽 목록에서 obCJK보다 아래에 두고, 기존 바이트 방식 한글 패치와 시험판 번역 모드는 끕니다.

@@ -586,6 +586,13 @@ def main():
                 temporary.replace(destination)
                 report[original.name]['menu_script_translation'] = menu_report
                 report[original.name]['output_sha256'] = menu_report['output_sha256']
+            if args.text_backend == 'obcjk':
+                # Variable-length text comes last: earlier stages pin original scripts.
+                import script_message_literals
+                literal_report = script_message_literals.apply(
+                    destination, destination.with_suffix('.esp.literal-building'))
+                report[original.name]['script_literals'] = literal_report
+                report[original.name]['output_sha256'] = literal_report['output_sha256']
             print(f"{original.name}: {applied} Korean fields; reviewed-base {counts['reviewed_base_translation']} (overrode prior KR {counts['reviewed_base_overrode_prior_kr']}), forwarded-base {counts['forwarded_base_translation']}; locations base {counts['canonical_base_location']} + direct {counts['canonical_direct_location']} + patch {counts['canonical_patch_location']}")
     (args.output / "release_audit.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
