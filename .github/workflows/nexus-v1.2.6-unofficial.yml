@@ -26,18 +26,6 @@ jobs:
           (
             set -euo pipefail
             gh release download nexus-staging-v1.2.5-unofficial-r2 --dir in --pattern '*.zip'
-            python - in/*.zip <<'PY'
-          import sys, zipfile
-          for p in sys.argv[1:]:
-              z = zipfile.ZipFile(p)
-              print(p)
-              for i in z.infolist():
-                  print('  ', i.filename, i.file_size)
-              for n in z.namelist():
-                  if n.lower().endswith(('.md', '.txt')):
-                      print('---', n); print(z.read(n).decode('utf-8', 'replace')[:700])
-          PY
-            exit 7
             run() {
               python scripts/refresh_unofficial_literals_v126.py --patch "$1" --source "in/$2" \
                 --sha256 "$3" --version "$4" --output "out/$1_KR_UTF8_obCJK_$4.zip" --report "reports/$1.json"
