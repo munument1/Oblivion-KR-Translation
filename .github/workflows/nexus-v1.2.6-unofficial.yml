@@ -1,0 +1,50 @@
+name: Stage v1.2.6 unofficial Korean patches
+on:
+  push:
+    branches: [deploy/nexus-v1.2.6]
+permissions:
+  contents: write
+concurrency:
+  group: nexus-unofficial-v126
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh hash-pinned public archives into a draft staging release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash --noprofile --norc {0}
+        run: |
+          mkdir -p in out reports
+          (
+            set -euo pipefail
+            gh release list --limit 60
+            gh release download nexus-staging-v1.2.5-unofficial-r2 --dir in --pattern '*.zip'
+            run() {
+              python scripts/refresh_unofficial_literals_v126.py --patch "$1" --source "in/$2" \
+                --sha256 "$3" --version "$4" --output "out/$1_KR_UTF8_obCJK_$4.zip" --report "reports/$1.json"
+            }
+            run UOP UOP_KR_UTF8_obCJK_3.5.9a-KR1.18.zip 11ff31407deda5a5a9e38c167b93cc837ff3603b6304bdcc8a57227ab0f9ce1a 3.5.9a-KR1.19
+            run USIP USIP_KR_UTF8_obCJK_1.6.2-KR1.14.zip 4a5b8f8bb253f683bb4182f051672040d3ef490638e7b0b1e218d20aaa46aee7 1.6.2-KR1.15
+            run UODP UODP_KR_UTF8_obCJK_27-KR1.15.zip 9a8c283cb1e39f5680ae661ea57df91147bb8284a9ec871634c72ff76527827d 27-KR1.16
+            gh release create nexus-staging-v1.2.6-unofficial out/* --draft --target "$GITHUB_SHA" \
+              --title 'Nexus staging v1.2.6 unofficial' --notes 'Verified input for the Nexus upload workflow.'
+          ) > reports/stage.log 2>&1
+          status=$?
+          echo "exit $status" >> reports/stage.log
+          cat reports/stage.log
+          mkdir -p docs/deploy_v1.2.6
+          cp reports/* docs/deploy_v1.2.6/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/deploy_v1.2.6
+          git commit -m 'Record v1.2.6 unofficial staging report [skip ci]'
+          git push origin HEAD:deploy/nexus-v1.2.6
+          exit $status
