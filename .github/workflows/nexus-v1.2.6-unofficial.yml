@@ -1,146 +1,28 @@
-name: Publish Oblivion v1.2.6 to Nexus Mods
+name: Check Oblivion v1.2.6 on Nexus Mods (read only)
 on:
   push:
     branches: [deploy/nexus-v1.2.6]
 permissions:
   contents: write
-concurrency:
-  group: nexus-v126
-  cancel-in-progress: false
 jobs:
-  upload:
+  check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - patch: Installer
-            tag: v1.2.6
-            draft: 'false'
-            nexus: '56688'
-            file_id: '8110293'
-            prior: '1.2.5'
-            version: '1.2.6'
-            sha: 3606d38c2befe85070db3075e9da26a5cc4bb02a9a3d86f483c17eaebfd8c1e2
-            filename: Oblivion_Original_KR_Installer_v1.2.6.zip
-            description: '오블리비언 오리지널 본편·공식 DLC 한국어 번역 설치기입니다. 원본 게임이 필요합니다. 생성형 AI를 번역에 사용했습니다.'
-            changelog: '나인의 기사단 손목받이 팝업 제보를 포함해 본편·공식 DLC의 스크립트 팝업·선택지·알림에 남은 영어를 번역했습니다(스크립트 853개, 메시지 1,573개). 예/아니요 같은 짧은 선택지와 나인 디바인 등 계급명도 포함합니다. 새 설치기로 번역 모드를 다시 생성하고 UOP KR1.19·USIP KR1.15·UODP KR1.16을 함께 교체하세요. 인게임 플레이 미검증.'
-          - patch: UOP
-            tag: nexus-staging-v1.2.6-unofficial
-            draft: 'true'
-            nexus: '56639'
-            file_id: '8036688'
-            prior: 3.5.9a-KR1.18
-            version: 3.5.9a-KR1.19
-            sha: 8de563e395690ae49cea6bfbb3117ae4f593c587f612f3d932893b133712bdc7
-            filename: UOP_KR_UTF8_obCJK_3.5.9a-KR1.19.zip
-            description: '원본이 필요한 한국어 번역 교체본입니다. 원본: https://www.nexusmods.com/oblivion/mods/5296. 생성형 AI를 번역에 사용했습니다.'
-            changelog: '영어로 남아 있던 스크립트 팝업·선택지·알림 메시지 236개와 계급명·지도 표식 29필드(앤빌 부두, 투 데커 캠프, 레드 레인 캠프 포함)를 번역했습니다. 본편 설치기 v1.2.6과 함께 교체하세요. 인게임 플레이 미검증.'
-          - patch: USIP
-            tag: nexus-staging-v1.2.6-unofficial
-            draft: 'true'
-            nexus: '56640'
-            file_id: '8036700'
-            prior: 1.6.2-KR1.14
-            version: 1.6.2-KR1.15
-            sha: 2674af6ddf7a286b85f1933cf96ba67b7657c75d479a5df7eebda45be6305dd6
-            filename: USIP_KR_UTF8_obCJK_1.6.2-KR1.15.zip
-            description: '원본이 필요한 한국어 번역 교체본입니다. 원본: https://www.nexusmods.com/oblivion/mods/10739. 생성형 AI를 번역에 사용했습니다.'
-            changelog: '영어로 남아 있던 스크립트 팝업·선택지·알림 메시지 40개와 계급명 2필드를 번역했습니다. 본편 설치기 v1.2.6과 함께 교체하세요. 인게임 플레이 미검증.'
-          - patch: UODP
-            tag: nexus-staging-v1.2.6-unofficial
-            draft: 'true'
-            nexus: '56641'
-            file_id: '8036709'
-            prior: 27-KR1.15
-            version: 27-KR1.16
-            sha: 5218f413c3818e77d3f49a073d76de9382586a32be689828d71e4ea7458def91
-            filename: UODP_KR_UTF8_obCJK_27-KR1.16.zip
-            description: '원본이 필요한 한국어 번역 교체본입니다. 원본: https://www.nexusmods.com/oblivion/mods/9969. 생성형 AI를 번역에 사용했습니다.'
-            changelog: '영어로 남아 있던 스크립트 팝업·선택지·알림 메시지 787개와 나인 디바인 등 계급명 24필드를 번역했습니다. 주문서 습득 질문과 성기사의 손목받이 팝업을 포함합니다. 본편 설치기 v1.2.6과 함께 교체하세요. 인게임 플레이 미검증.'
-    steps:
-      - name: Verify archive and current Nexus version
-        id: target
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          KEY: ${{ secrets.NEXUSMODS_API_KEY }}
-          TAG: ${{ matrix.tag }}
-          DRAFT: ${{ matrix.draft }}
-          FILENAME: ${{ matrix.filename }}
-          NEXUS: ${{ matrix.nexus }}
-          FILE_ID: ${{ matrix.file_id }}
-          PRIOR: ${{ matrix.prior }}
-          SHA: ${{ matrix.sha }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          [[ $(gh release view "$TAG" --json isDraft --jq .isDraft) == "$DRAFT" ]]
-          gh release download "$TAG" --pattern "$FILENAME"
-          printf '%s  %s\n' "$SHA" "$FILENAME" | sha256sum --check
-          api() { curl --fail-with-body --silent --show-error --retry 2 --header "apikey: $KEY" "https://api.nexusmods.com/$1"; }
-          api "v1/games/oblivion/mods/$NEXUS.json" | jq -e --arg v "$PRIOR" '.version == $v'
-          mod_id=$(api "v3/games/oblivion/mods/$NEXUS" | jq -er '.data.id')
-          display=$(api "v3/mods/$mod_id/files" | jq -er --arg id "$FILE_ID" '.data.mod_files[] | select(.is_active and (.id | tostring) == $id) | .name')
-          printf 'mod_id=%s\ndisplay=%s\n' "$mod_id" "$display" >> "$GITHUB_OUTPUT"
-      - name: Upload to existing Nexus file
-        id: nexus
-        uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2
-        with:
-          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
-          file_id: ${{ matrix.file_id }}
-          mod_id: ${{ steps.target.outputs.mod_id }}
-          filename: ${{ matrix.filename }}
-          version: ${{ matrix.version }}
-          display_name: ${{ steps.target.outputs.display }}
-          description: ${{ matrix.description }}
-          changelog: ${{ matrix.changelog }}
-          category: main
-          archive_existing_version: 'false'
-          primary_mod_manager_download: 'true'
-          allow_mod_manager_download: 'true'
-          update_mod_version: 'true'
-      - name: Verify published Nexus version
-        env:
-          KEY: ${{ secrets.NEXUSMODS_API_KEY }}
-          VERSION_ID: ${{ steps.nexus.outputs.version_id }}
-          VERSION: ${{ matrix.version }}
-          FILE_ID: ${{ matrix.file_id }}
-          PATCH: ${{ matrix.patch }}
-          NEXUS: ${{ matrix.nexus }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          [[ "$VERSION_ID" =~ ^[0-9]+$ ]]
-          api() { curl --fail-with-body --silent --show-error --retry 2 --header "apikey: $KEY" "https://api.nexusmods.com/$1"; }
-          api "v3/mod-file-versions/$VERSION_ID" |
-            jq -e --arg v "$VERSION" --arg id "$FILE_ID" '.data.version == $v and (.data.file.id | tostring) == $id'
-          page=$(api "v1/games/oblivion/mods/$NEXUS.json" | jq -r .version)
-          echo "$PATCH $VERSION version_id=$VERSION_ID page_version=$page" | tee "nexus-$PATCH.txt"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: nexus-${{ matrix.patch }}
-          path: nexus-${{ matrix.patch }}.txt
-  record:
-    needs: upload
-    if: always()
-    runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        continue-on-error: true
-        with:
-          pattern: nexus-*
-          path: results
-          merge-multiple: true
-      - name: Record results
+      - name: Read page version and newest files
+        env:
+          KEY: ${{ secrets.NEXUSMODS_API_KEY }}
         shell: bash
         run: |
-          mkdir -p docs/deploy_v1.2.6
-          { echo "upload ${{ needs.upload.result }}"; cat results/*.txt 2>/dev/null || true; } > docs/deploy_v1.2.6/nexus.log
+          set -uo pipefail
+          for id in 56688 56639 56640 56641; do
+            curl -sS --header "apikey: $KEY" "https://api.nexusmods.com/v1/games/oblivion/mods/$id.json" | jq -r '"\(.mod_id) page=\(.version) status=\(.status)"'
+            curl -sS --header "apikey: $KEY" "https://api.nexusmods.com/v1/games/oblivion/mods/$id/files.json" |
+              jq -r '.files | sort_by(.uploaded_timestamp) | .[-2:][] | "   \(.version) \(.category_name) primary=\(.is_primary) \(.file_name) \(.uploaded_time)"'
+          done > docs/deploy_v1.2.6/nexus-check.log 2>&1
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add docs/deploy_v1.2.6
-          git commit -m 'Record v1.2.6 Nexus upload result [skip ci]'
+          git commit -m 'Record v1.2.6 Nexus page check [skip ci]'
           git push origin HEAD:deploy/nexus-v1.2.6
