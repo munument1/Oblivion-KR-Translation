@@ -1,0 +1,37 @@
+{
+  "patch": "UOP",
+  "version": "3.5.9a-KR1.19",
+  "baseline_zip": "UOP_KR_UTF8_obCJK_3.5.9a-KR1.18.zip",
+  "baseline_zip_sha256": "11ff31407deda5a5a9e38c167b93cc837ff3603b6304bdcc8a57227ab0f9ce1a",
+  "plugins": {
+    "Oblivion Citadel Door Fix.esp": {
+      "input_sha256": "08281c6de8d8402cb5b84aa7d23de97ebebd5cc6bc641fba13632d89d19a7e9a",
+      "scripts": 0,
+      "messages": 0,
+      "labels": 0,
+      "output_sha256": "08281c6de8d8402cb5b84aa7d23de97ebebd5cc6bc641fba13632d89d19a7e9a",
+      "kept_english": []
+    },
+    "UOP Vampire Aging & Face Fix.esp": {
+      "input_sha256": "fb7f71d333a6aac885be7065a8f5557f63d9b9f24a6a2181932defaf938a9e23",
+      "scripts": 0,
+      "messages": 0,
+      "labels": 0,
+      "output_sha256": "fb7f71d333a6aac885be7065a8f5557f63d9b9f24a6a2181932defaf938a9e23",
+      "kept_english": []
+    },
+    "Unofficial Oblivion Patch.esp": {
+      "input_sha256": "05ddb9802e65e5b0f6fef81b6f5e8730d92a6cbb70944d493df566128cda09e4",
+      "scripts": 73,
+      "messages": 236,
+      "labels": 29,
+      "output_sha256": "d6f0dcde7e617bd2076a4bb5299de352973943b2aa96627af7d2d0cc3b668212",
+      "kept_english": []
+    }
+  },
+  "gameplay_tested": false,
+  "messages": 236,
+  "labels": 29,
+  "output_zip": "UOP_KR_UTF8_obCJK_3.5.9a-KR1.19.zip",
+  "output_zip_sha256": "8de563e395690ae49cea6bfbb3117ae4f593c587f612f3d932893b133712bdc7"
+}

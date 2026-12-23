@@ -1,0 +1,21 @@
+{
+  "patch": "USIP",
+  "version": "1.6.2-KR1.15",
+  "baseline_zip": "USIP_KR_UTF8_obCJK_1.6.2-KR1.14.zip",
+  "baseline_zip_sha256": "4a5b8f8bb253f683bb4182f051672040d3ef490638e7b0b1e218d20aaa46aee7",
+  "plugins": {
+    "Unofficial Shivering Isles Patch.esp": {
+      "input_sha256": "1a6a7ee84fabda9e1ed31166aeb9902bd78e6f3393e27173ab4465940ac555f0",
+      "scripts": 18,
+      "messages": 40,
+      "labels": 2,
+      "output_sha256": "9d7637a9351442621a14407336211469e0cd5b5dfabbeb2535e7b770ebb0d37e",
+      "kept_english": []
+    }
+  },
+  "gameplay_tested": false,
+  "messages": 40,
+  "labels": 2,
+  "output_zip": "USIP_KR_UTF8_obCJK_1.6.2-KR1.15.zip",
+  "output_zip_sha256": "2674af6ddf7a286b85f1933cf96ba67b7657c75d479a5df7eebda45be6305dd6"
+}

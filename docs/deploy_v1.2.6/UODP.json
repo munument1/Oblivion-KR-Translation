@@ -1,0 +1,93 @@
+{
+  "patch": "UODP",
+  "version": "27-KR1.16",
+  "baseline_zip": "UODP_KR_UTF8_obCJK_27-KR1.15.zip",
+  "baseline_zip_sha256": "9a8c283cb1e39f5680ae661ea57df91147bb8284a9ec871634c72ff76527827d",
+  "plugins": {
+    "DLCBattlehornCastle - Unofficial Patch.esp": {
+      "input_sha256": "7c00e9ec910a80973bf9ca2b384b60a286c41d2b3da88e108310fa449a7ebb31",
+      "scripts": 0,
+      "messages": 0,
+      "labels": 0,
+      "output_sha256": "7c00e9ec910a80973bf9ca2b384b60a286c41d2b3da88e108310fa449a7ebb31",
+      "kept_english": []
+    },
+    "DLCFrostcrag - Unofficial Patch.esp": {
+      "input_sha256": "cc7bdff8fedd49fa32d99ff6dc4bd1258ab49f7e5eb7f772ac962f5cb3e318ad",
+      "scripts": 5,
+      "messages": 22,
+      "labels": 0,
+      "output_sha256": "cf1e876619daa38fe5372e758d921b363272e65f0822481c306572c7517a2280",
+      "kept_english": []
+    },
+    "DLCHorseArmor - Unofficial Patch.esp": {
+      "input_sha256": "2b2681ad03d6e4949991477b559745762d1592669444e6b02e81ef7a5deba8bf",
+      "scripts": 10,
+      "messages": 49,
+      "labels": 0,
+      "output_sha256": "0d1b5be4d162a6c61e9417dede8fc77b97e3d7d1ac134dde7a1f9a1af9c6aa80",
+      "kept_english": []
+    },
+    "DLCMehrunesRazor - Unofficial Patch.esp": {
+      "input_sha256": "723f6ccc1deee6c4ebf0fb6f2fcea4be47df9ee24c9b96391fca527a64a4a170",
+      "scripts": 1,
+      "messages": 2,
+      "labels": 0,
+      "output_sha256": "a90f4121b819f4491f59950640c179c53724ef644fca5959b1f7361463891ebd",
+      "kept_english": []
+    },
+    "DLCOrrery - Unofficial Patch.esp": {
+      "input_sha256": "435bd17e69e72cb2bed4767a1ecbd88159ee1324114b8e9f1e382f2a112de786",
+      "scripts": 1,
+      "messages": 4,
+      "labels": 0,
+      "output_sha256": "62ceb35864d532873e7877f01515025688d930bc1ab4458bbc4eb127efe53642",
+      "kept_english": []
+    },
+    "DLCSpellTomes - Unofficial Patch.esp": {
+      "input_sha256": "4d51ae0dccd4bef9ed727d7db30dbdb05f3c3a691be9af22258b6da0b1de1eb2",
+      "scripts": 314,
+      "messages": 628,
+      "labels": 0,
+      "output_sha256": "f9ebb55594f849acc59018de0fa094eb44c8a0f077b093d8dd6866e8cbe8d03a",
+      "kept_english": []
+    },
+    "DLCThievesDen - Unofficial Patch - SSSB.esp": {
+      "input_sha256": "37788c6d8e95b1bd2d588c56d2993d2c197b427740820ceca6ed1ecf07783395",
+      "scripts": 0,
+      "messages": 0,
+      "labels": 0,
+      "output_sha256": "37788c6d8e95b1bd2d588c56d2993d2c197b427740820ceca6ed1ecf07783395",
+      "kept_english": []
+    },
+    "DLCThievesDen - Unofficial Patch.esp": {
+      "input_sha256": "b752bb01631d54e3ab300094dd15c9b94a61ea08e7bcaee8c157c74de683841b",
+      "scripts": 1,
+      "messages": 3,
+      "labels": 0,
+      "output_sha256": "69ad2d921a722a27f5b6f75068ddad9d66b92b4d4d5170c482861060976a4249",
+      "kept_english": []
+    },
+    "DLCVileLair - Unofficial Patch.esp": {
+      "input_sha256": "1334393552092f0da713a1682942d61331fea2f897fa3a50032c0bf73382c514",
+      "scripts": 5,
+      "messages": 23,
+      "labels": 0,
+      "output_sha256": "3d70b569647a1e09d1d373d4ffa2650439890076c59592860c2c675f8801e377",
+      "kept_english": []
+    },
+    "Knights - Unofficial Patch.esp": {
+      "input_sha256": "ddb731974be15a414a49b2098724799b5f495923e7f6a59f5a5459bf02eda71b",
+      "scripts": 13,
+      "messages": 56,
+      "labels": 24,
+      "output_sha256": "39c64875e89450ea0cf7154512c34b81c14ea774f6bd9fd38dde60910cbdc9da",
+      "kept_english": []
+    }
+  },
+  "gameplay_tested": false,
+  "messages": 787,
+  "labels": 24,
+  "output_zip": "UODP_KR_UTF8_obCJK_27-KR1.16.zip",
+  "output_zip_sha256": "5218f413c3818e77d3f49a073d76de9382586a32be689828d71e4ea7458def91"
+}
