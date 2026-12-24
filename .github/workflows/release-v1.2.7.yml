@@ -1,0 +1,165 @@
+name: Release v1.2.7 — Windows installer path hotfix
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'release_notes_v1.2.7.md'
+      - '.github/workflows/release-v1.2.7.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: oblivion-kr-v1.2.7-release
+  cancel-in-progress: false
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: All Python translation and installer tests
+        run: python -m unittest discover -s tests -q
+
+  installer:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test Windows launcher and replacement paths
+        run: python -m unittest discover -s tests -p test_installer_paths.py -v
+      - name: Freeze Windows builder
+        shell: pwsh
+        run: |
+          python -m pip install pyinstaller
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m PyInstaller --noconfirm --clean OblivionKRBuilder.spec
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Validate frozen executable
+        shell: pwsh
+        run: |
+          @'
+          from PyInstaller.archive.readers import CArchiveReader
+          archive = CArchiveReader("dist/OblivionKRBuilder.exe")
+          modules = archive.open_embedded_archive("PYZ.pyz").toc
+          assert {"script_message_literals", "reviewed_dialogue", "build_obcjk_release"} <= set(modules)
+          assert {"script_messages_v126.json", "reviewed_dialogue_v125.json", "canonical_translation_v2.csv"} <= set(archive.toc)
+          '@ | python -
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & dist/OblivionKRBuilder.exe --help
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Build v1.2.7 ZIP and SHA-256
+        shell: pwsh
+        run: |
+          python package_obcjk_installer.py --exe dist/OblivionKRBuilder.exe --output dist/Oblivion_Original_KR_Installer_v1.2.7.zip --version 1.2.7
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-installer-v1.2.7
+          path: |
+            dist/Oblivion_Original_KR_Installer_v1.2.7.zip
+            dist/Oblivion_Original_KR_Installer_v1.2.7.zip.sha256
+          if-no-files-found: error
+
+  publish:
+    needs: [regression, installer]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: windows-installer-v1.2.7
+          path: dist
+      - name: Publish v1.2.7 on verified main commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          (cd dist && sha256sum --check Oblivion_Original_KR_Installer_v1.2.7.zip.sha256)
+          if gh release view v1.2.7 >/dev/null 2>&1; then
+            echo 'v1.2.7 already exists, refuse duplicate publication'
+            exit 1
+          fi
+          git fetch origin main
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          gh release create v1.2.7 dist/* --target "$GITHUB_SHA" \
+            --title 'Oblivion Original 한국어 번역 v1.2.7' \
+            --notes-file release_notes_v1.2.7.md --latest
+          test "$(gh release view v1.2.7 --json assets --jq '.assets | length')" -eq 2
+
+  nexus:
+    needs: publish
+    concurrency: nexus-installer-upload
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Download and verify published installer
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: v1.2.7
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo 'Expected vMAJOR.MINOR.PATCH'; exit 1; }
+          version="${RELEASE_TAG#v}"
+          filename="Oblivion_Original_KR_Installer_v${version}.zip"
+          gh release download "$RELEASE_TAG" --pattern "$filename" --pattern "$filename.sha256"
+          sha256sum --check "$filename.sha256"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "filename=$filename" >> "$GITHUB_OUTPUT"
+
+      - name: Update existing Nexus installer and mod version
+        id: nexus
+        uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          file_id: '8110293'
+          mod_id: '433791753584'
+          filename: ${{ steps.release.outputs.filename }}
+          version: ${{ steps.release.outputs.version }}
+          display_name: Oblivion Original KR Installer
+          description: 설치기 경로 오류 수정. Data 폴더 경로의 따옴표와 앞뒤 공백, 마지막 경로 구분자를 처리하고 임시 폴더와 출력 폴더가 다른 드라이브에 있을 때의 파일 교체 오류를 수정했습니다. v1.2.6 설치를 마친 분은 재설치할 필요가 없습니다.
+          changelog: 설치기 경로 오류 수정. Data 폴더 경로의 따옴표와 앞뒤 공백, 마지막 경로 구분자를 처리하고 임시 폴더와 출력 폴더가 다른 드라이브에 있을 때의 파일 교체 오류를 수정했습니다. v1.2.6 설치를 마친 분은 재설치할 필요가 없습니다.
+          category: main
+          archive_existing_version: 'false'
+          primary_mod_manager_download: 'true'
+          allow_mod_manager_download: 'true'
+          update_mod_version: 'true'
+
+      - name: Record result
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+          NEXUS_VERSION_ID: ${{ steps.nexus.outputs.version_id }}
+        shell: bash
+        run: |
+          printf 'Uploaded installer %s to Nexus Mods.\n\nVersion ID: %s\n\nhttps://www.nexusmods.com/oblivion/mods/56688?tab=files\n' "$VERSION" "$NEXUS_VERSION_ID" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Verify uploaded Nexus version through API
+        env:
+          NEXUS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+          VERSION_ID: ${{ steps.nexus.outputs.version_id }}
+          EXPECTED_VERSION: ${{ steps.release.outputs.version }}
+          EXPECTED_FILE: 8110293
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$VERSION_ID" =~ ^[0-9]+$ ]]
+          curl --fail-with-body --silent --show-error --retry 2 --header "apikey: $NEXUS_API_KEY" "https://api.nexusmods.com/v3/mod-file-versions/$VERSION_ID" --output uploaded.json
+          jq -e --arg version "$EXPECTED_VERSION" --arg file "$EXPECTED_FILE" '.data.version == $version and (.data.file.id | tostring) == $file' uploaded.json
+          printf 'Verified Nexus version %s (%s), file %s.\n' "$EXPECTED_VERSION" "$VERSION_ID" "$EXPECTED_FILE" >> "$GITHUB_STEP_SUMMARY"

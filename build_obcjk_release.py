@@ -64,6 +64,11 @@ def load_utf8_menu_gmsts(path: Path):
     return tuple(result)
 
 
+def replacement_workspace(output):
+    """Keep atomic replacements on the destination volume, even with a remote TEMP."""
+    return tempfile.TemporaryDirectory(prefix='kr-', dir=output)
+
+
 def build(args):
     output = args.output.resolve()
     source = args.data_dir.resolve()
@@ -128,7 +133,9 @@ def build(args):
     reports = {}
 
     with tempfile.TemporaryDirectory(prefix='obcjk-direct-') as temporary, \
-            tempfile.TemporaryDirectory(prefix='obcjk-location-tables-') as table_temp:
+            tempfile.TemporaryDirectory(prefix='obcjk-location-tables-') as table_temp, \
+            replacement_workspace(output) as work:
+        edits = Path(work)
         temp = Path(temporary)
         stage = temp / 'stage'
         locations = temp / 'locations'
@@ -236,7 +243,7 @@ def build(args):
             for name, rows in reviewed_dialogue.load(review_table).items():
                 if name not in reports:
                     continue
-                report = reviewed_dialogue.apply(source / name, output / name, temp / name, rows)
+                report = reviewed_dialogue.apply(source / name, output / name, edits / name, rows)
                 reports[name]['reviewed_dialogue'] = report
                 reports[name]['output_sha256'] = report['output_sha256']
                 print(f"{name}: {report['applied']} reviewed dialogue lines; "
@@ -245,7 +252,7 @@ def build(args):
         # Variable-length script text comes last: earlier stages pin original scripts.
         script_table = script_message_literals.load()
         for name in reports:
-            report = script_message_literals.apply(output / name, temp / name, script_table)
+            report = script_message_literals.apply(output / name, edits / name, script_table)
             reports[name]['script_literals'] = report
             reports[name]['output_sha256'] = report['output_sha256']
             print(f"{name}: {report['messages']} script messages in {report['scripts']} scripts; "

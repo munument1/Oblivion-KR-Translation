@@ -1,4 +1,4 @@
-> 최신 본편 설치기: [v1.2.6](https://github.com/munument1/Oblivion-KR-Translation/releases/tag/v1.2.6). 언오피셜 패치 사용자는 Nexus의 UOP 3.5.9a-KR1.19 / USIP 1.6.2-KR1.15 / UODP 27-KR1.16을 함께 사용하세요. 자세한 변경은 [v1.2.6 릴리즈 노트](release_notes_v1.2.6.md)를 참조하세요.
+> 최신 본편 설치기: [v1.2.7](https://github.com/munument1/Oblivion-KR-Translation/releases/tag/v1.2.7). 언오피셜 패치 사용자는 Nexus의 UOP 3.5.9a-KR1.19 / USIP 1.6.2-KR1.15 / UODP 27-KR1.16을 함께 사용하세요. 자세한 변경은 [v1.2.7 릴리즈 노트](release_notes_v1.2.7.md)를 참조하세요.
 
 > **번역 데이터 주의:** `canonical_translation_v2.csv`에는 과거 초안이 혼재합니다. 신규 모드 번역 메모리로 직접 쓰지 마세요. [검수 출처 규칙](docs/translation_memory/README.md)을 따르세요.
 
@@ -14,7 +14,7 @@
 
 1. MO2를 준비하고 [xOBSE](https://www.nexusmods.com/oblivion/mods/37952)와 [obCJK](https://www.nexusmods.com/oblivion/mods/56434) **20261003 이상**을 별도로 설치합니다.
 2. 제공받거나 직접 빌드한 최신 설치기 ZIP의 전체 압축을 풉니다.
-3. `install.bat`을 실행하고 원본 게임의 **Data 폴더**를 지정합니다. Python은 필요하지 않습니다.
+3. `install.bat`을 실행하고 원본 게임의 **Data 폴더**를 지정합니다. Python은 필요하지 않습니다. 게임과 설치기는 서로 다른 드라이브에 있어도 됩니다. 예를 들어 F:\Games\Oblivion\Data 경로를 입력하거나 탐색기에서 복사한 경로를 붙여 넣으세요.
 4. 생성된 `output\Oblivion_KR_Mod` 폴더를 MO2에 모드로 넣고 활성화합니다.
 5. MO2 왼쪽 목록에서 obCJK보다 아래에 두고, 기존 바이트 방식 한글 패치와 시험판 번역 모드는 끕니다.
 6. MO2 실행 대상에서 **Oblivion**을 선택합니다. 필요한 경우 [MO2의 xOBSE 강제 로드 안내](https://github.com/ModOrganizer2/modorganizer/wiki/Running-Oblivion-OBSE-with-MO2)를 확인합니다.
