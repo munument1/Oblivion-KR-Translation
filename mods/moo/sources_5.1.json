@@ -1,0 +1,2736 @@
+{
+  "version": "5.1-KR1.0-RC1",
+  "source_sha256": "e31cf73136bb51010273589eac81f0b7f1da37aba9fc77dc08e9df01280590d5",
+  "prior_kr_sha256": "45b71b8856bd06afb2f361b4a6f7660297dd24ce41fbe9b6e9161797ed2f4ec1",
+  "translation_sha256": "6ba835a9baddd9499a904223ce5ff5690058aa56e7bf1c73ac85c464ffd34af1",
+  "verified_previous_scripts": [
+    "010759C3",
+    "010A1275",
+    "010A3F07",
+    "010C7D91",
+    "010F09C2",
+    "01225AD6",
+    "012261AC",
+    "012261AD",
+    "012261AF",
+    "0122FEF1",
+    "01236CFC",
+    "012463DE",
+    "01247F34",
+    "0124BCAA",
+    "012507EA",
+    "012507EC",
+    "012656F1",
+    "01272AA9",
+    "0128F502",
+    "01291DFF",
+    "01291E00",
+    "012A445D",
+    "012B9A45",
+    "012B9A46",
+    "012C7BD7",
+    "012FA944",
+    "012FD923",
+    "01302B21",
+    "01305422",
+    "01305AF8",
+    "0130C177",
+    "01313692",
+    "013398A5",
+    "0134660E",
+    "01348167",
+    "013570A0",
+    "0136820F",
+    "0137EC93",
+    "0137EC95",
+    "0137EC96",
+    "0137EC97",
+    "0137EC98",
+    "0137EC99",
+    "0137EC9A",
+    "0137EC9B",
+    "01380EC4",
+    "01389E66",
+    "01389E67",
+    "013A3176",
+    "013A9163",
+    "013AACE2",
+    "013AFEED",
+    "0141CCEA",
+    "0143DBEF",
+    "0143FE2A",
+    "01453231",
+    "014934D6",
+    "014B49B9",
+    "014C38CB",
+    "014C83F1",
+    "014CBA97",
+    "014D3587",
+    "014DE049",
+    "014E39A0",
+    "014EBC2D",
+    "01505EE7",
+    "0150BF95",
+    "0151F5FB",
+    "01521173",
+    "0153842D",
+    "0153842E",
+    "01538430",
+    "01538431",
+    "01538432",
+    "01539903",
+    "01547AD2",
+    "01554EC8",
+    "01554EC9",
+    "01554ECA",
+    "01554ECB",
+    "01555C8E",
+    "01555C8F",
+    "01556B0F",
+    "015623EC",
+    "01564624",
+    "0156462F",
+    "015757D3",
+    "010059F4",
+    "015A2702",
+    "015A2705",
+    "015A3B84",
+    "015A5002",
+    "015CBD85",
+    "015CD8D8",
+    "015F4DEF",
+    "016223AD",
+    "010231B8",
+    "010573C9",
+    "01071C3E"
+  ],
+  "verified_messages": [
+    {
+      "fid": "01278A43",
+      "edid": "MOOFindTreasureFunctionScript",
+      "index": 3,
+      "english": "You have found the treasure!",
+      "korean": "보물을 찾았다!"
+    },
+    {
+      "fid": "01278A43",
+      "edid": "MOOFindTreasureFunctionScript",
+      "index": 3,
+      "english": "You dig and dig, but no treasure seems to be here.",
+      "korean": "계속해서 땅을 팠지만 여기에 보물은 없는 것 같다."
+    },
+    {
+      "fid": "01278A43",
+      "edid": "MOOFindTreasureFunctionScript",
+      "index": 3,
+      "english": "You fail to find any treasure.",
+      "korean": "보물을 찾지 못했다."
+    },
+    {
+      "fid": "012C4507",
+      "edid": "MOOOnReleasePickaxeContainerFunctionScript",
+      "index": 3,
+      "english": "You require a more powerful pickaxe to mine Stalhrim Ore!",
+      "korean": "스탈림 광석을 캐려면 더 강력한 곡괭이가 필요하다!"
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "You can't tame this creature as a werewolf.",
+      "korean": "늑대인간일 때는 이 생물을 길들일 수 없다."
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "You can't tame this creature as a vampire.",
+      "korean": "뱀파이어일 때는 이 생물을 길들일 수 없다."
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "You can't tame this creature.",
+      "korean": "이 생물을 길들일 수 없다."
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "That creature cannot be tamed.",
+      "korean": "저 생물은 길들일 수 없다."
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "You can't tame that!",
+      "korean": "그것은 길들일 수 없다!"
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "That animal looks tame already.",
+      "korean": "저 동물은 이미 길들여진 것 같다."
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "You have no chance of taming this creature.",
+      "korean": "이 생물을 길들일 가능성은 없다."
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "You have too many followers to tame that creature.",
+      "korean": "추종자가 너무 많아 저 생물을 길들일 수 없다."
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "You have no chance of taming this creature.",
+      "korean": "이 생물을 길들일 가능성은 없다."
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "You continue to tame the creature.",
+      "korean": "계속해서 생물을 길들인다."
+    },
+    {
+      "fid": "012F8DEE",
+      "edid": "MOOOnReleaseCrookCreatureFunctionScript",
+      "index": 3,
+      "english": "You start to tame the creature.",
+      "korean": "생물을 길들이기 시작한다."
+    },
+    {
+      "fid": "012FCB79",
+      "edid": "MOOMenuScript",
+      "index": 3,
+      "english": "You fail to track anything in the area.",
+      "korean": "주변에서 아무것도 추적하지 못했다."
+    },
+    {
+      "fid": "012FCB79",
+      "edid": "MOOMenuScript",
+      "index": 3,
+      "english": "You have too many followers to take control over this creature.",
+      "korean": "추종자가 너무 많아 이 생물을 지휘할 수 없다."
+    },
+    {
+      "fid": "012FCB79",
+      "edid": "MOOMenuScript",
+      "index": 3,
+      "english": "You do not have any food to give.",
+      "korean": "줄 먹이가 없다."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "Deeds cannot be used in menu mode. Please hotkey the deed and use it in game mode.",
+      "korean": "메뉴에서는 설치 증서를 사용할 수 없습니다. 증서를 단축키에 등록한 뒤 게임 화면에서 사용하십시오."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "You cannot place items while being in the air.",
+      "korean": "공중에서는 물건을 배치할 수 없다."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "You cannot place items while sitting down.",
+      "korean": "앉아 있는 동안에는 물건을 배치할 수 없다."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "You cannot place this item here.",
+      "korean": "이 물건을 여기에 배치할 수 없다."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "You cannot place this item indoors.",
+      "korean": "이 물건을 실내에 배치할 수 없다."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "You cannot place this item outdoors.",
+      "korean": "이 물건을 실외에 배치할 수 없다."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "You cannot place this item here. It's too close to someone else's property.",
+      "korean": "이 물건을 여기에 배치할 수 없다. 다른 사람의 소유지에 너무 가깝다."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "You cannot place this item here. Place it nearer to any building you or your faction owns.",
+      "korean": "이 물건을 여기에 배치할 수 없다. 당신이나 소속 세력이 소유한 건물에 더 가까이 배치하라."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "You cannot place this item here. Place it nearer to any building you own.",
+      "korean": "이 물건을 여기에 배치할 수 없다. 당신이 소유한 건물에 더 가까이 배치하라."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "You cannot place this item here. This property is owned by someone else.",
+      "korean": "이 물건을 여기에 배치할 수 없다. 이곳은 다른 사람의 소유지다."
+    },
+    {
+      "fid": "01346605",
+      "edid": "MOOOnEquipDeedFunctionScript",
+      "index": 3,
+      "english": "You cannot place this item here.",
+      "korean": "이 물건을 여기에 배치할 수 없다."
+    },
+    {
+      "fid": "013599BF",
+      "edid": "MOOOnReleaseTreeFunctionScript",
+      "index": 3,
+      "english": "There's not enough wood here to harvest.",
+      "korean": "여기에는 채취할 나무가 충분하지 않다."
+    },
+    {
+      "fid": "0135B518",
+      "edid": "MOOOnActivateSheepFunctionScript",
+      "index": 3,
+      "english": "You shear the sheep.",
+      "korean": "양털을 깎았다."
+    },
+    {
+      "fid": "0135B518",
+      "edid": "MOOOnActivateSheepFunctionScript",
+      "index": 3,
+      "english": "You require shears to shear the sheep.",
+      "korean": "양털을 깎으려면 가위가 필요하다."
+    },
+    {
+      "fid": "0135B518",
+      "edid": "MOOOnActivateSheepFunctionScript",
+      "index": 3,
+      "english": "There's not enough wool to shear.",
+      "korean": "깎을 양털이 충분하지 않다."
+    },
+    {
+      "fid": "013A45F4",
+      "edid": "MOOOnActivateChickenFunctionScript",
+      "index": 3,
+      "english": "The chicken has laid an egg.",
+      "korean": "닭이 알을 낳았다."
+    },
+    {
+      "fid": "013A45F4",
+      "edid": "MOOOnActivateChickenFunctionScript",
+      "index": 3,
+      "english": "You fail to find anything.",
+      "korean": "아무것도 찾지 못했다."
+    },
+    {
+      "fid": "013A45F4",
+      "edid": "MOOOnActivateChickenFunctionScript",
+      "index": 3,
+      "english": "You fail to find anything.",
+      "korean": "아무것도 찾지 못했다."
+    },
+    {
+      "fid": "013AACE6",
+      "edid": "MOOOnActivateCowFunctionScript",
+      "index": 3,
+      "english": "The cow does not require milking.",
+      "korean": "이 소는 아직 젖을 짤 때가 아니다."
+    },
+    {
+      "fid": "013BE190",
+      "edid": "MOOOnReleaseHandScytheFunctionScript",
+      "index": 3,
+      "english": "You cannot use a Hand Scythe to harvest Nirnroot.",
+      "korean": "손낫으로는 넌루트를 채집할 수 없다."
+    },
+    {
+      "fid": "0142B595",
+      "edid": "MOOOnEquipTrapKitFunctionScript",
+      "index": 3,
+      "english": "Kits cannot be used in menu mode. Please hotkey the kit and use it in game mode.",
+      "korean": "메뉴에서는 도구를 사용할 수 없습니다. 도구를 단축키에 등록한 뒤 게임 화면에서 사용하십시오."
+    },
+    {
+      "fid": "0142B595",
+      "edid": "MOOOnEquipTrapKitFunctionScript",
+      "index": 3,
+      "english": "You require Expert level in Security to place this trap.",
+      "korean": "이 함정을 설치하려면 보안 기술이 전문가 수준이어야 한다."
+    },
+    {
+      "fid": "0142B595",
+      "edid": "MOOOnEquipTrapKitFunctionScript",
+      "index": 3,
+      "english": "You require Journeyman level in Security to place this trap.",
+      "korean": "이 함정을 설치하려면 보안 기술이 숙련자 수준이어야 한다."
+    },
+    {
+      "fid": "0142B595",
+      "edid": "MOOOnEquipTrapKitFunctionScript",
+      "index": 3,
+      "english": "You require Apprentice level in Security to place this trap.",
+      "korean": "이 함정을 설치하려면 보안 기술이 견습생 수준이어야 한다."
+    },
+    {
+      "fid": "0142B595",
+      "edid": "MOOOnEquipTrapKitFunctionScript",
+      "index": 3,
+      "english": "You cannot place this item here.",
+      "korean": "이 물건을 여기에 배치할 수 없다."
+    },
+    {
+      "fid": "0143A54A",
+      "edid": "MOOUpdateDailyEventsFunctionScript",
+      "index": 3,
+      "english": "You have been expelled from the Morag Tong.",
+      "korean": "모락 통에서 추방되었다."
+    },
+    {
+      "fid": "0145F26F",
+      "edid": "MOOUpdateFactionRanksLegionFunctionScript",
+      "index": 3,
+      "english": "You have been removed as a member of the Imperial Legion.",
+      "korean": "제국군에서 제명되었다."
+    },
+    {
+      "fid": "0145F26F",
+      "edid": "MOOUpdateFactionRanksLegionFunctionScript",
+      "index": 3,
+      "english": "You are now a member of the Imperial Legion.",
+      "korean": "제국군의 일원이 되었다."
+    },
+    {
+      "fid": "0150B1E4",
+      "edid": "MOOTestOutpostFunctionScript",
+      "index": 3,
+      "english": "LEVER ON WRONG TILE!!",
+      "korean": "레버가 잘못된 타일에 있음!!"
+    },
+    {
+      "fid": "0150B1E4",
+      "edid": "MOOTestOutpostFunctionScript",
+      "index": 3,
+      "english": "PLATE ON WRONG TILE!!",
+      "korean": "발판이 잘못된 타일에 있음!!"
+    },
+    {
+      "fid": "0151816D",
+      "edid": "MOOOutpostCreateEventGetAngleFunctionScript",
+      "index": 3,
+      "english": "mytileid: %.0f does not exist!",
+      "korean": "mytileid: %.0f이(가) 존재하지 않음!"
+    },
+    {
+      "fid": "01000ED5",
+      "edid": "MOOGetGameLoadedFunctionScript",
+      "index": 3,
+      "english": "Maskar's Oblivion Overhaul requires OBSE 21 or higher. Please upgrade to the latest version.",
+      "korean": "Maskar's Oblivion Overhaul에는 OBSE 21 이상이 필요합니다. 최신 버전으로 업데이트하십시오."
+    },
+    {
+      "fid": "01000ED5",
+      "edid": "MOOGetGameLoadedFunctionScript",
+      "index": 3,
+      "english": "Maskar's Oblivion Overhaul is not compatibile with this savegame! Please start a new game, or install v4.9.4.2.",
+      "korean": "Maskar's Oblivion Overhaul과 호환되지 않는 저장 파일입니다. 새 게임을 시작하거나 4.x 버전을 설치하세요."
+    },
+    {
+      "fid": "01593E97",
+      "edid": "MOOOnEquipImbuementToolFunctionScript",
+      "index": 3,
+      "english": "You do not have any Varla Stones.",
+      "korean": "발라 스톤이 없다."
+    },
+    {
+      "fid": "01593E9A",
+      "edid": "MOOOnEquipImbuementToolImbueFunctionScript",
+      "index": 3,
+      "english": "You do not have any items unequipped that require imbuing.",
+      "korean": "장비하지 않은 물건 중 힘을 주입할 대상이 없다."
+    },
+    {
+      "fid": "01684980",
+      "edid": "MOOSpellWerewolfTypeChangerFunctionScript",
+      "index": 3,
+      "english": "You are now in the Nord Faction",
+      "korean": "노드 세력에 합류했다"
+    },
+    {
+      "fid": "01684980",
+      "edid": "MOOSpellWerewolfTypeChangerFunctionScript",
+      "index": 3,
+      "english": "You are now in the Dunmer Faction",
+      "korean": "던머 세력에 합류했다"
+    },
+    {
+      "fid": "01684980",
+      "edid": "MOOSpellWerewolfTypeChangerFunctionScript",
+      "index": 3,
+      "english": "You are now in the Argonian Faction",
+      "korean": "아르고니안 세력에 합류했다"
+    },
+    {
+      "fid": "01684980",
+      "edid": "MOOSpellWerewolfTypeChangerFunctionScript",
+      "index": 3,
+      "english": "You are now in the Orc Faction",
+      "korean": "오크 세력에 합류했다"
+    },
+    {
+      "fid": "01684980",
+      "edid": "MOOSpellWerewolfTypeChangerFunctionScript",
+      "index": 3,
+      "english": "You are now in the Bosmer Faction",
+      "korean": "보스머 세력에 합류했다"
+    },
+    {
+      "fid": "01696F92",
+      "edid": "MOODoStartGamemodeWakeUpWerewolfDiseaseFunctionScript",
+      "index": 3,
+      "english": "You dream of a blue moon, and of a man who is less than a man.",
+      "korean": "푸른 달과, 온전한 인간이 아닌 자가 꿈에 나타난다."
+    },
+    {
+      "fid": "01696F92",
+      "edid": "MOODoStartGamemodeWakeUpWerewolfDiseaseFunctionScript",
+      "index": 3,
+      "english": "You dream of a full moon, and of a man who is less than a man.",
+      "korean": "보름달과, 온전한 인간이 아닌 자가 꿈에 나타난다."
+    },
+    {
+      "fid": "01696F92",
+      "edid": "MOODoStartGamemodeWakeUpWerewolfDiseaseFunctionScript",
+      "index": 3,
+      "english": "You dream of a black moon, and of a man who is less than a man.",
+      "korean": "검은 달과, 온전한 인간이 아닌 자가 꿈에 나타난다."
+    },
+    {
+      "fid": "01696F92",
+      "edid": "MOODoStartGamemodeWakeUpWerewolfDiseaseFunctionScript",
+      "index": 3,
+      "english": "You dream of a blood moon, and of a man who is less than a man.",
+      "korean": "핏빛 달과, 온전한 인간이 아닌 자가 꿈에 나타난다."
+    },
+    {
+      "fid": "01696F92",
+      "edid": "MOODoStartGamemodeWakeUpWerewolfDiseaseFunctionScript",
+      "index": 3,
+      "english": "You dream of a wolf howling at the moon, and of a man who is less than a man.",
+      "korean": "달을 향해 울부짖는 늑대와, 온전한 인간이 아닌 자가 꿈에 나타난다."
+    },
+    {
+      "fid": "0169DD0D",
+      "edid": "MOOWerewolfApplyCureFunctionScript",
+      "index": 3,
+      "english": "Your lycanthropy has been cured.",
+      "korean": "늑대인간병이 치료되었다."
+    },
+    {
+      "fid": "0169DD0E",
+      "edid": "MOOOnDrinkWerewolfCurePotionByPlayerFunctionScript",
+      "index": 3,
+      "english": "The potion appears to have no effect.",
+      "korean": "물약에 아무 효과도 없는 것 같다."
+    },
+    {
+      "fid": "016CBFAA",
+      "edid": "MOOWerewolfUpdateBloodmoonFunctionScript",
+      "index": 3,
+      "english": "The Bloodmoon has ended. The moon is returning to its normal color and the hunt has concluded.",
+      "korean": "핏빛 달이 사라졌다. 달이 본래 색을 되찾고 사냥도 막을 내렸다."
+    },
+    {
+      "fid": "016CBFAA",
+      "edid": "MOOWerewolfUpdateBloodmoonFunctionScript",
+      "index": 3,
+      "english": "The Bloodmoon rises again and Hircine's hounds will walk the lands.",
+      "korean": "핏빛 달이 다시 떠오르고 허씬의 사냥개들이 대지를 누빌 것이다."
+    },
+    {
+      "fid": "016CEF84",
+      "edid": "MOOOnEquipBookPartFunctionScript",
+      "index": 3,
+      "english": "You combine the book parts to create a new spellbook!",
+      "korean": "책의 조각들을 합쳐 새 마법서를 만들었다!"
+    },
+    {
+      "fid": "016CEF84",
+      "edid": "MOOOnEquipBookPartFunctionScript",
+      "index": 3,
+      "english": "You do not have all the parts to this spellbook.",
+      "korean": "이 마법서의 조각을 모두 갖고 있지 않다."
+    },
+    {
+      "fid": "01068CA1",
+      "edid": "MOOBashLockFunctionScript",
+      "index": 3,
+      "english": "You cannot break this lock.",
+      "korean": "이 자물쇠는 부술 수 없다."
+    }
+  ],
+  "ini_files": {
+    "Maskar's Oblivion Overhaul for craft resources.ini": {
+      "sha256": "b39d9be016247ab8d3b36ce31bb93c31d82e282ca7dd4271c412b8bc1696de1b",
+      "lines": [
+        {
+          "index": 133,
+          "source": "set MOO.ini_object_name to sv_Construct \"Wool\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"양털\"\r\n"
+        },
+        {
+          "index": 143,
+          "source": "set MOO.ini_object_name to sv_Construct \"Yarn\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"실\"\r\n"
+        },
+        {
+          "index": 153,
+          "source": "set MOO.ini_object_name to sv_Construct \"Cloth\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"천\"\r\n"
+        },
+        {
+          "index": 194,
+          "source": "set MOO.ini_object_name to sv_Construct \"Animal Pelt\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"짐승 가죽\"\r\n"
+        },
+        {
+          "index": 287,
+          "source": "set MOO.ini_object_name to sv_Construct \"Leather\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"가죽\"\r\n"
+        },
+        {
+          "index": 297,
+          "source": "set MOO.ini_object_name to sv_Construct \"Leather Strip\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"가죽 끈\"\r\n"
+        },
+        {
+          "index": 307,
+          "source": "set MOO.ini_object_name to sv_Construct \"Log\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"통나무\"\r\n"
+        },
+        {
+          "index": 317,
+          "source": "set MOO.ini_object_name to sv_Construct \"Board\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"널빤지\"\r\n"
+        },
+        {
+          "index": 327,
+          "source": "set MOO.ini_object_name to sv_Construct \"Stone\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"돌\"\r\n"
+        },
+        {
+          "index": 337,
+          "source": "set MOO.ini_object_name to sv_Construct \"Clay\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"점토\"\r\n"
+        },
+        {
+          "index": 347,
+          "source": "set MOO.ini_object_name to sv_Construct \"Sand\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"모래\"\r\n"
+        },
+        {
+          "index": 357,
+          "source": "set MOO.ini_object_name to sv_Construct \"Ash\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"재\"\r\n"
+        },
+        {
+          "index": 367,
+          "source": "set MOO.ini_object_name to sv_Construct \"Fat\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"지방\"\r\n"
+        },
+        {
+          "index": 377,
+          "source": "set MOO.ini_object_name to sv_Construct \"Wax\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"밀랍\"\r\n"
+        },
+        {
+          "index": 390,
+          "source": "set MOO.ini_object_name to sv_Construct \"Corundum Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"강옥 광석\"\r\n"
+        },
+        {
+          "index": 398,
+          "source": "set MOO.ini_object_name to sv_Construct \"Dwarven Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"드워프제 광석\"\r\n"
+        },
+        {
+          "index": 406,
+          "source": "set MOO.ini_object_name to sv_Construct \"Ebony Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"에보니 광석\"\r\n"
+        },
+        {
+          "index": 417,
+          "source": "set MOO.ini_object_name to sv_Construct \"Gold Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"금 광석\"\r\n"
+        },
+        {
+          "index": 433,
+          "source": "set MOO.ini_object_name to sv_Construct \"Iron Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"철 광석\"\r\n"
+        },
+        {
+          "index": 441,
+          "source": "set MOO.ini_object_name to sv_Construct \"Malachite Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"공작석 광석\"\r\n"
+        },
+        {
+          "index": 452,
+          "source": "set MOO.ini_object_name to sv_Construct \"Moonstone Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"월장석 광석\"\r\n"
+        },
+        {
+          "index": 460,
+          "source": "set MOO.ini_object_name to sv_Construct \"Orichalcum Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"오리칼쿰 광석\"\r\n"
+        },
+        {
+          "index": 468,
+          "source": "set MOO.ini_object_name to sv_Construct \"Quicksilver Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"수은 광석\"\r\n"
+        },
+        {
+          "index": 476,
+          "source": "set MOO.ini_object_name to sv_Construct \"Silver Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"은 광석\"\r\n"
+        },
+        {
+          "index": 492,
+          "source": "set MOO.ini_object_name to sv_Construct \"Stalhrim Ore\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"스탈림 광석\"\r\n"
+        },
+        {
+          "index": 508,
+          "source": "set MOO.ini_object_name to sv_Construct \"Corundum Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"강옥 주괴\"\r\n"
+        },
+        {
+          "index": 516,
+          "source": "set MOO.ini_object_name to sv_Construct \"Dwarven Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"드워프제 주괴\"\r\n"
+        },
+        {
+          "index": 524,
+          "source": "set MOO.ini_object_name to sv_Construct \"Ebony Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"에보니 주괴\"\r\n"
+        },
+        {
+          "index": 532,
+          "source": "set MOO.ini_object_name to sv_Construct \"Gold Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"금 주괴\"\r\n"
+        },
+        {
+          "index": 545,
+          "source": "set MOO.ini_object_name to sv_Construct \"Iron Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"철 주괴\"\r\n"
+        },
+        {
+          "index": 556,
+          "source": "set MOO.ini_object_name to sv_Construct \"Malachite Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"공작석 주괴\"\r\n"
+        },
+        {
+          "index": 564,
+          "source": "set MOO.ini_object_name to sv_Construct \"Moonstone Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"월장석 주괴\"\r\n"
+        },
+        {
+          "index": 572,
+          "source": "set MOO.ini_object_name to sv_Construct \"Orichalcum Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"오리칼쿰 주괴\"\r\n"
+        },
+        {
+          "index": 580,
+          "source": "set MOO.ini_object_name to sv_Construct \"Quicksilver Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"수은 주괴\"\r\n"
+        },
+        {
+          "index": 588,
+          "source": "set MOO.ini_object_name to sv_Construct \"Silver Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"은 주괴\"\r\n"
+        },
+        {
+          "index": 596,
+          "source": "set MOO.ini_object_name to sv_Construct \"Steel Ingot\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"강철 주괴\"\r\n"
+        },
+        {
+          "index": 609,
+          "source": "set MOO.ini_object_name to sv_Construct \"Varla Fragment\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"발라 파편\"\r\n"
+        },
+        {
+          "index": 617,
+          "source": "set MOO.ini_object_name to sv_Construct \"Welkynd Fragment\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"웰킨드 파편\"\r\n"
+        },
+        {
+          "index": 625,
+          "source": "set MOO.ini_object_name to sv_Construct \"Meteoric Iron\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"운철\"\r\n"
+        },
+        {
+          "index": 638,
+          "source": "set MOO.ini_object_name to sv_Construct \"Gold Rod\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"금 막대\"\r\n"
+        },
+        {
+          "index": 646,
+          "source": "set MOO.ini_object_name to sv_Construct \"Silver Rod\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"은 막대\"\r\n"
+        },
+        {
+          "index": 659,
+          "source": "set MOO.ini_object_name to sv_Construct \"Shaft\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"화살대\"\r\n"
+        },
+        {
+          "index": 672,
+          "source": "set MOO.ini_object_name to sv_Construct \"Feather\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"깃털\"\r\n"
+        },
+        {
+          "index": 680,
+          "source": "set MOO.ini_object_name to sv_Construct \"Ebony Arrow Head\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"에보니 화살촉\"\r\n"
+        },
+        {
+          "index": 688,
+          "source": "set MOO.ini_object_name to sv_Construct \"Elven Arrow Head\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"엘프제 화살촉\"\r\n"
+        },
+        {
+          "index": 696,
+          "source": "set MOO.ini_object_name to sv_Construct \"Glass Arrow Head\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"글래스 화살촉\"\r\n"
+        },
+        {
+          "index": 704,
+          "source": "set MOO.ini_object_name to sv_Construct \"Iron Arrow Head\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"철 화살촉\"\r\n"
+        },
+        {
+          "index": 712,
+          "source": "set MOO.ini_object_name to sv_Construct \"Silver Arrow Head\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"은 화살촉\"\r\n"
+        },
+        {
+          "index": 720,
+          "source": "set MOO.ini_object_name to sv_Construct \"Steel Arrow Head\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"강철 화살촉\"\r\n"
+        },
+        {
+          "index": 733,
+          "source": "set MOO.ini_object_name to sv_Construct \"Diamond\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"다이아몬드\"\r\n"
+        },
+        {
+          "index": 741,
+          "source": "set MOO.ini_object_name to sv_Construct \"Emerald\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"에메랄드\"\r\n"
+        },
+        {
+          "index": 749,
+          "source": "set MOO.ini_object_name to sv_Construct \"Pearl\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"진주\"\r\n"
+        },
+        {
+          "index": 757,
+          "source": "set MOO.ini_object_name to sv_Construct \"Ruby\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"루비\"\r\n"
+        },
+        {
+          "index": 765,
+          "source": "set MOO.ini_object_name to sv_Construct \"Sapphire\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"사파이어\"\r\n"
+        },
+        {
+          "index": 773,
+          "source": "set MOO.ini_object_name to sv_Construct \"Topaz\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"토파즈\"\r\n"
+        },
+        {
+          "index": 786,
+          "source": "set MOO.ini_object_name to sv_Construct \"Grapes\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"포도\"\r\n"
+        },
+        {
+          "index": 794,
+          "source": "set MOO.ini_object_name to sv_Construct \"Wheat Grain\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"밀알\"\r\n"
+        },
+        {
+          "index": 802,
+          "source": "set MOO.ini_object_name to sv_Construct \"Egg\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"알\"\r\n"
+        },
+        {
+          "index": 810,
+          "source": "set MOO.ini_object_name to sv_Construct \"Potato\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"감자\"\r\n"
+        },
+        {
+          "index": 818,
+          "source": "set MOO.ini_object_name to sv_Construct \"Flour\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"밀가루\"\r\n"
+        },
+        {
+          "index": 826,
+          "source": "set MOO.ini_object_name to sv_Construct \"Beef\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"쇠고기\"\r\n"
+        },
+        {
+          "index": 834,
+          "source": "set MOO.ini_object_name to sv_Construct \"Boar Meat\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"멧돼지 고기\"\r\n"
+        },
+        {
+          "index": 842,
+          "source": "set MOO.ini_object_name to sv_Construct \"Crab Meat\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"게살\"\r\n"
+        },
+        {
+          "index": 850,
+          "source": "set MOO.ini_object_name to sv_Construct \"Mutton\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"양고기\"\r\n"
+        },
+        {
+          "index": 858,
+          "source": "set MOO.ini_object_name to sv_Construct \"Venison\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"사슴고기\"\r\n"
+        },
+        {
+          "index": 866,
+          "source": "set MOO.ini_object_name to sv_Construct \"Cod Fillet\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"대구 살코기\"\r\n"
+        },
+        {
+          "index": 874,
+          "source": "set MOO.ini_object_name to sv_Construct \"Guitar Fish Fillet\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"가래상어 살코기\"\r\n"
+        },
+        {
+          "index": 882,
+          "source": "set MOO.ini_object_name to sv_Construct \"Marlin Fillet\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"청새치 살코기\"\r\n"
+        },
+        {
+          "index": 890,
+          "source": "set MOO.ini_object_name to sv_Construct \"Red Snapper Fillet\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"붉은퉁돔 살코기\"\r\n"
+        },
+        {
+          "index": 898,
+          "source": "set MOO.ini_object_name to sv_Construct \"Shark Fillet\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"상어 살코기\"\r\n"
+        },
+        {
+          "index": 906,
+          "source": "set MOO.ini_object_name to sv_Construct \"Tuna Fillet\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"참치 살코기\"\r\n"
+        },
+        {
+          "index": 919,
+          "source": "set MOO.ini_object_name to sv_Construct \"Pitcher of Water\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물 주전자\"\r\n"
+        },
+        {
+          "index": 927,
+          "source": "set MOO.ini_object_name to sv_Construct \"Pitcher of Milk\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"우유 주전자\"\r\n"
+        },
+        {
+          "index": 936,
+          "source": "set MOO.ini_object_name to sv_Construct \"Weak Poison of Fire Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"약한 화염 피해 독약\"\r\n"
+        },
+        {
+          "index": 944,
+          "source": "set MOO.ini_object_name to sv_Construct \"Poison of Fire Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"화염 피해 독약\"\r\n"
+        },
+        {
+          "index": 952,
+          "source": "set MOO.ini_object_name to sv_Construct \"Strong Poison of Fire Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"강력한 화염 피해 독약\"\r\n"
+        },
+        {
+          "index": 960,
+          "source": "set MOO.ini_object_name to sv_Construct \"Lethal Poison of Fire Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"치명적인 화염 피해 독약\"\r\n"
+        },
+        {
+          "index": 968,
+          "source": "set MOO.ini_object_name to sv_Construct \"Weak Poison of Frost Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"약한 냉기 피해 독약\"\r\n"
+        },
+        {
+          "index": 976,
+          "source": "set MOO.ini_object_name to sv_Construct \"Poison of Frost Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"냉기 피해 독약\"\r\n"
+        },
+        {
+          "index": 984,
+          "source": "set MOO.ini_object_name to sv_Construct \"Strong Poison of Frost Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"강력한 냉기 피해 독약\"\r\n"
+        },
+        {
+          "index": 992,
+          "source": "set MOO.ini_object_name to sv_Construct \"Lethal Poison of Frost Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"치명적인 냉기 피해 독약\"\r\n"
+        },
+        {
+          "index": 1000,
+          "source": "set MOO.ini_object_name to sv_Construct \"Weak Poison of Toxic Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"약한 독성 피해 독약\"\r\n"
+        },
+        {
+          "index": 1008,
+          "source": "set MOO.ini_object_name to sv_Construct \"Poison of Toxic Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"독성 피해 독약\"\r\n"
+        },
+        {
+          "index": 1016,
+          "source": "set MOO.ini_object_name to sv_Construct \"Strong Poison of Toxic Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"강력한 독성 피해 독약\"\r\n"
+        },
+        {
+          "index": 1024,
+          "source": "set MOO.ini_object_name to sv_Construct \"Lethal Poison of Toxic Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"치명적인 독성 피해 독약\"\r\n"
+        },
+        {
+          "index": 1032,
+          "source": "set MOO.ini_object_name to sv_Construct \"Weak Poison of Shock Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"약한 쇼크 피해 독약\"\r\n"
+        },
+        {
+          "index": 1040,
+          "source": "set MOO.ini_object_name to sv_Construct \"Poison of Shock Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"쇼크 피해 독약\"\r\n"
+        },
+        {
+          "index": 1048,
+          "source": "set MOO.ini_object_name to sv_Construct \"Strong Poison of Shock Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"강력한 쇼크 피해 독약\"\r\n"
+        },
+        {
+          "index": 1056,
+          "source": "set MOO.ini_object_name to sv_Construct \"Lethal Poison of Shock Damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"치명적인 쇼크 피해 독약\"\r\n"
+        },
+        {
+          "index": 1069,
+          "source": "set MOO.ini_object_name to sv_Construct \"Black Lichen\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"검은 지의류\"\r\n"
+        },
+        {
+          "index": 1077,
+          "source": "set MOO.ini_object_name to sv_Construct \"Green Lichen\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"녹색 지의류\"\r\n"
+        },
+        {
+          "index": 1085,
+          "source": "set MOO.ini_object_name to sv_Construct \"Red Lichen\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"붉은 지의류\"\r\n"
+        },
+        {
+          "index": 1098,
+          "source": "set MOO.ini_object_name to sv_Construct \"Black Scales\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"검은 비늘\"\r\n"
+        },
+        {
+          "index": 1106,
+          "source": "set MOO.ini_object_name to sv_Construct \"Blue Scales\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"파란 비늘\"\r\n"
+        },
+        {
+          "index": 1114,
+          "source": "set MOO.ini_object_name to sv_Construct \"Green Scales\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"녹색 비늘\"\r\n"
+        },
+        {
+          "index": 1122,
+          "source": "set MOO.ini_object_name to sv_Construct \"Red Scales\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"빨간 비늘\"\r\n"
+        },
+        {
+          "index": 1130,
+          "source": "set MOO.ini_object_name to sv_Construct \"White Scales\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"흰 비늘\"\r\n"
+        },
+        {
+          "index": 1141,
+          "source": "set MOO.ini_object_name to sv_Construct \"Bone\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"뼈\"\r\n"
+        },
+        {
+          "index": 1158,
+          "source": "set MOO.ini_object_name to sv_Construct \"Parchment\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"양피지\"\r\n"
+        },
+        {
+          "index": 1169,
+          "source": "set MOO.ini_object_name to sv_Construct \"Inkwell\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"잉크병\"\r\n"
+        }
+      ]
+    },
+    "Maskar's Oblivion Overhaul for craft tools.ini": {
+      "sha256": "b07a808fda64ecd1060001f95e9f30ff7c24f3dcdbbf0f3fada5389499c5e3db",
+      "lines": [
+        {
+          "index": 46,
+          "source": "set MOO.ini_object_name to sv_Construct \"Well\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"우물\"\r\n"
+        },
+        {
+          "index": 90,
+          "source": "set MOO.ini_object_name to sv_Construct \"Fountain\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"분수\"\r\n"
+        },
+        {
+          "index": 122,
+          "source": "set MOO.ini_object_name to sv_Construct \"Keg\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"작은 술통\"\r\n"
+        },
+        {
+          "index": 144,
+          "source": "set MOO.ini_object_name to sv_Construct \"Water Barrel\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물통\"\r\n"
+        },
+        {
+          "index": 158,
+          "source": "set MOO.ini_object_name to sv_Construct \"Huge Barrel\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"대형 통\"\r\n"
+        },
+        {
+          "index": 175,
+          "source": "set MOO.ini_object_name to sv_Construct \"Forge\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"대장간 화덕\"\r\n"
+        },
+        {
+          "index": 206,
+          "source": "set MOO.ini_object_name to sv_Construct \"Anvil\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"모루\"\r\n"
+        },
+        {
+          "index": 229,
+          "source": "set MOO.ini_object_name to sv_Construct \"Tanning Rack\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"무두질 받침대\"\r\n"
+        },
+        {
+          "index": 239,
+          "source": "set MOO.ini_object_name to sv_Construct \"Saw Pit\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"톱질 작업대\"\r\n"
+        },
+        {
+          "index": 249,
+          "source": "set MOO.ini_object_name to sv_Construct \"Pit Saw\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"목공용 큰톱\"\r\n"
+        },
+        {
+          "index": 259,
+          "source": "set MOO.ini_object_name to sv_Construct \"Spinning Wheel\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물레\"\r\n"
+        },
+        {
+          "index": 269,
+          "source": "set MOO.ini_object_name to sv_Construct \"Wool Barrel\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"양털 통\"\r\n"
+        },
+        {
+          "index": 279,
+          "source": "set MOO.ini_object_name to sv_Construct \"Loom\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"베틀\"\r\n"
+        },
+        {
+          "index": 289,
+          "source": "set MOO.ini_object_name to sv_Construct \"Shuttle and Cloth\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"북과 천\"\r\n"
+        },
+        {
+          "index": 299,
+          "source": "set MOO.ini_object_name to sv_Construct \"Workbench\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"작업대\"\r\n"
+        },
+        {
+          "index": 309,
+          "source": "set MOO.ini_object_name to sv_Construct \"Carpenter's Tools\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"목공 도구\"\r\n"
+        },
+        {
+          "index": 319,
+          "source": "set MOO.ini_object_name to sv_Construct \"Wine Maker\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"포도주 양조기\"\r\n"
+        },
+        {
+          "index": 329,
+          "source": "set MOO.ini_object_name to sv_Construct \"Wine Barrel\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"포도주 통\"\r\n"
+        },
+        {
+          "index": 339,
+          "source": "set MOO.ini_object_name to sv_Construct \"Sewing Kit\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"바느질 도구\"\r\n"
+        },
+        {
+          "index": 349,
+          "source": "set MOO.ini_object_name to sv_Construct \"Tinker's Tools\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"세공 도구\"\r\n"
+        },
+        {
+          "index": 359,
+          "source": "set MOO.ini_object_name to sv_Construct \"Fletching Jig\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"화살 제작 지그\"\r\n"
+        },
+        {
+          "index": 369,
+          "source": "set MOO.ini_object_name to sv_Construct \"Scissors\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"가위\"\r\n"
+        },
+        {
+          "index": 382,
+          "source": "set MOO.ini_object_name to sv_Construct \"Grain Grinder\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"곡물 분쇄기\"\r\n"
+        },
+        {
+          "index": 392,
+          "source": "set MOO.ini_object_name to sv_Construct \"Rolling Pin\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"밀대\"\r\n"
+        },
+        {
+          "index": 402,
+          "source": "set MOO.ini_object_name to sv_Construct \"Skillet\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"프라이팬\"\r\n"
+        },
+        {
+          "index": 412,
+          "source": "set MOO.ini_object_name to sv_Construct \"Quill\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"깃펜\"\r\n"
+        }
+      ]
+    },
+    "Maskar's Oblivion Overhaul for totems.ini": {
+      "sha256": "525e4860af213730f8d00a2d4edeee7698a741a6667cd4e2051080bb34dd5f45",
+      "lines": [
+        {
+          "index": 150,
+          "source": "set MOO.ini_object_name to sv_Construct \"Frozen Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"얼어붙은 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 157,
+          "source": "set MOO.ini_object_name to sv_Construct \"Burning Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"불타는 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 164,
+          "source": "set MOO.ini_object_name to sv_Construct \"Toxic Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"독성의 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 171,
+          "source": "set MOO.ini_object_name to sv_Construct \"Savage Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"흉포한 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 178,
+          "source": "set MOO.ini_object_name to sv_Construct \"Wild Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"야생의 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 185,
+          "source": "set MOO.ini_object_name to sv_Construct \"Shivering Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"떨리는 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 192,
+          "source": "set MOO.ini_object_name to sv_Construct \"Sparking Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"불꽃 튀는 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 199,
+          "source": "set MOO.ini_object_name to sv_Construct \"Infectious Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"전염성 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 206,
+          "source": "set MOO.ini_object_name to sv_Construct \"Shocking Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"감전시키는 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 213,
+          "source": "set MOO.ini_object_name to sv_Construct \"Frenzied Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"광분한 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 220,
+          "source": "set MOO.ini_object_name to sv_Construct \"Chilling Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"오싹한 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 227,
+          "source": "set MOO.ini_object_name to sv_Construct \"Flaring Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"타오르는 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 234,
+          "source": "set MOO.ini_object_name to sv_Construct \"Venomous Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"맹독의 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 241,
+          "source": "set MOO.ini_object_name to sv_Construct \"Raging Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"격노한 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 248,
+          "source": "set MOO.ini_object_name to sv_Construct \"Feral Heart of the Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"야성의 늑대의 심장\"\r\n"
+        },
+        {
+          "index": 258,
+          "source": "set MOO.ini_object_name to sv_Construct \"Precision Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"정밀함 토템\"\r\n"
+        },
+        {
+          "index": 264,
+          "source": "set MOO.ini_object_name to sv_Construct \"Puncture Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"관통 토템\"\r\n"
+        },
+        {
+          "index": 270,
+          "source": "set MOO.ini_object_name to sv_Construct \"Maim Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"불구 토템\"\r\n"
+        },
+        {
+          "index": 276,
+          "source": "set MOO.ini_object_name to sv_Construct \"Brutality Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"잔혹함 토템\"\r\n"
+        },
+        {
+          "index": 282,
+          "source": "set MOO.ini_object_name to sv_Construct \"Heavy Strike Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"강타 토템\"\r\n"
+        },
+        {
+          "index": 288,
+          "source": "set MOO.ini_object_name to sv_Construct \"Perforate Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"천공 토템\"\r\n"
+        },
+        {
+          "index": 294,
+          "source": "set MOO.ini_object_name to sv_Construct \"Vampiric Touch Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"흡혈의 손길 토템\"\r\n"
+        },
+        {
+          "index": 298,
+          "source": "set MOO.ini_object_name to sv_Construct \"Fire Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"화염 토템\"\r\n"
+        },
+        {
+          "index": 304,
+          "source": "set MOO.ini_object_name to sv_Construct \"Burning Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"연소 토템\"\r\n"
+        },
+        {
+          "index": 310,
+          "source": "set MOO.ini_object_name to sv_Construct \"Immolate Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"소각 토템\"\r\n"
+        },
+        {
+          "index": 316,
+          "source": "set MOO.ini_object_name to sv_Construct \"Ignite Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"발화 토템\"\r\n"
+        },
+        {
+          "index": 322,
+          "source": "set MOO.ini_object_name to sv_Construct \"Combustion Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"연소 폭발 토템\"\r\n"
+        },
+        {
+          "index": 328,
+          "source": "set MOO.ini_object_name to sv_Construct \"Frost Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"냉기 토템\"\r\n"
+        },
+        {
+          "index": 334,
+          "source": "set MOO.ini_object_name to sv_Construct \"Bonechill Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"뼛속 냉기 토템\"\r\n"
+        },
+        {
+          "index": 341,
+          "source": "set MOO.ini_object_name to sv_Construct \"Hypothermia Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"저체온증 토템\"\r\n"
+        },
+        {
+          "index": 347,
+          "source": "set MOO.ini_object_name to sv_Construct \"Cold Snap Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"한파 토템\"\r\n"
+        },
+        {
+          "index": 353,
+          "source": "set MOO.ini_object_name to sv_Construct \"Shock Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"쇼크 토템\"\r\n"
+        },
+        {
+          "index": 359,
+          "source": "set MOO.ini_object_name to sv_Construct \"Spark Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"불꽃 토템\"\r\n"
+        },
+        {
+          "index": 366,
+          "source": "set MOO.ini_object_name to sv_Construct \"Overcharge Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"과충전 토템\"\r\n"
+        },
+        {
+          "index": 372,
+          "source": "set MOO.ini_object_name to sv_Construct \"Static Strike Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"정전기 타격 토템\"\r\n"
+        },
+        {
+          "index": 378,
+          "source": "set MOO.ini_object_name to sv_Construct \"Conductivity Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"전도성 토템\"\r\n"
+        },
+        {
+          "index": 384,
+          "source": "set MOO.ini_object_name to sv_Construct \"Poison Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"독 토템\"\r\n"
+        },
+        {
+          "index": 390,
+          "source": "set MOO.ini_object_name to sv_Construct \"Vile Toxins Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"사악한 독 토템\"\r\n"
+        },
+        {
+          "index": 395,
+          "source": "set MOO.ini_object_name to sv_Construct \"Agony Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"고통 토템\"\r\n"
+        },
+        {
+          "index": 402,
+          "source": "set MOO.ini_object_name to sv_Construct \"Venomous Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"맹독 토템\"\r\n"
+        },
+        {
+          "index": 408,
+          "source": "set MOO.ini_object_name to sv_Construct \"Infernal Strike Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"지옥불 타격 토템\"\r\n"
+        },
+        {
+          "index": 414,
+          "source": "set MOO.ini_object_name to sv_Construct \"Glacial Strike Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"빙하 타격 토템\"\r\n"
+        },
+        {
+          "index": 420,
+          "source": "set MOO.ini_object_name to sv_Construct \"Pestilent Strike Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"역병 타격 토템\"\r\n"
+        },
+        {
+          "index": 426,
+          "source": "set MOO.ini_object_name to sv_Construct \"Frostbite Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"동상 토템\"\r\n"
+        },
+        {
+          "index": 432,
+          "source": "set MOO.ini_object_name to sv_Construct \"Lightning Strike Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"번개 타격 토템\"\r\n"
+        },
+        {
+          "index": 438,
+          "source": "set MOO.ini_object_name to sv_Construct \"Septic Shock Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"패혈성 쇼크 토템\"\r\n"
+        },
+        {
+          "index": 444,
+          "source": "set MOO.ini_object_name to sv_Construct \"Hydrosphere Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물의 구체 토템\"\r\n"
+        },
+        {
+          "index": 450,
+          "source": "set MOO.ini_object_name to sv_Construct \"Conviction Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"신념 토템\"\r\n"
+        },
+        {
+          "index": 456,
+          "source": "set MOO.ini_object_name to sv_Construct \"Melting Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"융해 토템\"\r\n"
+        },
+        {
+          "index": 462,
+          "source": "set MOO.ini_object_name to sv_Construct \"Withering Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"위축 토템\"\r\n"
+        },
+        {
+          "index": 468,
+          "source": "set MOO.ini_object_name to sv_Construct \"Predator Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"포식자 토템\"\r\n"
+        },
+        {
+          "index": 475,
+          "source": "set MOO.ini_object_name to sv_Construct \"Intimidating Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"위협 토템\"\r\n"
+        },
+        {
+          "index": 480,
+          "source": "set MOO.ini_object_name to sv_Construct \"Meat Shield Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"고기 방패 토템\"\r\n"
+        },
+        {
+          "index": 486,
+          "source": "set MOO.ini_object_name to sv_Construct \"Hunter's Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"사냥꾼의 토템\"\r\n"
+        },
+        {
+          "index": 492,
+          "source": "set MOO.ini_object_name to sv_Construct \"Ambush Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"매복 토템\"\r\n"
+        },
+        {
+          "index": 497,
+          "source": "set MOO.ini_object_name to sv_Construct \"Assassin Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"암살자 토템\"\r\n"
+        },
+        {
+          "index": 502,
+          "source": "set MOO.ini_object_name to sv_Construct \"Shattering Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"분쇄 토템\"\r\n"
+        },
+        {
+          "index": 508,
+          "source": "set MOO.ini_object_name to sv_Construct \"Vitality Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"활력 토템\"\r\n"
+        },
+        {
+          "index": 513,
+          "source": "set MOO.ini_object_name to sv_Construct \"Bloodthirst Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 굶주림 토템\"\r\n"
+        },
+        {
+          "index": 517,
+          "source": "set MOO.ini_object_name to sv_Construct \"Bloodlust Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 토템\"\r\n"
+        },
+        {
+          "index": 522,
+          "source": "set MOO.ini_object_name to sv_Construct \"Haste Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"신속 토템\"\r\n"
+        },
+        {
+          "index": 527,
+          "source": "set MOO.ini_object_name to sv_Construct \"Gorging Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"포식 토템\"\r\n"
+        },
+        {
+          "index": 532,
+          "source": "set MOO.ini_object_name to sv_Construct \"Feeding Frenzy Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"광란의 섭취 토템\"\r\n"
+        },
+        {
+          "index": 537,
+          "source": "set MOO.ini_object_name to sv_Construct \"Terror Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"공포 토템\"\r\n"
+        },
+        {
+          "index": 541,
+          "source": "set MOO.ini_object_name to sv_Construct \"Rage Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"분노 토템\"\r\n"
+        },
+        {
+          "index": 545,
+          "source": "set MOO.ini_object_name to sv_Construct \"Summon Wolf Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"늑대 소환 토템\"\r\n"
+        },
+        {
+          "index": 549,
+          "source": "set MOO.ini_object_name to sv_Construct \"Empower Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"권능 토템\"\r\n"
+        },
+        {
+          "index": 553,
+          "source": "set MOO.ini_object_name to sv_Construct \"Enhance Totem\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"강화 토템\"\r\n"
+        },
+        {
+          "index": 574,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% of physical damage converted to fire damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물리 피해의 %%.0f%%%%%%%%를 화염 피해로 전환\"\r\n"
+        },
+        {
+          "index": 584,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% of physical damage converted to frost damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물리 피해의 %%.0f%%%%%%%%를 냉기 피해로 전환\"\r\n"
+        },
+        {
+          "index": 594,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% of physical damage converted to shock damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물리 피해의 %%.0f%%%%%%%%를 쇼크 피해로 전환\"\r\n"
+        },
+        {
+          "index": 604,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% of physical damage converted to poison damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물리 피해의 %%.0f%%%%%%%%를 독 피해로 전환\"\r\n"
+        },
+        {
+          "index": 614,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% penetrate armor\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"방어력 %%.0f%%%%%%%% 관통\"\r\n"
+        },
+        {
+          "index": 623,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% penetrate fire resistance\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"화염 저항 %%.0f%%%%%%%% 관통\"\r\n"
+        },
+        {
+          "index": 632,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% penetrate frost resistance\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"냉기 저항 %%.0f%%%%%%%% 관통\"\r\n"
+        },
+        {
+          "index": 641,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% penetrate shock resistance\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"쇼크 저항 %%.0f%%%%%%%% 관통\"\r\n"
+        },
+        {
+          "index": 650,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% penetrate poison resistance\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"독 저항 %%.0f%%%%%%%% 관통\"\r\n"
+        },
+        {
+          "index": 659,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added physical damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물리 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 668,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added fire damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"화염 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 677,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added frost damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"냉기 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 686,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added shock damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"쇼크 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 695,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added poison damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"독 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 704,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added physical damage against bleeding enemies\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"출혈 상태의 적에게 물리 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 713,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added fire damage against burning enemies\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"연소 상태의 적에게 화염 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 722,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added frost damage against chilled enemies\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"냉각 상태의 적에게 냉기 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 731,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added shock damage against shocked enemies\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"감전 상태의 적에게 쇼크 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 740,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added poison damage against poisoned enemies\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"중독 상태의 적에게 독 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 749,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added physical damage per bloodlust level\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 등급당 물리 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 759,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added fire damage per bloodlust level\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 등급당 화염 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 769,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added frost damage per bloodlust level\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 등급당 냉기 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 779,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added shock damage per bloodlust level\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 등급당 쇼크 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 789,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added poison damage per bloodlust level\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 등급당 독 피해 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 799,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased physical damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물리 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 808,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased fire damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"화염 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 817,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased frost damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"냉기 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 826,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased shock damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"쇼크 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 835,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased poison damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"독 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 844,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to critical strike\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"치명타 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 854,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased critical strike multiplier\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"치명타 배율 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 863,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to cause bleeding\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"출혈 유발 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 872,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased bleed duration\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"출혈 지속 시간 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 881,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased bleeding damage over time\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"출혈 지속 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 890,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased physical damage on bleeding target\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"출혈 중인 대상에게 주는 물리 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 899,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to burn\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"연소 유발 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 908,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased burning damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"연소 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 917,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased burn duration\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"연소 지속 시간 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 926,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to ignite\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"발화 유발 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 935,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased ignite damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"발화 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 944,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance for ignite to set nearby enemies on fire\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"발화로 주변 적에게 불을 붙일 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 953,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to chill\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"냉각 유발 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 962,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chill duration\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"냉각 지속 시간 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 971,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chill effect\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"냉각 효과 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 980,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to freeze\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"동결 유발 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 989,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased freeze duration\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"동결 지속 시간 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 998,
+          "source": "set MOO.ini_object_name to sv_Construct \"Gain 2 additional bloodlust levels when killing a frozen enemy\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"얼어붙은 적을 죽이면 피의 갈망 등급을 2 추가로 얻음\"\r\n"
+        },
+        {
+          "index": 1008,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to electrocute\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"감전 유발 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1017,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased electrocution duration\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"감전 지속 시간 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1026,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased electrocution damage on hit\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"명중 시 감전 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1035,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance for electrocution to chain to nearby enemies\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"감전이 주변 적에게 연쇄될 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1044,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased Chaining distance\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"연쇄 거리 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1053,
+          "source": "set MOO.ini_object_name to sv_Construct \"Electrocute enemies as though dealing %%.0f%%%%%%%% more damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피해가 %%.0f%%%%%%%% 더 높은 것으로 간주하여 적을 감전시킴\"\r\n"
+        },
+        {
+          "index": 1062,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to poison\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"중독 유발 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1071,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased poison duration\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"중독 지속 시간 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1080,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased poison damage over time\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"중독 지속 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1089,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to stack poison\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"중독 중첩 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1098,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to poison with critical hit\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"치명타로 중독시킬 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1107,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f increased max poisons on target\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"대상에게 중첩 가능한 중독 수 %%.0f 증가\"\r\n"
+        },
+        {
+          "index": 1116,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1129,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased damage over time\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"지속 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1140,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased elemental damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"속성 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1151,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased chance to deal double damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"두 배의 피해를 줄 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1164,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased damage while on full health\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"체력이 가득 찼을 때 주는 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1177,
+          "source": "set MOO.ini_object_name to sv_Construct \"Increased damage equal to %%.0f%%%%%%%% of target's maximum health\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"대상 최대 체력의 %%.0f%%%%%%%%만큼 피해 증가\"\r\n"
+        },
+        {
+          "index": 1190,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased sneak damage multiplier\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"은신 공격 피해 배율 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1200,
+          "source": "set MOO.ini_object_name to sv_Construct \"Gain 2 additional bloodlust levels with sneak attack kill\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"은신 공격으로 적을 죽이면 피의 갈망 등급을 2 추가로 얻음\"\r\n"
+        },
+        {
+          "index": 1210,
+          "source": "set MOO.ini_object_name to sv_Construct \"Turn invisible while sneaking at cost of 3 bloodlust levels\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"은신 중 피의 갈망 3등급을 소모하여 투명화\"\r\n"
+        },
+        {
+          "index": 1220,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increase chance to break locks\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"자물쇠를 부술 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1229,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increase chance to disintegrate armor\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"갑옷을 붕괴시킬 확률 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1238,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased knockback distance\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"밀쳐내기 거리 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1247,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% chance to knock enemies back on critical strike\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"치명타 시 적을 밀쳐낼 확률 %%.0f%%%%%%%%\"\r\n"
+        },
+        {
+          "index": 1256,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% chance to knock enemies back on ignite\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"발화 시 적을 밀쳐낼 확률 %%.0f%%%%%%%%\"\r\n"
+        },
+        {
+          "index": 1266,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% chance to knock enemies back on chain electrocution\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"연쇄 감전 시 적을 밀쳐낼 확률 %%.0f%%%%%%%%\"\r\n"
+        },
+        {
+          "index": 1276,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased health regeneration\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"체력 재생 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1285,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% physical damage leeched as health\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"물리 피해의 %%.0f%%%%%%%%를 체력으로 흡수\"\r\n"
+        },
+        {
+          "index": 1295,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased health regeneration per bloodlust level\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 등급당 체력 재생 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1305,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased bloodlust duration\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 지속 시간 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1314,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added maximum bloodlust levels\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 최대 등급 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 1323,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased experience per bloodlust level\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 등급당 경험치 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1333,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f added speed per bloodlust level\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피의 갈망 등급당 속도 %%.0f 추가\"\r\n"
+        },
+        {
+          "index": 1342,
+          "source": "set MOO.ini_object_name to sv_Construct \"Feeding heals %%.0f%%%%%%%% more health\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"먹이 섭취 시 체력 회복량 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1351,
+          "source": "set MOO.ini_object_name to sv_Construct \"Able to feed off most dead creatures\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"대부분의 죽은 생물을 먹을 수 있음\"\r\n"
+        },
+        {
+          "index": 1360,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased damage when feeding recently\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"최근 먹이를 섭취했을 때 주는 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1374,
+          "source": "set MOO.ini_object_name to sv_Construct \"Gain 2 additional bloodlust levels when feeding\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"먹이를 섭취하면 피의 갈망 등급을 2 추가로 얻음\"\r\n"
+        },
+        {
+          "index": 1384,
+          "source": "set MOO.ini_object_name to sv_Construct \"Summons have %%.0f%%%%%%%% increased health and fatigue\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"소환물의 체력과 피로도 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1393,
+          "source": "set MOO.ini_object_name to sv_Construct \"Summons have %%.0f%%%%%%%% increased attack damage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"소환물의 공격 피해 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1402,
+          "source": "set MOO.ini_object_name to sv_Construct \"Summons have %%.0f%%%%%%%% increased critical strike\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"소환물의 치명타 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1411,
+          "source": "set MOO.ini_object_name to sv_Construct \"Summons have %%.0f%%%%%%%% increased penetrate armor\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"소환물의 방어력 관통 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1420,
+          "source": "set MOO.ini_object_name to sv_Construct \"Summons have %%.0f%%%%%%%% increased taunt ability\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"소환물의 도발 능력 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1429,
+          "source": "set MOO.ini_object_name to sv_Construct \"Summons have %%.0f%%%%%%%% increased health regeneration\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"소환물의 체력 재생 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1438,
+          "source": "set MOO.ini_object_name to sv_Construct \"Summons have increased level equal to bloodlust level\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"소환물의 레벨이 피의 갈망 등급만큼 증가\"\r\n"
+        },
+        {
+          "index": 1447,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased totem experience\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"토템 경험치 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1456,
+          "source": "set MOO.ini_object_name to sv_Construct \"%%.0f%%%%%%%% increased totem effect\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"토템 효과 %%.0f%%%%%%%% 증가\"\r\n"
+        },
+        {
+          "index": 1465,
+          "source": "set MOO.ini_object_name to sv_Construct \"Unused ability 1\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"미사용 능력 1\"\r\n"
+        },
+        {
+          "index": 1473,
+          "source": "set MOO.ini_object_name to sv_Construct \"Unused ability 2\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"미사용 능력 2\"\r\n"
+        },
+        {
+          "index": 1481,
+          "source": "set MOO.ini_object_name to sv_Construct \"Unused ability 3\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"미사용 능력 3\"\r\n"
+        },
+        {
+          "index": 1489,
+          "source": "set MOO.ini_object_name to sv_Construct \"Unused ability 4\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"미사용 능력 4\"\r\n"
+        },
+        {
+          "index": 1497,
+          "source": "set MOO.ini_object_name to sv_Construct \"Unused ability 5\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"미사용 능력 5\"\r\n"
+        },
+        {
+          "index": 1505,
+          "source": "set MOO.ini_object_name to sv_Construct \"Unused ability 6\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"미사용 능력 6\"\r\n"
+        },
+        {
+          "index": 1513,
+          "source": "set MOO.ini_object_name to sv_Construct \"Howl of Terror\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"공포의 울부짖음\"\r\n"
+        },
+        {
+          "index": 1522,
+          "source": "set MOO.ini_object_name to sv_Construct \"Howl of Rage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"분노의 울부짖음\"\r\n"
+        },
+        {
+          "index": 1531,
+          "source": "set MOO.ini_object_name to sv_Construct \"Howl of the Pack\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"무리의 울부짖음\"\r\n"
+        }
+      ]
+    },
+    "Maskar's Oblivion Overhaul for werewolves.ini": {
+      "sha256": "c822903c568960786dada88d820906e8d7ff8154d342fa012c568a898c05ae2a",
+      "lines": [
+        {
+          "index": 60,
+          "source": "set MOO.ini_object_name to sv_Construct \"Rotting\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"썩은\"\r\n"
+        },
+        {
+          "index": 62,
+          "source": "set MOO.ini_object_name to sv_Construct \"Poisonous\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"독을 품은\"\r\n"
+        },
+        {
+          "index": 64,
+          "source": "set MOO.ini_object_name to sv_Construct \"Plague\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"역병\"\r\n"
+        },
+        {
+          "index": 66,
+          "source": "set MOO.ini_object_name to sv_Construct \"Toxic\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"유독한\"\r\n"
+        },
+        {
+          "index": 68,
+          "source": "set MOO.ini_object_name to sv_Construct \"Venomous\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"맹독\"\r\n"
+        },
+        {
+          "index": 70,
+          "source": "set MOO.ini_object_name to sv_Construct \"Putrid\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"부패한\"\r\n"
+        },
+        {
+          "index": 72,
+          "source": "set MOO.ini_object_name to sv_Construct \"Noxious\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"유해한\"\r\n"
+        },
+        {
+          "index": 74,
+          "source": "set MOO.ini_object_name to sv_Construct \"Vile\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"불결한\"\r\n"
+        },
+        {
+          "index": 79,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Bone\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-뼈\"\r\n"
+        },
+        {
+          "index": 81,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Claw\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-발톱\"\r\n"
+        },
+        {
+          "index": 83,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Eye\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-눈\"\r\n"
+        },
+        {
+          "index": 85,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Fang\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-송곳니\"\r\n"
+        },
+        {
+          "index": 87,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Heart\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-심장\"\r\n"
+        },
+        {
+          "index": 89,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Tongue\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-혀\"\r\n"
+        },
+        {
+          "index": 91,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Tooth\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-이빨\"\r\n"
+        },
+        {
+          "index": 93,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Skull\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-해골\"\r\n"
+        },
+        {
+          "index": 98,
+          "source": "set MOO.ini_object_name to sv_Construct \" Exile\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 추방자\"\r\n"
+        },
+        {
+          "index": 100,
+          "source": "set MOO.ini_object_name to sv_Construct \" Bandit\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 산적\"\r\n"
+        },
+        {
+          "index": 102,
+          "source": "set MOO.ini_object_name to sv_Construct \" Assassin\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 암살자\"\r\n"
+        },
+        {
+          "index": 104,
+          "source": "set MOO.ini_object_name to sv_Construct \" Smuggler\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 밀수업자\"\r\n"
+        },
+        {
+          "index": 106,
+          "source": "set MOO.ini_object_name to sv_Construct \" Thief\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 도둑\"\r\n"
+        },
+        {
+          "index": 108,
+          "source": "set MOO.ini_object_name to sv_Construct \" Brigand\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 강도\"\r\n"
+        },
+        {
+          "index": 110,
+          "source": "set MOO.ini_object_name to sv_Construct \" Ambusher\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 매복자\"\r\n"
+        },
+        {
+          "index": 112,
+          "source": "set MOO.ini_object_name to sv_Construct \" Fanatic\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 광신도\"\r\n"
+        },
+        {
+          "index": 153,
+          "source": "set MOO.ini_object_name to sv_Construct \"Silver\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"은\"\r\n"
+        },
+        {
+          "index": 155,
+          "source": "set MOO.ini_object_name to sv_Construct \"Cursed\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"저주받은\"\r\n"
+        },
+        {
+          "index": 157,
+          "source": "set MOO.ini_object_name to sv_Construct \"Moon\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"달\"\r\n"
+        },
+        {
+          "index": 159,
+          "source": "set MOO.ini_object_name to sv_Construct \"Wolf\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"늑대\"\r\n"
+        },
+        {
+          "index": 161,
+          "source": "set MOO.ini_object_name to sv_Construct \"Feral\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"야성의\"\r\n"
+        },
+        {
+          "index": 163,
+          "source": "set MOO.ini_object_name to sv_Construct \"Spirit\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"영혼\"\r\n"
+        },
+        {
+          "index": 165,
+          "source": "set MOO.ini_object_name to sv_Construct \"Night\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"밤\"\r\n"
+        },
+        {
+          "index": 167,
+          "source": "set MOO.ini_object_name to sv_Construct \"Shadow\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"그림자\"\r\n"
+        },
+        {
+          "index": 172,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Bone\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-뼈\"\r\n"
+        },
+        {
+          "index": 174,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Claw\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-발톱\"\r\n"
+        },
+        {
+          "index": 176,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Eye\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-눈\"\r\n"
+        },
+        {
+          "index": 178,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Fang\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-송곳니\"\r\n"
+        },
+        {
+          "index": 180,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Heart\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-심장\"\r\n"
+        },
+        {
+          "index": 182,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Tongue\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-혀\"\r\n"
+        },
+        {
+          "index": 184,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Tooth\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-이빨\"\r\n"
+        },
+        {
+          "index": 186,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Skull\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-해골\"\r\n"
+        },
+        {
+          "index": 191,
+          "source": "set MOO.ini_object_name to sv_Construct \" Exile\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 추방자\"\r\n"
+        },
+        {
+          "index": 193,
+          "source": "set MOO.ini_object_name to sv_Construct \" Bandit\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 산적\"\r\n"
+        },
+        {
+          "index": 195,
+          "source": "set MOO.ini_object_name to sv_Construct \" Assassin\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 암살자\"\r\n"
+        },
+        {
+          "index": 197,
+          "source": "set MOO.ini_object_name to sv_Construct \" Smuggler\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 밀수업자\"\r\n"
+        },
+        {
+          "index": 199,
+          "source": "set MOO.ini_object_name to sv_Construct \" Thief\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 도둑\"\r\n"
+        },
+        {
+          "index": 201,
+          "source": "set MOO.ini_object_name to sv_Construct \" Brigand\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 강도\"\r\n"
+        },
+        {
+          "index": 203,
+          "source": "set MOO.ini_object_name to sv_Construct \" Ambusher\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 매복자\"\r\n"
+        },
+        {
+          "index": 205,
+          "source": "set MOO.ini_object_name to sv_Construct \" Fanatic\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 광신도\"\r\n"
+        },
+        {
+          "index": 246,
+          "source": "set MOO.ini_object_name to sv_Construct \"Golden\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"황금색\"\r\n"
+        },
+        {
+          "index": 248,
+          "source": "set MOO.ini_object_name to sv_Construct \"Burning\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"연소\"\r\n"
+        },
+        {
+          "index": 250,
+          "source": "set MOO.ini_object_name to sv_Construct \"Blazing\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"타오르는\"\r\n"
+        },
+        {
+          "index": 252,
+          "source": "set MOO.ini_object_name to sv_Construct \"Fiery\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"불같은\"\r\n"
+        },
+        {
+          "index": 254,
+          "source": "set MOO.ini_object_name to sv_Construct \"Ember\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"잿불\"\r\n"
+        },
+        {
+          "index": 256,
+          "source": "set MOO.ini_object_name to sv_Construct \"Glowing\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"빛나는\"\r\n"
+        },
+        {
+          "index": 258,
+          "source": "set MOO.ini_object_name to sv_Construct \"Flaming\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"불타는\"\r\n"
+        },
+        {
+          "index": 260,
+          "source": "set MOO.ini_object_name to sv_Construct \"Scorching\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"작열하는\"\r\n"
+        },
+        {
+          "index": 265,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Bone\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-뼈\"\r\n"
+        },
+        {
+          "index": 267,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Claw\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-발톱\"\r\n"
+        },
+        {
+          "index": 269,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Eye\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-눈\"\r\n"
+        },
+        {
+          "index": 271,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Fang\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-송곳니\"\r\n"
+        },
+        {
+          "index": 273,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Heart\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-심장\"\r\n"
+        },
+        {
+          "index": 275,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Tongue\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-혀\"\r\n"
+        },
+        {
+          "index": 277,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Tooth\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-이빨\"\r\n"
+        },
+        {
+          "index": 279,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Skull\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-해골\"\r\n"
+        },
+        {
+          "index": 284,
+          "source": "set MOO.ini_object_name to sv_Construct \" Exile\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 추방자\"\r\n"
+        },
+        {
+          "index": 286,
+          "source": "set MOO.ini_object_name to sv_Construct \" Bandit\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 산적\"\r\n"
+        },
+        {
+          "index": 288,
+          "source": "set MOO.ini_object_name to sv_Construct \" Assassin\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 암살자\"\r\n"
+        },
+        {
+          "index": 290,
+          "source": "set MOO.ini_object_name to sv_Construct \" Smuggler\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 밀수업자\"\r\n"
+        },
+        {
+          "index": 292,
+          "source": "set MOO.ini_object_name to sv_Construct \" Thief\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 도둑\"\r\n"
+        },
+        {
+          "index": 294,
+          "source": "set MOO.ini_object_name to sv_Construct \" Brigand\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 강도\"\r\n"
+        },
+        {
+          "index": 296,
+          "source": "set MOO.ini_object_name to sv_Construct \" Ambusher\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 매복자\"\r\n"
+        },
+        {
+          "index": 298,
+          "source": "set MOO.ini_object_name to sv_Construct \" Fanatic\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 광신도\"\r\n"
+        },
+        {
+          "index": 339,
+          "source": "set MOO.ini_object_name to sv_Construct \"White\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"흰색\"\r\n"
+        },
+        {
+          "index": 341,
+          "source": "set MOO.ini_object_name to sv_Construct \"Frost\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"냉기\"\r\n"
+        },
+        {
+          "index": 343,
+          "source": "set MOO.ini_object_name to sv_Construct \"Ice\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"얼음\"\r\n"
+        },
+        {
+          "index": 345,
+          "source": "set MOO.ini_object_name to sv_Construct \"Snow\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"눈\"\r\n"
+        },
+        {
+          "index": 347,
+          "source": "set MOO.ini_object_name to sv_Construct \"Shivering\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"떨리는\"\r\n"
+        },
+        {
+          "index": 349,
+          "source": "set MOO.ini_object_name to sv_Construct \"Glacial\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"빙하의\"\r\n"
+        },
+        {
+          "index": 351,
+          "source": "set MOO.ini_object_name to sv_Construct \"Winter\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"겨울\"\r\n"
+        },
+        {
+          "index": 353,
+          "source": "set MOO.ini_object_name to sv_Construct \"Frozen\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"얼어붙은\"\r\n"
+        },
+        {
+          "index": 358,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Bone\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-뼈\"\r\n"
+        },
+        {
+          "index": 360,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Claw\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-발톱\"\r\n"
+        },
+        {
+          "index": 362,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Eye\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-눈\"\r\n"
+        },
+        {
+          "index": 364,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Fang\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-송곳니\"\r\n"
+        },
+        {
+          "index": 366,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Heart\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-심장\"\r\n"
+        },
+        {
+          "index": 368,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Tongue\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-혀\"\r\n"
+        },
+        {
+          "index": 370,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Tooth\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-이빨\"\r\n"
+        },
+        {
+          "index": 372,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Skull\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-해골\"\r\n"
+        },
+        {
+          "index": 377,
+          "source": "set MOO.ini_object_name to sv_Construct \" Exile\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 추방자\"\r\n"
+        },
+        {
+          "index": 379,
+          "source": "set MOO.ini_object_name to sv_Construct \" Marauder\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 습격자\"\r\n"
+        },
+        {
+          "index": 381,
+          "source": "set MOO.ini_object_name to sv_Construct \" Thug\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 폭력배\"\r\n"
+        },
+        {
+          "index": 383,
+          "source": "set MOO.ini_object_name to sv_Construct \" Pillager\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 약탈자\"\r\n"
+        },
+        {
+          "index": 385,
+          "source": "set MOO.ini_object_name to sv_Construct \" Raider\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 습격자\"\r\n"
+        },
+        {
+          "index": 387,
+          "source": "set MOO.ini_object_name to sv_Construct \" Warmonger\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 전쟁광\"\r\n"
+        },
+        {
+          "index": 389,
+          "source": "set MOO.ini_object_name to sv_Construct \" Mercenary\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 용병\"\r\n"
+        },
+        {
+          "index": 391,
+          "source": "set MOO.ini_object_name to sv_Construct \" Berserker\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 광전사\"\r\n"
+        },
+        {
+          "index": 432,
+          "source": "set MOO.ini_object_name to sv_Construct \"Bloody\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"피투성이\"\r\n"
+        },
+        {
+          "index": 434,
+          "source": "set MOO.ini_object_name to sv_Construct \"War\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"전쟁\"\r\n"
+        },
+        {
+          "index": 436,
+          "source": "set MOO.ini_object_name to sv_Construct \"Iron\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"철\"\r\n"
+        },
+        {
+          "index": 438,
+          "source": "set MOO.ini_object_name to sv_Construct \"Terror\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"공포\"\r\n"
+        },
+        {
+          "index": 440,
+          "source": "set MOO.ini_object_name to sv_Construct \"Crushed\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"으스러진\"\r\n"
+        },
+        {
+          "index": 442,
+          "source": "set MOO.ini_object_name to sv_Construct \"Impaled\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"꿰뚫린\"\r\n"
+        },
+        {
+          "index": 444,
+          "source": "set MOO.ini_object_name to sv_Construct \"Deadly\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"치명적인\"\r\n"
+        },
+        {
+          "index": 446,
+          "source": "set MOO.ini_object_name to sv_Construct \"Savage\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"흉포한\"\r\n"
+        },
+        {
+          "index": 451,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Bone\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-뼈\"\r\n"
+        },
+        {
+          "index": 453,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Claw\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-발톱\"\r\n"
+        },
+        {
+          "index": 455,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Eye\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-눈\"\r\n"
+        },
+        {
+          "index": 457,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Fang\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-송곳니\"\r\n"
+        },
+        {
+          "index": 459,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Heart\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-심장\"\r\n"
+        },
+        {
+          "index": 461,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Tongue\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-혀\"\r\n"
+        },
+        {
+          "index": 463,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Tooth\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-이빨\"\r\n"
+        },
+        {
+          "index": 465,
+          "source": "set MOO.ini_object_name to sv_Construct \"-Skull\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \"-해골\"\r\n"
+        },
+        {
+          "index": 470,
+          "source": "set MOO.ini_object_name to sv_Construct \" Exile\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 추방자\"\r\n"
+        },
+        {
+          "index": 472,
+          "source": "set MOO.ini_object_name to sv_Construct \" Marauder\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 습격자\"\r\n"
+        },
+        {
+          "index": 474,
+          "source": "set MOO.ini_object_name to sv_Construct \" Thug\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 폭력배\"\r\n"
+        },
+        {
+          "index": 476,
+          "source": "set MOO.ini_object_name to sv_Construct \" Pillager\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 약탈자\"\r\n"
+        },
+        {
+          "index": 478,
+          "source": "set MOO.ini_object_name to sv_Construct \" Raider\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 습격자\"\r\n"
+        },
+        {
+          "index": 480,
+          "source": "set MOO.ini_object_name to sv_Construct \" Warmonger\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 전쟁광\"\r\n"
+        },
+        {
+          "index": 482,
+          "source": "set MOO.ini_object_name to sv_Construct \" Mercenary\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 용병\"\r\n"
+        },
+        {
+          "index": 484,
+          "source": "set MOO.ini_object_name to sv_Construct \" Berserker\"\r\n",
+          "target": "set MOO.ini_object_name to sv_Construct \" 광전사\"\r\n"
+        }
+      ]
+    },
+    "Maskar's Oblivion Overhaul for advanced users.ini": {
+      "sha256": "cb21caedc629d6f2be34a29bec351f9db3da2a8cf5f052d9d15f24688424e0b2",
+      "lines": [
+        {
+          "index": 3336,
+          "source": "set MOO.ini_sMagicCastSilencedHuman to sv_Construct \"You are currently Silenced\"\r\n",
+          "target": "set MOO.ini_sMagicCastSilencedHuman to sv_Construct \"현재 침묵 상태다\"\r\n"
+        },
+        {
+          "index": 3337,
+          "source": "set MOO.ini_sMagicCastSilencedOther to sv_Construct \"You cannot cast spells in this form\"\r\n",
+          "target": "set MOO.ini_sMagicCastSilencedOther to sv_Construct \"이 모습으로는 주문을 시전할 수 없다\"\r\n"
+        },
+        {
+          "index": 3338,
+          "source": "set MOO.ini_sMagicCastSilencedFail to sv_Construct \"You fail to feed\"\r\n",
+          "target": "set MOO.ini_sMagicCastSilencedFail to sv_Construct \"섭취에 실패했다\"\r\n"
+        },
+        {
+          "index": 3339,
+          "source": "set MOO.ini_sMagicCastPowerHuman to sv_Construct \"You can only cast Powers once per day\"\r\n",
+          "target": "set MOO.ini_sMagicCastPowerHuman to sv_Construct \"특수 능력은 하루에 한 번만 사용할 수 있다\"\r\n"
+        },
+        {
+          "index": 3340,
+          "source": "set MOO.ini_sMagicCastPowerWerewolf to sv_Construct \"You cannot use this power right now\"\r\n",
+          "target": "set MOO.ini_sMagicCastPowerWerewolf to sv_Construct \"지금은 이 능력을 사용할 수 없다\"\r\n"
+        }
+      ]
+    }
+  }
+}

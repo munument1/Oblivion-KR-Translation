@@ -1,0 +1,16 @@
+{
+  "version": "5.1-KR1.0-RC1",
+  "display_fields": 7987,
+  "previous_scripts": 99,
+  "newly_written_literals": 70,
+  "ini_labels": {
+    "Maskar's Oblivion Overhaul for craft resources.ini": 100,
+    "Maskar's Oblivion Overhaul for craft tools.ini": 26,
+    "Maskar's Oblivion Overhaul for totems.ini": 171,
+    "Maskar's Oblivion Overhaul for werewolves.ini": 120,
+    "Maskar's Oblivion Overhaul for advanced users.ini": 5
+  },
+  "source_sha256": "e31cf73136bb51010273589eac81f0b7f1da37aba9fc77dc08e9df01280590d5",
+  "output_sha256": "2442871fe642bef4bb2c36e772d7d5bc458a4a4fb42e9d183bd2819f448fae2f",
+  "in_game_tested": false
+}
