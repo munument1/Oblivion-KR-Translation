@@ -56,23 +56,35 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          [[ "$RELEASE_TAG" =~ ^ooo-enhanced-([0-9]+\.[0-9]+[a-z]?)-kr([0-9]+\.[0-9]+)$ ]]
+          if [[ "$RELEASE_TAG" == ooo-enhanced-7.0-wip1-kr1.0 ]]; then
+            source_version="7.0-WIP1"
+            version="7.0-WIP1-KR1.0"
+            filename="OOO_Enhanced_Korean_UTF8_7.0-WIP1_KR1.0.zip"
+          else
+            [[ "$RELEASE_TAG" =~ ^ooo-enhanced-([0-9]+\.[0-9]+[a-z]?)-kr([0-9]+\.[0-9]+)$ ]]
           source_version="${BASH_REMATCH[1]}"
           version="${BASH_REMATCH[1]}-KR${BASH_REMATCH[2]}"
           filename="OOO_Enhanced_Korean_UTF8_${BASH_REMATCH[1]}_KR${BASH_REMATCH[2]}.zip"
+          fi
           gh release download "$RELEASE_TAG" --pattern "$filename" --pattern "$filename.sha256"
           sha256sum --check "$filename.sha256"
           python - "$filename" "$version" "$source_version" <<'PY'
           import json, sys, zipfile
           with zipfile.ZipFile(sys.argv[1]) as z:
               assert z.testzip() is None
-              assert len([n for n in z.namelist() if n.endswith('.esp')]) == 24
               assert not any(n.lower().endswith(('.bsa', '.dds', '.nif')) for n in z.namelist())
               audit = json.loads(z.read('_한국어패치_안내/STATIC_VALIDATION.json'))
-              assert audit['version'] == sys.argv[2] and len(audit['plugins']) == 24
+              assert audit['version'] == sys.argv[2]
               import hashlib
-              for path, report in audit['plugins'].items():
-                  assert hashlib.sha256(z.read(path)).hexdigest() == report['output_sha256']
+              is_wip = sys.argv[3] == '7.0-WIP1'
+              assert len(audit['plugins']) == (25 if is_wip else 24)
+              replaced = {
+                  path for path, report in audit['plugins'].items()
+                  if not is_wip or report['source_sha256'] != report['output_sha256']
+              }
+              assert {name for name in z.namelist() if name.endswith('.esp')} == replaced
+              for path in replaced:
+                  assert hashlib.sha256(z.read(path)).hexdigest() == audit['plugins'][path]['output_sha256']
               if sys.argv[3] == '6.9a':
                   qa = json.loads(z.read('_한국어패치_안내/XEDIT_VALIDATION.json'))
                   assert qa['version'] == audit['version'] and qa['file_count'] == 24
@@ -86,6 +98,9 @@ jobs:
           if [[ "$version" == '6.9a-KR1.1' ]]; then
             echo 'description=OOO Enhanced 6.9a의 한국어 번역 교정. 원작자는 Saldron이며 원본이 필요합니다. https://www.nexusmods.com/oblivion/mods/47187 · 생성형 AI로 한국어 문구를 교정했습니다. 실게임 플레이 검증은 생략했습니다.' >> "$GITHUB_OUTPUT"
             echo 'changelog=GitHub #24·#25 관련 오탈자와 퀘스트 문구 6곳을 수정했습니다. 변경된 본편 ESP는 xEdit으로 다시 확인했고, 선택 ESP 23개는 이전 검증본과 해시가 일치합니다.' >> "$GITHUB_OUTPUT"
+          elif [[ "$version" == '7.0-WIP1-KR1.0' ]]; then
+            echo 'description=OOO Enhanced 7.0-WIP1 한국어판. 원작 Saldron https://www.nexusmods.com/oblivion/mods/47187 · 같은 버전 원본과 리소스가 필요합니다. 생성형 AI로 번역을 교정했습니다.' >> "$GITHUB_OUTPUT"
+            echo 'changelog=7.0-WIP1의 원문과 레코드를 대조해 기존 번역과 새 문구를 반영했습니다. 원본 ESP 25개를 정적으로 검증했으며 실제 교체용 ESP 18개를 제공합니다.' >> "$GITHUB_OUTPUT"
           elif [[ "$version" == '6.9a-KR1.2' ]]; then
             echo 'description=OOO Enhanced 6.9a 한국어판. 원작 Saldron https://www.nexusmods.com/oblivion/mods/47187 · 원본과 리소스가 필요합니다. 생성형 AI로 한국어 문구를 교정했습니다.' >> "$GITHUB_OUTPUT"
             echo 'changelog=#24·#25 후속 교정으로 본편 v1.2.3과 무기·퀘스트·장소 표기를 맞췄습니다. xEdit 대조와 해시 검증을 수행했고 실게임 검증은 생략했습니다.' >> "$GITHUB_OUTPUT"

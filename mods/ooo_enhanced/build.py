@@ -1,6 +1,6 @@
 """Rebuild the UTF-8 Korean overlay from exact OOO Enhanced sources.
 
-Usage: python mods/ooo_enhanced/build.py ORIGINAL_DIRECTORY NEW_OUTPUT_DIRECTORY [--version 6.9|6.9a]
+Usage: python mods/ooo_enhanced/build.py ORIGINAL_DIRECTORY NEW_OUTPUT_DIRECTORY [--version 6.9|6.9a|7.0-WIP1]
 """
 from pathlib import Path
 import csv, hashlib, json, re, struct, sys, zlib
@@ -63,14 +63,20 @@ def verify_script(old,new,mapping):
         elif op in (0x176b,0x176d):
             assert reloc[struct.unpack_from('<I',ap)[0]]==struct.unpack_from('<I',bp)[0] and ap[4:]==bp[4:]
         elif op in (0x1000,0x1059):
-            for en,ko in sorted(mapping.items(),key=lambda x:-len(x[1])):
-                eb,kb=en.encode('cp1252'),ko.encode('utf8')
-                bp=bp.replace(struct.pack('<H',len(kb))+kb,struct.pack('<H',len(eb))+eb)
-            assert ap==bp,'Changed nontext command arguments'
+            replacements = {}
+            for en, ko in mapping.items():
+                source = en.encode('cp1252')
+                target = ko.encode('utf8')
+                replacements[struct.pack('<H', len(source)) + source] = struct.pack('<H', len(target)) + target
+            if replacements:
+                alternatives = sorted(replacements, key=len, reverse=True)
+                pattern = b'|'.join(re.escape(value) for value in alternatives)
+                ap = re.sub(pattern, lambda m: replacements[m[0]], ap)
+            assert ap == bp, 'Changed nontext command arguments'
         else:assert ap==bp,'Changed nontext command payload'
 
 def build(source,output,version='6.9a'):
-    if version not in ('6.9','6.9a'):raise ValueError('Unsupported source version')
+    if version not in ('6.9','6.9a','7.0-WIP1'):raise ValueError('Unsupported source version')
     if output.exists():raise FileExistsError(output)
     manifest=json.loads((HERE/f'sources_{version}.json').read_text(encoding='utf8'))
     table=HERE/f'translations_{version}.csv'
@@ -163,6 +169,6 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('source',type=Path)
     parser.add_argument('output',type=Path)
-    parser.add_argument('--version',choices=('6.9','6.9a'),default='6.9a')
+    parser.add_argument('--version',choices=('6.9','6.9a','7.0-WIP1'),default='6.9a')
     args=parser.parse_args()
     build(args.source,args.output,args.version)
