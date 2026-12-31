@@ -1,0 +1,1675 @@
+{
+  "Oblivion.esm/000135B4.CNAM.10": [
+    "QUST",
+    35,
+    "f44f5e8866db05dc5da30b6cc39b375b40cd9cd3df3a3fbad65f491741286c27",
+    "6f52e70d3c757d92806190e0bd0a576c7a128b1a7fd81b66b7193ede351df46f",
+    "다크 세듀서 지휘관 그라켄도 우디코에게는 패스월을 수복할 계획이 있다. 다크 세듀서 병사들이 기사들의 주의를 끄는 동안 나는 관문을 지나 제데펜의 폐허로 잠입해야 한다. 병사들은 계속 패스월의 방어선을 지킬 것이다. 그 틈에 제데펜에서 질서의 힘이 어디서 비롯되는지 찾아내야 한다."
+  ],
+  "Oblivion.esm/000135B4.CNAM.12": [
+    "QUST",
+    40,
+    "1471c239409015aeb6ac29653a310ffb2856b222156eb919bbf467a619ce11b0",
+    "ac8dc4c92a12658091cef7784a19d24de6f29de1fbf8a7f6174a231e4375122a",
+    "제데펜에 대한 반격이 시작됐다. 그라켄도 우디코와 다크 세듀서 병사들이 기사들의 주의를 끌 것이다. 그들이 싸우는 동안 제데펜의 관문을 몰래 지나 첨탑의 힘이 어디서 나오는지 알아내야 한다."
+  ],
+  "Oblivion.esm/000135B4.CNAM.11": [
+    "QUST",
+    35,
+    "eaaebcf38fdfdd4816c332b1b4497cf2e34f1cf756c559fe1a0a2838d6a13968",
+    "32556f1e86f9022e6ff6a155830c632c6c906a6a5ecabfd56ea19526e7cb35a1",
+    "골든 세인트 지휘관 오리그 데샤에게는 패스월을 수복할 계획이 있다. 골든 세인트 병사들이 기사들의 주의를 끄는 동안 나는 관문을 지나 제데펜의 폐허로 잠입해야 한다. 병사들은 계속 패스월의 방어선을 지킬 것이다. 그 틈에 제데펜에서 질서의 힘이 어디서 비롯되는지 찾아내야 한다."
+  ],
+  "Oblivion.esm/000135B4.CNAM.13": [
+    "QUST",
+    40,
+    "2e4edf3e26bb8440da5030ab3d3c7dd4b8f4838b8f9bb965835b4b85d6fd1575",
+    "17d76801dd950941c0b96c83382bbdd9717edd461b9732573f4ced8fee63e112",
+    "제데펜에 대한 반격이 시작됐다. 오리그 데샤와 골든 세인트 병사들이 기사들의 주의를 끌 것이다. 그들이 싸우는 동안 제데펜의 관문을 몰래 지나 첨탑의 힘이 어디서 나오는지 알아내야 한다."
+  ],
+  "Oblivion.esm/000135B4.CNAM.14": [
+    "QUST",
+    45,
+    "1b8f052efbee2f7cf939b5c1a7909386fa2bab175e27803e968179b03ec27a75",
+    "e8cc3775df2c500f2d3eca6644316b568d518e38619aaca085df3b2bb07a5255",
+    "제데펜의 폐허에 들어왔다. 첨탑의 힘의 원천을 찾아내고, 그 원천을 무력화할 방법을 알아내야 한다."
+  ],
+  "Oblivion.esm/000135B4.CNAM.15": [
+    "QUST",
+    50,
+    "338458480b39022fb4f954347c374799c6718f4dc45012c3a5aec1e1dfaeb958",
+    "1280a24714bd8a3077fffadbcc9fa9a01599e611a5fadb58ec37e9d6e1b98e26",
+    "질서의 힘이 어디서 나오는지 알아냈다. 패스월 중심부로 이어지는 첨탑이 오벨리스크의 힘을 증폭하고 있다. 오벨리스크의 작동을 멈출 방법을 찾아야 한다."
+  ],
+  "Oblivion.esm/000135B4.CNAM.16": [
+    "QUST",
+    70,
+    "661333b7c33674f9816fbbaf78cb3c60e81936943c1766747b6549b4dca2a26e",
+    "a037c3f479693c4961230a3b4468fde7a1c2c90362af9b5158a70868b293273b",
+    "오벨리스크에 과부하를 일으켜 첨탑을 무너뜨렸다. 동굴이 무너지고 있다. 갇히기 전에 빠져나가야 한다."
+  ],
+  "Oblivion.esm/0002AE27.NAM1.0": [
+    "INFO",
+    -1,
+    "80715eb592db3c0e311e4753205b1daf9d2989c04400a87ab428eb0992551f7d",
+    "1b04aa3929e4d39c03d558c9f3a553cc6d8afe83d0fd0200ae34207e143e3e51",
+    "일은 처리했나 보군. 어디, 무슨 일이 있었는지 말해 보게. 우리 대원들은 왜 소란을 피웠나? 그때 자네는 어떻게 대처했나?"
+  ],
+  "Oblivion.esm/00026D5D.NAM1.0": [
+    "INFO",
+    -1,
+    "8c85363f9a6a1fd493b7a50f2306a4abacc991516a2afafd292bf441ef107702",
+    "20e24fbdaa43e8730465eaf1e8919ecc46e30ec97e5f169387e625bb2f00f617",
+    "‘작시스의 신비’는 그다음 대목이 무척 난해하네. 의식의 나머지 부분은 아직 해독하지 못했네. 자네 쪽은 나보다 진척이 좀 있었으면 좋겠군."
+  ],
+  "Knights.esp/01002908.NAM1.1": [
+    "INFO",
+    -1,
+    "4c8f2bd6354ab227052e732753e336b9dabd821a5ce7fd42918cfb8e78492b70",
+    "b81dd80769ec96cbd7038573fd4fdc781d18db5f01ce3468b3753560a1e33e8e",
+    "하지만 이제 처음으로 저희가 실패한 일을 해낼 분이 나타난 듯합니다. 기사님이라면 저희 영혼을 구원하고 기사단을 다시 일으켜 세울 수 있습니다."
+  ],
+  "Knights.esp/01002908.NAM1.2": [
+    "INFO",
+    -1,
+    "34c77053d3f9a267e661e32739371d06a6f217cc9d1c44ba95cb3ecdfbd939ec",
+    "7319438d769e7104fd945b2f5a9c6fab8afde2b1d068638a4a2a41349ddb5fd4",
+    "이제 제가 더 나아가지 못한 곳에서부터 기사님께서 길을 이어 가 주십시오. 제니타르의 시련에 맞서 주시기를 부탁드립니다."
+  ],
+  "Oblivion.esm/0003246B.NAM1.0": [
+    "INFO",
+    -1,
+    "9beaee97be3f44bb4e0237a74d806b6ec4fde6f0070f553794647cb88828f58c",
+    "c94363a127c1004f7e99aee199ae0265b340912dcc7c60cfbf8903b765172027",
+    "앞에 위험이 도사리고 있네."
+  ],
+  "Oblivion.esm/00024107.FULL.0": [
+    "DIAL",
+    -1,
+    "8c9711876d1f393189f053b06615de4fa18fc0f829c83913d12bb34bf6a9d616",
+    "2c062d6ff9ff35c8005be1fc32867c2a29c14592b409662cf5b397d59715ae4b",
+    "모드윈 오레인"
+  ],
+  "Oblivion.esm/0000BF7F.FULL.0": [
+    "DIAL",
+    -1,
+    "02a35d1a4a240a53bbc70d345782e41495e9bc8cc0dcd5b2f8a1ef8ce1118724",
+    "cec47882f552b2e9547263396cb5f8b8c0d79ed3d55cc737f7c3c6d5def5af21",
+    "제가 무단으로 들어왔다고요?"
+  ],
+  "Oblivion.esm/00015F00.FULL.0": [
+    "DIAL",
+    -1,
+    "c31de52988e1d96c65f1dc29bd1d0d9ead5ed1feab6b6395c1425720cf9ae9b0",
+    "287dd14746a395423fbb0c917163f5644c09b28c941bdb064d19bec4bf5593af",
+    "당신을 위해서? 그럴 리가."
+  ],
+  "Oblivion.esm/000008D2.NAM1.0": [
+    "INFO",
+    -1,
+    "2d6d950007cbe1de08dbdc17239f64496ee1d3caebf0ae2777bde28c6e040f5d",
+    "a72c6e058e39a213ced62294a94c34055a5b92058979f74599e7e8d83b623df6",
+    "하이 엘프 페일리안은 이제 우리 공포의 아버지 시디스의 발치에서 어둠의 소용돌이 속을 헤엄치고 있네. 자네가 일을 처리하는 모습을 본 자도 없었지."
+  ],
+  "Oblivion.esm/000008D2.NAM1.2": [
+    "INFO",
+    -1,
+    "2aae0bea0c7a988dd444f4436c33c721822270ead4e36cc9032496d0eeadfe4c",
+    "fe929b347796a94c82baa78125668ed24e49c2538daa474afdf9e1bd891ae85b",
+    "여기 보수와 추가 보상이 있네. 둘 다 자네가 마땅히 받을 몫이지. 그리고 자네는 일리미네이터로 승급했네."
+  ],
+  "Oblivion.esm/0002FF08.NAM1.0": [
+    "INFO",
+    -1,
+    "2d6d950007cbe1de08dbdc17239f64496ee1d3caebf0ae2777bde28c6e040f5d",
+    "a72c6e058e39a213ced62294a94c34055a5b92058979f74599e7e8d83b623df6",
+    "하이 엘프 페일리안은 이제 우리 공포의 아버지 시디스의 발치에서 어둠의 소용돌이 속을 헤엄치고 있네. 자네가 일을 처리하는 모습을 본 자도 없었지."
+  ],
+  "Oblivion.esm/0002FF08.NAM1.2": [
+    "INFO",
+    -1,
+    "35220dddda6d695f55c50d537b8a62570dc1b21853307282fd0af47c50531a04",
+    "0a4cb139543c1954ca72e295f9c97c13cd5ae276065c1780ea5633487226221f",
+    "여기 보수와 추가 보상이 있네. 둘 다 자네가 마땅히 받을 몫이지. 이제 가서 쉬게. 나이트 마더께서 자네의 꿈을 지켜 주시길."
+  ],
+  "Oblivion.esm/00023F7C.NAM1.0": [
+    "INFO",
+    -1,
+    "0abb2720e3869c882004dd0a8190d64ad2aba2deeb58852666b53d034e772e5a",
+    "74976c5e94b065dc52eb5ff1254325c38e78961cddf5ab3b59bd6ff651f46432",
+    "사고로 꾸미는 데 성공했고 배인린도 죽었군. 잘했네! 보수도 추가 보상도 받을 자격이 충분하네."
+  ],
+  "Oblivion.esm/000253BF.CNAM.3": [
+    "QUST",
+    30,
+    "e239801969c22e76ceff14a2877aec343832a3f9e6ed360fba815a3655bd35ec",
+    "ff0c914b147433cc077a8d3fe50d1f52620d538c3a78056982e9f711935fe76d",
+    "손님들은 모두 내가 범인인 줄도 모르고 죽었다. 성역으로 돌아가 오치바와 이야기하고 보수와 추가 보상을 받아야 한다."
+  ],
+  "Oblivion.esm/000253BB.CNAM.9": [
+    "QUST",
+    40,
+    "f319bdcd628c1f97e75378dd60f962c8cf926134464bd0d25a3d0ff212b183b5",
+    "61488d687b9cc1bf06cf69f65544c3b820e9c30230079b2308ff6d0c4364f4cf",
+    "페일리안은 죽었다. 목격자가 없는 안전한 장소인 로크미르의 집에서 그를 살해했다. 성역으로 돌아가 오치바와 이야기하고 보수와 추가 보상을 받아야 한다."
+  ],
+  "Oblivion.esm/0018AE3F.FULL.0": [
+    "MISC",
+    -1,
+    "f224fcf45f4ed3750ee99ac7e24207bb38270d12ab37bf29eb6729444e915706",
+    "24823f1530a800737f9b17851309a8e55ea82083953b4053f61bb515b7b0bea5",
+    "웨스트 윌드 곰 송곳니"
+  ],
+  "Knights.esp/01002D3F.CNAM.1": [
+    "QUST",
+    10,
+    "49d1945d6c47b2ed058bec761faba159e230757b878c2e0c18e01a258c46da54",
+    "d5194607385fbe0f07e529ace65bc2dde4be105d30c4abae621eb6d2dfec298f",
+    "아미엘 경은 성기사의 성물을 되찾는 데 헌신한 성스러운 기사단 나인의 기사단의 일원이었다. 그의 일지를 읽어 웨스트 윌드에 있는 옛 본부, 나인 디바인 수도원 위치를 알아냈다. 일지의 말대로 그곳에 성기사의 흉갑이 남아 있는지 확인해야 한다. 먼저 수도원 금고에 들어갈 때 필요할지도 모르는 그의 반지를 챙겼는지 확인하자."
+  ],
+  "Knights.esp/01002D3F.CNAM.2": [
+    "QUST",
+    10,
+    "5f441d5ef9e79638fe4ad62c823e33e93bd0dde9ab65ccd19c1cf0e59167f19a",
+    "e643e7ac69136bb7171f07d1400f02dd728a9be870427182b84140e031f8f1fe",
+    "아미엘 경은 성기사의 성물을 되찾는 데 헌신한 나인의 기사단의 일원이었다. 그의 일지를 읽고 웨스트 윌드에 있는 기사단의 옛 본부, 나인 디바인 수도원의 위치를 알아냈다. 성기사의 신전에서 투구를 되찾은 뒤 옛 수도원으로 가야 한다."
+  ],
+  "Knights.esp/01002D3F.CNAM.3": [
+    "QUST",
+    10,
+    "9a0d131c6216f4e305673f0e0fbf086589fb8bb3cba8150b2c6fc7dde6f065b7",
+    "04195b6551780fa2df419000d9672af0b40d1c0359150ef555a5aa93eab8496c",
+    "아미엘 경은 성기사의 성물을 되찾는 데 헌신한 나인의 기사단의 일원이었다. 그의 일지를 읽고 웨스트 윌드에 있는 기사단의 옛 본부, 나인 디바인 수도원의 위치를 알아냈다. 수도원으로 가서 일지에 적힌 대로 성기사의 흉갑이 아직 그곳에 있는지 확인해야 한다."
+  ],
+  "Oblivion.esm/00185FEB.CNAM.0": [
+    "QUST",
+    10,
+    "795110f35c2ebc6d288c090cd91743c9c0198607317530ffc04b26fc57ab1079",
+    "05e7e60e531ac5b35064f0855930ffbc676439e92704196a60f4285fc4bf32ad",
+    "샤드록 농장의 양치기 톨리 에델레드가 웨스트 윌드 곰 여섯 마리를 처치하고 증거로 송곳니를 가져다 달라고 했다. 곰들이 양 떼를 위협해 달리 도움을 청할 곳이 없다고 한다."
+  ],
+  "Oblivion.esm/00185FEB.CNAM.1": [
+    "QUST",
+    20,
+    "1978a04d81e987d685e9490873b717a78267b08c1bb31d3a8924d60bbc077d18",
+    "42ff6e913ab42a3c20674d1d219ac202ba78bdf81125759ad5e4b7f03452700d",
+    "톨리 에델레드의 양을 위협하고 있는 곰에게서 첫 번째 웨스트 윌드 곰 송곳니를 구하였다."
+  ],
+  "Oblivion.esm/00185FEB.CNAM.6": [
+    "QUST",
+    70,
+    "d3d02bcff0975da59d1a515e42b8f284e18c0ed83e50b2d3a3672c13fc8df682",
+    "84b75917afac1f8eac5c73acf4c4c1e34982939797c6f68502940269707dc13f",
+    "여섯 번째이자 마지막인 웨스트 윌드 곰 송곳니를 구했다. 샤드록으로 돌아가 송곳니를 톨리 에델레드에게 주어야 한다."
+  ],
+  "Oblivion.esm/00185FEB.CNAM.7": [
+    "QUST",
+    100,
+    "60b7772d2be9fd593b2caf11c9decf18964ea8ea7fe0b14b0889f182665b455b",
+    "c50e147dcd507899d896194b6b5694e0ffcc2bef5144feb004390972012c1318",
+    "여섯 개의 웨스트 윌드 곰 송곳니를 톨리 에델레드에게 주었고 그는 답례로 마법이 깃든 책를 나에게 주었다."
+  ],
+  "Oblivion.esm/00085482.CNAM.1": [
+    "QUST",
+    20,
+    "605e0fb412fd15c39d35bf9afd0a617e014ddcb9bc3d8a54e2bac796c59ff80a",
+    "e791050bc6f972996cb1b3f0953df17fa635bd778bb6601383397f246ab59947",
+    "코롤에 있는 새로 산 집에 도착해 보니, 가구가 좀 필요할 것만 같다. 북부 상품 거래점의 시드-니우스에게서 구입할 수 있을 것이다. "
+  ],
+  "Oblivion.esm/0003571A.CNAM.1": [
+    "QUST",
+    20,
+    "fa2cd6c151f55bda1eccb767f9bf38b3fd752e7abf6c55b78ccddd5260a418a5",
+    "08db055c1bcf24e5f39069a5b7e43d5f444134935eac59a21a5a0b657c4da646",
+    "러그덤프 영주의 딸이 돌을 주우러 나갔다. 영주는 영지 동쪽에 사는 오거 무리가 딸을 납치한 건 아닌지 걱정하고 있다. 딸을 찾아 데려와야 한다."
+  ],
+  "Oblivion.esm/00034E14.CNAM.0": [
+    "QUST",
+    10,
+    "911e71c9f2480366635029db0ccfdc0f0a18ecaf1a3d27c47182966ef90957a2",
+    "be41aca7d1a3964d14eba180ff9b7187309b8b03472641a5666c3531d96ee10c",
+    "마법사 지팡이를 만들 나무를 구하려면 임페리얼 시티 북동쪽, 웰스프링 동굴 인근의 작은 숲을 찾아야 한다."
+  ],
+  "Oblivion.esm/000224D8.CNAM.11": [
+    "QUST",
+    80,
+    "545b204e4ffa4478e617e0a844ae276d6aa4a8e1f99f4a75884e6493691cf9b6",
+    "8bc39ff2a362bd8bbd0b84865216ee984f360b075e45b035abf98529126316cb",
+    "사블리안 마티우스와 그의 부하들을 도와 남쪽 광장을 탈환했다. 다음에 어떻게 움직일지 사블리안과 이야기해 봐야겠다."
+  ],
+  "Knights.esp/01002AD5.NAM1.0": [
+    "INFO",
+    -1,
+    "b06244038283033ba741229d98b959b84d9b6f71154872afdde27319da4bfc8b",
+    "bc866a61cbbe06e0798677300d52003b9279e20c2195b2b890650807512f4f32",
+    "이것이 제가 아는 전부입니다. 말씀드린 대로, 제 믿음은 약했습니다. 시험을 이해하지 못했고, 건너려고 할 때마다 발판에서 떨어졌습니다."
+  ],
+  "Knights.esp/01002AD5.NAM1.2": [
+    "INFO",
+    -1,
+    "8c381819433cacd38af3f7777bfc09a4a0fc3bd23b50dfe19c0f13020bc6de7d",
+    "86bfa3ffecba95415605c281b27d41eb3845972e7e5c2fd1f028ecdf64314ff8",
+    "철퇴를 찾으려면 레이야윈 대성당으로 가십시오. 지하 묘실의 성소에서 무릎을 꿇고, 나인 디바인을 향한 믿음으로 우리 모두를 구해 주십시오."
+  ],
+  "Oblivion.esm/00038A80.NAM1.1": [
+    "INFO",
+    -1,
+    "a2282127bdb7b270bdca866e2224bbee79cadcb17e09fd6699c903adc0779e96",
+    "8476ec81d50996c666f8cdfc18e3bac03c53e698a098b3cbf6670cc447f564e2",
+    "무기는 칼집에 넣고, 예의를 지켜 주시오."
+  ],
+  "Oblivion.esm/000146C8.NAM1.3": [
+    "INFO",
+    -1,
+    "917f36e02c2372971a70807188efc00dc0ca3821df4cbc8e7f2dae86a7923f4f",
+    "f6e4e1f97ec298b62bb78b6e108cd75b7c10277502784598f87a367720f5eb91",
+    "그분이 목걸이를 손에 넣으면 힘이 더욱 강해질 걸세. 트레이븐은 감히 맞서지도 못하겠지. 안타깝지만 자네는 아예 서 있지도 못할 테고."
+  ],
+  "Oblivion.esm/00013385.NAM1.3": [
+    "INFO",
+    -1,
+    "7aea3e40c20d704657642d794baf57c1e05ee957064682a280edd41b119e6870",
+    "d51d4bb980613c2994a40302ccc2466f9e64ccb952208ce6862318abf4b2d40a",
+    "가셔야 할 곳은 던루트 동굴이에요, 친구. 정말 대단한 곳이죠."
+  ],
+  "Oblivion.esm/00023676.NAM1.0": [
+    "INFO",
+    -1,
+    "4b92108cf30699aeef25ef0ad69985ffe7345c1c95de52576f460176715f4c31",
+    "e8e822c6318e1f30afce1f46d6d17db9bea04683f7185822eb85606201dbd004",
+    "날 안 돕겠다고? 네가 가장 필요한 지금 날 버리겠다는 거야?!"
+  ],
+  "Oblivion.esm/00023676.NAM1.1": [
+    "INFO",
+    -1,
+    "3991bf8bb6aa4e3d3cd467fdce49d6f23cc82d872d95be3e96f5fdbd21f97b11",
+    "ec79b127331ca944d79d51a9ed77fd608ab92f67b1ef38aa792db9194596fd7b",
+    "아니... 아니야. 이해해. 내 문제니까 내가 직접 해결해야지. 네 말이 맞아. 애초에 널 끌어들이지 말았어야 했어. 잘 가."
+  ],
+  "Oblivion.esm/0002D58A.NAM1.0": [
+    "INFO",
+    -1,
+    "49ce671e207d326deb7c6b9b213fa8aef8fe0bc1d670a90d684e396917920419",
+    "61e922bc04d21c8d029fec9868bcca2a44b039cf28ddc3dee90c1379bd40a449",
+    "이보시오, 난 당신을 잘 모르오. 내가 왜 도와줘야 하오?"
+  ],
+  "Oblivion.esm/0002D58A.NAM1.1": [
+    "INFO",
+    -1,
+    "e53716cf2e3b6c892e9c857cb0994eeba098f2eff46c0bc06a29366886ba8552",
+    "b18081ee01193d2159395b2ea7d7a24a42a0574e4649ff44d55de863c024afe3",
+    "그는 투명해졌소. 당신이라고 진보다 더 잘 찾아낼 수는 없을 거요. 그럼 실례하겠소."
+  ],
+  "Oblivion.esm/0003570F.NAM1.2": [
+    "INFO",
+    -1,
+    "88ce255bfcaff2deba47f7d443ac5c7cd3298fc52cb7e43d534adfa2080e9c69",
+    "bf2b9a3838768b8be4259973976c1208cd307f62129b819417169e6ab33f79a9",
+    "길드는 이제 내가 이끌던 때를 넘어섰네. 자네가 길드의 미래일세. 그 책임을 가볍게 여기지 말게. 행운을 비네. 아직 해야 할 일이 많을 테니."
+  ],
+  "Oblivion.esm/000677C8.NAM1.1": [
+    "INFO",
+    -1,
+    "9566cffe98bd3cdfc982db078558d88d3b811865c8835099602b93cf05d6efd6",
+    "9d08ef468689224f9fef02f7b169fcab248d0d811d245b72bea71426298278ac",
+    "저희 둘은 참 닮았네요. 제가 할 수 있는 일이라면 뭐든 기꺼이 도울게요."
+  ],
+  "Oblivion.esm/00009ADC.FULL.0": [
+    "NPC_",
+    -1,
+    "8c95d3fe5b15a7151277380dea8828a1c948e40616df0538389a449d67e01507",
+    "28a9085df57a482b6f4e20dc8198f73559e10b2db28e4e278e39a4f02f743874",
+    "습격자 군장"
+  ],
+  "Oblivion.esm/00009ADB.FULL.0": [
+    "NPC_",
+    -1,
+    "8c95d3fe5b15a7151277380dea8828a1c948e40616df0538389a449d67e01507",
+    "28a9085df57a482b6f4e20dc8198f73559e10b2db28e4e278e39a4f02f743874",
+    "습격자 군장"
+  ],
+  "Oblivion.esm/00009ADA.FULL.0": [
+    "NPC_",
+    -1,
+    "8c95d3fe5b15a7151277380dea8828a1c948e40616df0538389a449d67e01507",
+    "28a9085df57a482b6f4e20dc8198f73559e10b2db28e4e278e39a4f02f743874",
+    "습격자 군장"
+  ],
+  "Oblivion.esm/00009ABF.FULL.0": [
+    "NPC_",
+    -1,
+    "8c95d3fe5b15a7151277380dea8828a1c948e40616df0538389a449d67e01507",
+    "28a9085df57a482b6f4e20dc8198f73559e10b2db28e4e278e39a4f02f743874",
+    "습격자 군장"
+  ],
+  "Oblivion.esm/0003CD2B.FULL.0": [
+    "NPC_",
+    -1,
+    "8c95d3fe5b15a7151277380dea8828a1c948e40616df0538389a449d67e01507",
+    "28a9085df57a482b6f4e20dc8198f73559e10b2db28e4e278e39a4f02f743874",
+    "습격자 군장"
+  ],
+  "Oblivion.esm/00035FE1.FULL.0": [
+    "NPC_",
+    -1,
+    "8c95d3fe5b15a7151277380dea8828a1c948e40616df0538389a449d67e01507",
+    "28a9085df57a482b6f4e20dc8198f73559e10b2db28e4e278e39a4f02f743874",
+    "습격자 군장"
+  ],
+  "Oblivion.esm/00035FE0.FULL.0": [
+    "NPC_",
+    -1,
+    "8c95d3fe5b15a7151277380dea8828a1c948e40616df0538389a449d67e01507",
+    "28a9085df57a482b6f4e20dc8198f73559e10b2db28e4e278e39a4f02f743874",
+    "습격자 군장"
+  ],
+  "Oblivion.esm/00035FDF.FULL.0": [
+    "NPC_",
+    -1,
+    "8c95d3fe5b15a7151277380dea8828a1c948e40616df0538389a449d67e01507",
+    "28a9085df57a482b6f4e20dc8198f73559e10b2db28e4e278e39a4f02f743874",
+    "습격자 군장"
+  ],
+  "Oblivion.esm/00035FDE.FULL.0": [
+    "NPC_",
+    -1,
+    "8c95d3fe5b15a7151277380dea8828a1c948e40616df0538389a449d67e01507",
+    "28a9085df57a482b6f4e20dc8198f73559e10b2db28e4e278e39a4f02f743874",
+    "습격자 군장"
+  ],
+  "DLCBattlehornCastle.esp/01013429.FULL.0": [
+    "NPC_",
+    -1,
+    "7c2794e31aea03fbbeab39b90c9fa30fda10946975ee76f642478325186379e8",
+    "5261e14426cb9d5f5646b6da1b9e38463f4da1a15b5502b7f2ff64e1782ce837",
+    "습격자 전투마법사"
+  ],
+  "DLCBattlehornCastle.esp/0100D434.FULL.0": [
+    "DIAL",
+    -1,
+    "16a0c48cbd3dd048f010fc27ab5ba29cc08df59989987314c82d4f55b2fd72fb",
+    "f6789ac6f8ad8918cebf59f76e6efa5bb75afc3bd54eb54dbc3a0da096a75235",
+    "따라오세요."
+  ],
+  "DLCBattlehornCastle.esp/01011EE0.FULL.0": [
+    "DIAL",
+    -1,
+    "16a0c48cbd3dd048f010fc27ab5ba29cc08df59989987314c82d4f55b2fd72fb",
+    "f6789ac6f8ad8918cebf59f76e6efa5bb75afc3bd54eb54dbc3a0da096a75235",
+    "따라오세요."
+  ],
+  "DLCBattlehornCastle.esp/01011EE3.FULL.0": [
+    "DIAL",
+    -1,
+    "16a0c48cbd3dd048f010fc27ab5ba29cc08df59989987314c82d4f55b2fd72fb",
+    "f6789ac6f8ad8918cebf59f76e6efa5bb75afc3bd54eb54dbc3a0da096a75235",
+    "따라오세요."
+  ],
+  "DLCBattlehornCastle.esp/01011EE6.FULL.0": [
+    "DIAL",
+    -1,
+    "16a0c48cbd3dd048f010fc27ab5ba29cc08df59989987314c82d4f55b2fd72fb",
+    "f6789ac6f8ad8918cebf59f76e6efa5bb75afc3bd54eb54dbc3a0da096a75235",
+    "따라오세요."
+  ],
+  "DLCBattlehornCastle.esp/01011EE9.FULL.0": [
+    "DIAL",
+    -1,
+    "16a0c48cbd3dd048f010fc27ab5ba29cc08df59989987314c82d4f55b2fd72fb",
+    "f6789ac6f8ad8918cebf59f76e6efa5bb75afc3bd54eb54dbc3a0da096a75235",
+    "따라오세요."
+  ],
+  "DLCMehrunesRazor.esp/00035E74.FULL.0": [
+    "WEAP",
+    -1,
+    "0208e9eac293f91551083f79f062b909148d60b29986a7f202122824aa82fd0d",
+    "21f092256c0145df109302d087b52118547c6e9f9ab1ca109f46aeb1f958faf0",
+    "데이드라제 손도끼"
+  ],
+  "Oblivion.esm/00035E74.FULL.0": [
+    "WEAP",
+    -1,
+    "0208e9eac293f91551083f79f062b909148d60b29986a7f202122824aa82fd0d",
+    "21f092256c0145df109302d087b52118547c6e9f9ab1ca109f46aeb1f958faf0",
+    "데이드라제 손도끼"
+  ],
+  "Oblivion.esm/00069AED.FULL.0": [
+    "NPC_",
+    -1,
+    "871f8fb925f37dd5e116b06758586eb8455dd609a6259b6014599016b09598b6",
+    "e95214d22438d7706aa91895aebb23f01ad9f8ceb94bde471b6d7040974d064e",
+    "뱀파이어 성전사"
+  ],
+  "Oblivion.esm/00069AEC.FULL.0": [
+    "NPC_",
+    -1,
+    "871f8fb925f37dd5e116b06758586eb8455dd609a6259b6014599016b09598b6",
+    "e95214d22438d7706aa91895aebb23f01ad9f8ceb94bde471b6d7040974d064e",
+    "뱀파이어 성전사"
+  ],
+  "Oblivion.esm/00032642.FULL.0": [
+    "NPC_",
+    -1,
+    "871f8fb925f37dd5e116b06758586eb8455dd609a6259b6014599016b09598b6",
+    "e95214d22438d7706aa91895aebb23f01ad9f8ceb94bde471b6d7040974d064e",
+    "뱀파이어 성전사"
+  ],
+  "Oblivion.esm/00069AE9.FULL.0": [
+    "NPC_",
+    -1,
+    "1aafbfc3280905d59e510123fdaf33dba3b5d7bef9590ad558d7cba59f188eb8",
+    "bdd47c0c594dc207ef3447324c88488f38ddfc384441fd5d2a7940f16bbbd1fc",
+    "뱀파이어 음유시인"
+  ],
+  "Oblivion.esm/00069AE8.FULL.0": [
+    "NPC_",
+    -1,
+    "1aafbfc3280905d59e510123fdaf33dba3b5d7bef9590ad558d7cba59f188eb8",
+    "bdd47c0c594dc207ef3447324c88488f38ddfc384441fd5d2a7940f16bbbd1fc",
+    "뱀파이어 음유시인"
+  ],
+  "Oblivion.esm/0003264D.FULL.0": [
+    "NPC_",
+    -1,
+    "1aafbfc3280905d59e510123fdaf33dba3b5d7bef9590ad558d7cba59f188eb8",
+    "bdd47c0c594dc207ef3447324c88488f38ddfc384441fd5d2a7940f16bbbd1fc",
+    "뱀파이어 음유시인"
+  ],
+  "Oblivion.esm/00069AE3.FULL.0": [
+    "NPC_",
+    -1,
+    "5fa4a992cbe48c2975e4726a144b3ad7c535242588091f0f5cca34fe9bcfbdf5",
+    "7b17f066e3d257a3288b6c28f9a0dbcf2bd65c07e2847652fd07b517482d7ded",
+    "뱀파이어 궁수"
+  ],
+  "Oblivion.esm/00069AE2.FULL.0": [
+    "NPC_",
+    -1,
+    "5fa4a992cbe48c2975e4726a144b3ad7c535242588091f0f5cca34fe9bcfbdf5",
+    "7b17f066e3d257a3288b6c28f9a0dbcf2bd65c07e2847652fd07b517482d7ded",
+    "뱀파이어 궁수"
+  ],
+  "Oblivion.esm/00032645.FULL.0": [
+    "NPC_",
+    -1,
+    "5fa4a992cbe48c2975e4726a144b3ad7c535242588091f0f5cca34fe9bcfbdf5",
+    "7b17f066e3d257a3288b6c28f9a0dbcf2bd65c07e2847652fd07b517482d7ded",
+    "뱀파이어 궁수"
+  ],
+  "Oblivion.esm/000908B5.FULL.0": [
+    "NPC_",
+    -1,
+    "86a767ce85a3184065266caf79f768ed140101ec84841f895ff47ffc0e5e8e32",
+    "8b93e65715f718b724b110a5d994d61ca80f7ea00a659e579d0e61b080ebca29",
+    "검은 활 도적"
+  ],
+  "Oblivion.esm/000908B4.FULL.0": [
+    "NPC_",
+    -1,
+    "86a767ce85a3184065266caf79f768ed140101ec84841f895ff47ffc0e5e8e32",
+    "8b93e65715f718b724b110a5d994d61ca80f7ea00a659e579d0e61b080ebca29",
+    "검은 활 도적"
+  ],
+  "Oblivion.esm/000908B3.FULL.0": [
+    "NPC_",
+    -1,
+    "86a767ce85a3184065266caf79f768ed140101ec84841f895ff47ffc0e5e8e32",
+    "8b93e65715f718b724b110a5d994d61ca80f7ea00a659e579d0e61b080ebca29",
+    "검은 활 도적"
+  ],
+  "Oblivion.esm/000908B1.FULL.0": [
+    "NPC_",
+    -1,
+    "86a767ce85a3184065266caf79f768ed140101ec84841f895ff47ffc0e5e8e32",
+    "8b93e65715f718b724b110a5d994d61ca80f7ea00a659e579d0e61b080ebca29",
+    "검은 활 도적"
+  ],
+  "Oblivion.esm/000908B0.FULL.0": [
+    "NPC_",
+    -1,
+    "86a767ce85a3184065266caf79f768ed140101ec84841f895ff47ffc0e5e8e32",
+    "8b93e65715f718b724b110a5d994d61ca80f7ea00a659e579d0e61b080ebca29",
+    "검은 활 도적"
+  ],
+  "Oblivion.esm/000908AF.FULL.0": [
+    "NPC_",
+    -1,
+    "86a767ce85a3184065266caf79f768ed140101ec84841f895ff47ffc0e5e8e32",
+    "8b93e65715f718b724b110a5d994d61ca80f7ea00a659e579d0e61b080ebca29",
+    "검은 활 도적"
+  ],
+  "Oblivion.esm/000908AC.FULL.0": [
+    "NPC_",
+    -1,
+    "86a767ce85a3184065266caf79f768ed140101ec84841f895ff47ffc0e5e8e32",
+    "8b93e65715f718b724b110a5d994d61ca80f7ea00a659e579d0e61b080ebca29",
+    "검은 활 도적"
+  ],
+  "DLCMehrunesRazor.esp/01002D16.FULL.0": [
+    "NPC_",
+    -1,
+    "334a7e9f2a137c05b683815461f286545d754028c94f1a5b66ded298cb97d7f4",
+    "235227388d4e1db465b994337fd8f4dd01931a93a62fabd13dd3e6e9d8437f2c",
+    "뱀파이어 마법사"
+  ],
+  "Oblivion.esm/00069AFF.FULL.0": [
+    "NPC_",
+    -1,
+    "334a7e9f2a137c05b683815461f286545d754028c94f1a5b66ded298cb97d7f4",
+    "ac284c985bdb7e89960680e32b14b8face4d683d9f2324379e85ecf99adcd564",
+    "뱀파이어 마법사"
+  ],
+  "Oblivion.esm/00069AFE.FULL.0": [
+    "NPC_",
+    -1,
+    "334a7e9f2a137c05b683815461f286545d754028c94f1a5b66ded298cb97d7f4",
+    "ac284c985bdb7e89960680e32b14b8face4d683d9f2324379e85ecf99adcd564",
+    "뱀파이어 마법사"
+  ],
+  "Oblivion.esm/00069AEF.FULL.0": [
+    "NPC_",
+    -1,
+    "334a7e9f2a137c05b683815461f286545d754028c94f1a5b66ded298cb97d7f4",
+    "ac284c985bdb7e89960680e32b14b8face4d683d9f2324379e85ecf99adcd564",
+    "뱀파이어 마법사"
+  ],
+  "Oblivion.esm/00069AEE.FULL.0": [
+    "NPC_",
+    -1,
+    "334a7e9f2a137c05b683815461f286545d754028c94f1a5b66ded298cb97d7f4",
+    "ac284c985bdb7e89960680e32b14b8face4d683d9f2324379e85ecf99adcd564",
+    "뱀파이어 마법사"
+  ],
+  "Oblivion.esm/00032650.FULL.0": [
+    "NPC_",
+    -1,
+    "334a7e9f2a137c05b683815461f286545d754028c94f1a5b66ded298cb97d7f4",
+    "ac284c985bdb7e89960680e32b14b8face4d683d9f2324379e85ecf99adcd564",
+    "뱀파이어 마법사"
+  ],
+  "Oblivion.esm/0003264F.FULL.0": [
+    "NPC_",
+    -1,
+    "334a7e9f2a137c05b683815461f286545d754028c94f1a5b66ded298cb97d7f4",
+    "ac284c985bdb7e89960680e32b14b8face4d683d9f2324379e85ecf99adcd564",
+    "뱀파이어 마법사"
+  ],
+  "DLCMehrunesRazor.esp/01002D17.FULL.0": [
+    "NPC_",
+    -1,
+    "f0701e836d36867e0894dd557aa941ee4a985759e48fc84af65d3c776b70e08f",
+    "de9813fc8303f855e9ea86599b4d4ae621b30ad62ad4fad1a42cfbfd60f92e9b",
+    "뱀파이어 야만전사"
+  ],
+  "Oblivion.esm/00069AE7.FULL.0": [
+    "NPC_",
+    -1,
+    "f0701e836d36867e0894dd557aa941ee4a985759e48fc84af65d3c776b70e08f",
+    "415c3087ccd9f0f921ce0cb4d7d34d3b9f94e02cf16643cc01f193721f378e01",
+    "뱀파이어 야만전사"
+  ],
+  "Oblivion.esm/00069AE6.FULL.0": [
+    "NPC_",
+    -1,
+    "f0701e836d36867e0894dd557aa941ee4a985759e48fc84af65d3c776b70e08f",
+    "415c3087ccd9f0f921ce0cb4d7d34d3b9f94e02cf16643cc01f193721f378e01",
+    "뱀파이어 야만전사"
+  ],
+  "Oblivion.esm/00032641.FULL.0": [
+    "NPC_",
+    -1,
+    "f0701e836d36867e0894dd557aa941ee4a985759e48fc84af65d3c776b70e08f",
+    "415c3087ccd9f0f921ce0cb4d7d34d3b9f94e02cf16643cc01f193721f378e01",
+    "뱀파이어 야만전사"
+  ],
+  "Oblivion.esm/000C794B.FULL.0": [
+    "BOOK",
+    -1,
+    "f4eeeab28b6afe07e89115ad1562747ecbf3415cde0fe5776387ff9eaba3357f",
+    "1d53071156ea4d0037da74bc3fe6c7cd2f6912e1ed9e23994e8965a0401ee934",
+    "배달되지 않은 편지"
+  ],
+  "DLCSpellTomes.esp/010040EE.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "Oblivion.esm/00069ADB.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "Oblivion.esm/00069ADA.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "Oblivion.esm/0004B92E.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "Oblivion.esm/0004B92D.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "Oblivion.esm/0004B92C.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "Oblivion.esm/0004B92B.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "Oblivion.esm/0004B92A.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "Oblivion.esm/0004B929.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "Oblivion.esm/0004B928.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "Oblivion.esm/0004B909.FULL.0": [
+    "NPC_",
+    -1,
+    "e32fa0435843b9b41b9c1a4f02457df3e6eaf1931a6273ef5a595607b3ed9d34",
+    "821976e16d2e714fe77a9899747c872aa493a36127ff9d1de8e983588393567a",
+    "소환술사"
+  ],
+  "DLCThievesDen.esp/010083A9.FULL.0": [
+    "WEAP",
+    -1,
+    "d58183122122b07014d1768faf07a96fdc668806cb117218915adeb27674f821",
+    "3c417bf984a216512569790237a7f85e783d3a42b5d4a4353be993312d7ecd59",
+    "철 전투 망치"
+  ],
+  "DLCThievesDen.esp/010079B7.FULL.0": [
+    "DIAL",
+    -1,
+    "1eb2a5a8b9a284fd9935fa1d8e28282265ad8db6e8f39d85df1087f4f9bc772d",
+    "730a9e086713ff87a8b37d3178e28d75da84fdde11dfd46250d8da9bf789de07",
+    "벌금과 현상금을 내 줘"
+  ],
+  "DLCThievesDen.esp/0100889E.FULL.0": [
+    "DIAL",
+    -1,
+    "661a52da80ed7b03c5a9b751f12ed8a9d15c8d4f3a76906c7326a48cea94c512",
+    "178d15dc5770d8c8b35cb11f9fa60baaab5d6601b158ff924209fb3012861e66",
+    "내 벌금을 내겠어."
+  ],
+  "DLCThievesDen.esp/0100889F.FULL.0": [
+    "DIAL",
+    -1,
+    "8faae7229f460136559f42dba4e0e25341344fec06e15684ee89c2352f710e11",
+    "48a8e7e760e060008036b80d596a9acb1576fb4a3a410b7ce0a6bcd0fe6ba959",
+    "내 일은 내가 해결하겠다."
+  ],
+  "Oblivion.esm/000653F7.FULL.0": [
+    "ARMO",
+    -1,
+    "fe88aebc8cd3e003a55d6b21bed5e8faab96cf86361f557ec175e449487e4c7d",
+    "318063c52e04a9853fbfa7c6b50623261084cbfaa16dff1c64cdb59ae1ba3437",
+    "제국 경비병 방패"
+  ],
+  "Knights.esp/01000EAE.FULL.0": [
+    "ARMO",
+    -1,
+    "6759db65fed4f0aa1d6136de5c787ad5cdd23c7a16235030592530e7449202db",
+    "1ce841848a2f6330884f4bc933e2848c0f1ce423f5175e3476df16cc6f8d7d26",
+    "성기사의 흉갑"
+  ],
+  "Knights.esp/01000F3C.FULL.0": [
+    "WEAP",
+    -1,
+    "c051baa5ba80b1714d4a9f5879d050038229b390223ae5a50eb17b7f0e7dbf0e",
+    "2fee5644dadb8b948812c25fc7646a75312c491dedaca5ec0e4d877765d9c7bc",
+    "아카비리 카타나"
+  ],
+  "Oblivion.esm/000977C9.FULL.0": [
+    "WEAP",
+    -1,
+    "c051baa5ba80b1714d4a9f5879d050038229b390223ae5a50eb17b7f0e7dbf0e",
+    "2fee5644dadb8b948812c25fc7646a75312c491dedaca5ec0e4d877765d9c7bc",
+    "아카비리 카타나"
+  ],
+  "Oblivion.esm/00091AA5.FULL.0": [
+    "DIAL",
+    -1,
+    "e67458f612ae601c9954877de0178c3fd47b0237d2b8ca62af443c3b98e59501",
+    "52c6c3d80c18fae1d3d5db46caa97e1e6b9d3a116e9e206e49ab260098f49a4d",
+    "여기서 뭐 하고 있소?"
+  ],
+  "Oblivion.esm/00030015.FULL.0": [
+    "DIAL",
+    -1,
+    "c4dc542b511fd74f401665a02dd5a20cf41cebd16daa6a7f78ddfbcce88239fe",
+    "9a57a18f3ccee4aeee80ee53cdf7c539a61b7f84d1bbf639d2f94585462c1052",
+    "무슨 일이 생겼지?"
+  ],
+  "Oblivion.esm/00081CA5.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/00081CA4.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/00081CA3.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/00081CA2.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/00081CA1.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/00081CA0.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/00080EE3.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/0007EB14.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/0007EB13.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/0007EB12.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/0007EB11.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/0007EB10.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/0007A003.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/00061CFC.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/000414F8.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/000414F3.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/000414F0.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/000414ED.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/000414EA.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/0004121D.FULL.0": [
+    "ARMO",
+    -1,
+    "e5628e824eaa4c0126cc9bd50b2aa8222211741ccb96667f2ee3852626eb65be",
+    "5ba5f5525ff19d29e2b8266db3423ce3c45d9c961e546ca7688cf6f631434da0",
+    "다크 세듀서 투구"
+  ],
+  "Oblivion.esm/00080EE5.FULL.0": [
+    "ARMO",
+    -1,
+    "f511b186784a4a42694a5be85f7efee6621334d7cb7bc4c4e8b5555429cf6a97",
+    "08303438d27e7d43c621ebcc390a367856292feac4483acd29559358ac3b40ac",
+    "다크 세듀서 엘리트 투구"
+  ],
+  "Oblivion.esm/0001F474.FULL.0": [
+    "ARMO",
+    -1,
+    "dbf279c298d18895fc725869db5a4c7f206ba7f774d990359d6461328403e63e",
+    "fc66bc1718d5f376fb4cefc5552cd4bd3d50fa2b49fdf11921e49d76be9b4866",
+    "광기의 건틀릿"
+  ],
+  "Oblivion.esm/0001F43C.FULL.0": [
+    "ARMO",
+    -1,
+    "dbf279c298d18895fc725869db5a4c7f206ba7f774d990359d6461328403e63e",
+    "fc66bc1718d5f376fb4cefc5552cd4bd3d50fa2b49fdf11921e49d76be9b4866",
+    "광기의 건틀릿"
+  ],
+  "Oblivion.esm/00016CC0.FULL.0": [
+    "ARMO",
+    -1,
+    "070a91ea48ecd416b5e0d769974cc023760e65b0ad1e69952d1a7be817b94260",
+    "0353227862c6980b85d9938360ee998a7fcbaf950d0447d1e118cf72de28bffd",
+    "훌륭한 호박석 각반"
+  ],
+  "Oblivion.esm/000C49C4.FULL.0": [
+    "ARMO",
+    -1,
+    "055da6f94022157f59eba618a84e4c4f4a04bcb01e944fd32a23d34c87b5513b",
+    "9264c04839472a9f2c033f4d140d7b8cb0fee50ad6c4db003e402f8a64263610",
+    "크바치 흉갑"
+  ],
+  "Oblivion.esm/000C49C3.FULL.0": [
+    "ARMO",
+    -1,
+    "055da6f94022157f59eba618a84e4c4f4a04bcb01e944fd32a23d34c87b5513b",
+    "9264c04839472a9f2c033f4d140d7b8cb0fee50ad6c4db003e402f8a64263610",
+    "크바치 흉갑"
+  ],
+  "Oblivion.esm/000C49C2.FULL.0": [
+    "ARMO",
+    -1,
+    "055da6f94022157f59eba618a84e4c4f4a04bcb01e944fd32a23d34c87b5513b",
+    "9264c04839472a9f2c033f4d140d7b8cb0fee50ad6c4db003e402f8a64263610",
+    "크바치 흉갑"
+  ],
+  "Oblivion.esm/000C49C1.FULL.0": [
+    "ARMO",
+    -1,
+    "055da6f94022157f59eba618a84e4c4f4a04bcb01e944fd32a23d34c87b5513b",
+    "9264c04839472a9f2c033f4d140d7b8cb0fee50ad6c4db003e402f8a64263610",
+    "크바치 흉갑"
+  ],
+  "Oblivion.esm/000C49C0.FULL.0": [
+    "ARMO",
+    -1,
+    "055da6f94022157f59eba618a84e4c4f4a04bcb01e944fd32a23d34c87b5513b",
+    "9264c04839472a9f2c033f4d140d7b8cb0fee50ad6c4db003e402f8a64263610",
+    "크바치 흉갑"
+  ],
+  "Oblivion.esm/000C49BF.FULL.0": [
+    "ARMO",
+    -1,
+    "055da6f94022157f59eba618a84e4c4f4a04bcb01e944fd32a23d34c87b5513b",
+    "9264c04839472a9f2c033f4d140d7b8cb0fee50ad6c4db003e402f8a64263610",
+    "크바치 흉갑"
+  ],
+  "Oblivion.esm/00043F76.FULL.0": [
+    "BOOK",
+    -1,
+    "e01670e4567834b0a55b36b454e781568cbd2e9c664523ecd93213f5665cbf8f",
+    "392153c38958d22b5ddedbbbce270a9ca5ee157b0915782ab020e0c47f5d27fe",
+    "펠라기우스의 광기"
+  ],
+  "Oblivion.esm/000CD31E.FULL.0": [
+    "BOOK",
+    -1,
+    "df7fa9a1a0c566b420735318f440784a5471a9c7954d631aa55d77ed0e91b991",
+    "4c24ea970fb097ea594a03e84a9aa6328e55a8da199cba70beac49fa878644ef",
+    "엘더 스크롤"
+  ],
+  "Oblivion.esm/0006DDA1.FULL.0": [
+    "BOOK",
+    -1,
+    "8b4b5a77bdb02f0d2651a7399d3a2c390014e5295fb0326f8f70c71efd0aa06a",
+    "0555cfbae169bbaacf7a818f03339db559333d1a02aec905e107c43be2f25e74",
+    "주문 제작 지침서"
+  ],
+  "Oblivion.esm/00154CDD.FULL.0": [
+    "BOOK",
+    -1,
+    "8568cbf12e72deca43a608c66bc524560461467c7047879957c23e51d6e3c75f",
+    "77569374172f880648be090017f4511f5a7176df1903c57488ccc277f94efa94",
+    "구매 목록"
+  ],
+  "Oblivion.esm/000624DB.FULL.0": [
+    "BOOK",
+    -1,
+    "cd94b90a0ab8de7492a221ae1c8fda84b0363dd03507e4f11ae5540201aa24aa",
+    "204de3e922e5c244b99c7166e62330cfd8d7b447a73c936c3bc878f6dc091950",
+    "메이지 길드에 보내는 편지"
+  ],
+  "Oblivion.esm/000624D4.FULL.0": [
+    "BOOK",
+    -1,
+    "cd94b90a0ab8de7492a221ae1c8fda84b0363dd03507e4f11ae5540201aa24aa",
+    "204de3e922e5c244b99c7166e62330cfd8d7b447a73c936c3bc878f6dc091950",
+    "메이지 길드에 보내는 편지"
+  ],
+  "Oblivion.esm/000104CB.FULL.0": [
+    "MISC",
+    -1,
+    "9e04be99d38453ccf095795952b6617584af6c120c15e27f0f55d9bb31ccab03",
+    "548ccf90082506c1182a752577a55835b5d54e1c9b4c4c7c76a4a97ea00e7e3e",
+    "돌 머그잔"
+  ],
+  "Oblivion.esm/00023D61.FULL.0": [
+    "MISC",
+    -1,
+    "aa42061fb889179173965ab7390151eea104d9a319ab1e36070502374d6f21cd",
+    "d78fd7d69126a11c0154d8c90b1fdc0c7b9e9514fbf5e2f9b2760015eaafbabd",
+    "잉크병"
+  ],
+  "Oblivion.esm/000781DA.FULL.0": [
+    "MISC",
+    -1,
+    "8ead7a2567d2a4b1bb9179b4c5a2e6d5c0f79797880d173b1a4aa0433e97ee9a",
+    "f02551ea88810f64e130056a17f87ce213bb2f4f751d5e8c3dc2a995dfbae63e",
+    "깃펜"
+  ],
+  "Oblivion.esm/0008E331.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "9e41d0a8fb9c75cc82d360cf7256bebd8c30485c8e9d189124f8a015bf83d00f",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/0008E330.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "9e41d0a8fb9c75cc82d360cf7256bebd8c30485c8e9d189124f8a015bf83d00f",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/0008E32F.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "9e41d0a8fb9c75cc82d360cf7256bebd8c30485c8e9d189124f8a015bf83d00f",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/0008E32E.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "9e41d0a8fb9c75cc82d360cf7256bebd8c30485c8e9d189124f8a015bf83d00f",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/0008E32D.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "9e41d0a8fb9c75cc82d360cf7256bebd8c30485c8e9d189124f8a015bf83d00f",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/00077B47.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "ba7bd1e5a1e65901b7df8250d1f04b2c3c1a7bc277a99deaf6644549d5eb2a0d",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/00077B46.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "ba7bd1e5a1e65901b7df8250d1f04b2c3c1a7bc277a99deaf6644549d5eb2a0d",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/000696A1.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "ba7bd1e5a1e65901b7df8250d1f04b2c3c1a7bc277a99deaf6644549d5eb2a0d",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/00069682.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "ba7bd1e5a1e65901b7df8250d1f04b2c3c1a7bc277a99deaf6644549d5eb2a0d",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/0005EE23.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "4ff341fe9cc93aeb9156188206c515cee58796c953c31e1253740bee563b869a",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/0005E236.FULL.0": [
+    "WEAP",
+    -1,
+    "6b3323f5e51326794730ec3a679e470e1ff2db1c4f52d625698f22746cda5514",
+    "ba7bd1e5a1e65901b7df8250d1f04b2c3c1a7bc277a99deaf6644549d5eb2a0d",
+    "수정 지팡이"
+  ],
+  "Oblivion.esm/0007D43A.FULL.0": [
+    "WEAP",
+    -1,
+    "1128033281c8a08ddd788746b7e874b5e2245d4e8bf2b0c6ee7c0c90be16f51c",
+    "92e1789648a9cd5ac822842fc3f226d0aca86ee9f1aa9cdbfb0b1894ef3a6d74",
+    "다운팽 슈페리어"
+  ],
+  "Oblivion.esm/0006D62A.FULL.0": [
+    "WEAP",
+    -1,
+    "241e9643950a027204ebe73bf02ff9910284c5915dee6b3a3b56a782eb430502",
+    "20f9de1c774770e7f19657cf18c4b1e986d935b6f69280daba42bbc121c8ce6f",
+    "광기의 활"
+  ],
+  "Oblivion.esm/0006D628.FULL.0": [
+    "WEAP",
+    -1,
+    "241e9643950a027204ebe73bf02ff9910284c5915dee6b3a3b56a782eb430502",
+    "20f9de1c774770e7f19657cf18c4b1e986d935b6f69280daba42bbc121c8ce6f",
+    "광기의 활"
+  ],
+  "Oblivion.esm/000733DA.FULL.0": [
+    "WEAP",
+    -1,
+    "4dc1763b2fe1ae16c21ea00fa169c78b6326072d92a3d1f3989d03e69ffe0d0c",
+    "a53c13630060c1bb2f4a84fac2063352d88f2486be63aaa585edbc7f25aa3052",
+    "은제 활"
+  ],
+  "Oblivion.esm/000732DE.FULL.0": [
+    "WEAP",
+    -1,
+    "c673576807f72ac5f605b1452b2acf9905d2205e37513c45ff2f3a0e2939c366",
+    "755c62d34efff7f539a2dfbe60c563b213ccb0cc73f29b0e116d50f558caa8ab",
+    "에보니 장검"
+  ],
+  "Oblivion.esm/000B0705.FULL.0": [
+    "WEAP",
+    -1,
+    "0f1616acbda552dca3b5d50a9dd6f2bb50a18e9f2c1c224577536f3a31c74479",
+    "468eecd025c188a58774accabdbc915a123854391801af89b4a063b360cd521a",
+    "냉기의 장검"
+  ],
+  "Oblivion.esm/000977D2.FULL.0": [
+    "WEAP",
+    -1,
+    "be0ab936e9c24ec279cb9298f79a4de7c96a0820567de0023c4e01d17bb42883",
+    "6ef1207209a8a1e42da95a34d7c93c4d698eb7c517eecafce967242ca6f8728e",
+    "은제 전투도끼"
+  ],
+  "Oblivion.esm/00025221.FULL.0": [
+    "WEAP",
+    -1,
+    "be0ab936e9c24ec279cb9298f79a4de7c96a0820567de0023c4e01d17bb42883",
+    "75539c585f553ec27cc8843947bf1369f37ac96351b04fcdb2e1aad9152a3298",
+    "은제 전투도끼"
+  ],
+  "Oblivion.esm/000977C7.FULL.0": [
+    "WEAP",
+    -1,
+    "bbb077d88b5940fd24385b2cf332effe1ba28945d4b9daccd3f1726bdc7625b0",
+    "aab967c8d1a68f1313ec67c573b6f0e1498e04d5235bc47945e58d8d6dbf1a48",
+    "은제 장검"
+  ],
+  "Oblivion.esm/0002521F.FULL.0": [
+    "WEAP",
+    -1,
+    "bbb077d88b5940fd24385b2cf332effe1ba28945d4b9daccd3f1726bdc7625b0",
+    "6a795242ecfaf2a32455bb59ffd7d93afc30e8fa0a4ef72a5b04145bac03c22f",
+    "은제 장검"
+  ],
+  "Oblivion.esm/000977C4.FULL.0": [
+    "WEAP",
+    -1,
+    "6792e6ee6e3e9d527a924b4ce18cfd14a88a271d3eb8f231b480428794d6e57a",
+    "46fb9c9e16f217efa1a6f6c5d2a1d8c25ad3472cc2e581cef747374a1a2040a3",
+    "은제 철퇴"
+  ],
+  "Oblivion.esm/00041511.FULL.0": [
+    "NPC_",
+    -1,
+    "87f94ea0928f3d5839de68a2e646bfdc3d23cb4ab0f86e82c840721439011b27",
+    "6177ac8380c695237637aa59efde8726a9c0a845ab6ffdf994faabd5d109dadd",
+    "다크 세듀서 마법사"
+  ],
+  "Oblivion.esm/00016B33.FULL.0": [
+    "DIAL",
+    -1,
+    "eb6f05700a2ef0ecac3ada96b34e5da868308ad4e9c7dff22479edf5b1630611",
+    "406156451f8efdb598996bd74055628050c0528ed923151fd65e9399443435d7",
+    "딜로라"
+  ],
+  "Oblivion.esm/0018ABCC.FULL.0": [
+    "DIAL",
+    -1,
+    "6b763e07e43b05300a14a1d6ffedb2cc9e4eb52601f643361eef3876507fb564",
+    "1eaa74f0ee02bb43aad05753b4fe18ef89932844287041f795a333ba4c3064b9",
+    "무덤탐색자 레이린"
+  ],
+  "Oblivion.esm/00002DBF.FULL.0": [
+    "DIAL",
+    -1,
+    "53b64161a9f12bb006d5c445720fb3da278ef889109ed5e84d32e812d8002b56",
+    "7672af1dd91139f8a6da49a9661ffbec1f5504272daed02e6e7c6de9ad48caca",
+    "타르-미나"
+  ],
+  "Oblivion.esm/000091B9.FULL.0": [
+    "DIAL",
+    -1,
+    "8ea1bde71f7d6335c2b8c917758602f648356603277e6fbede1a474976489473",
+    "f04f7b475cbe02bee9383384324d2f629128c8cde3cab31a810dde8727036fa2",
+    "비엔 아멜리온"
+  ],
+  "Oblivion.esm/00033F06.FULL.0": [
+    "DIAL",
+    -1,
+    "c38ce8058496ae91dff1ef952194d2fe1798ceeaf22d5802471946ac3d13e762",
+    "fbddae11f1d0ee5698caa058243a50e564363269472d3d43fffdf857617b729f",
+    "외로운 파수꾼"
+  ],
+  "Oblivion.esm/00026092.FULL.0": [
+    "DIAL",
+    -1,
+    "af70cbd005c5d895c045c1196cd8115f729b618a8e097ae590bf6bc4db371ae0",
+    "6680eaf773cd32c8fd0b848f424ced6dde978c30a5beb8c36aad9393a42e9718",
+    "멜루스 페틸리우스"
+  ],
+  "Oblivion.esm/0001EB90.FULL.0": [
+    "DIAL",
+    -1,
+    "df260f33a5d13f2ca0b7dc5815bafb8da9ca8183d7ea375bbe8b1968e2b81c28",
+    "0fa0a66c97fd9117fb86639f03d664d8e6912cbbad8f12740e436c25e7bb4525",
+    "니반 달빌루"
+  ],
+  "Oblivion.esm/0001EBA4.FULL.0": [
+    "DIAL",
+    -1,
+    "cf7b83b38ee1b23a067d445a8599b4640f799cd46539bf258b9488cfb3c3d189",
+    "dda1cd98d342b640c8b87f2869f5c0de6918ccf10b863f46bb0d8ae3a7c6f164",
+    "드라드 경"
+  ],
+  "Oblivion.esm/00035F2F.FULL.0": [
+    "DIAL",
+    -1,
+    "797c4341d60855926914054faa7c5d343fdd436a605ca8bce381ea5c0156e231",
+    "6909404b0440b213068f4c59217d7bea9b234c04b0c42180d8d366719826c005",
+    "이를라브 자롤"
+  ],
+  "Oblivion.esm/0003E072.FULL.0": [
+    "DIAL",
+    -1,
+    "702a9fc709be6bfada74625e6d5d659b559d5140147691eedfda9add5f2bcd72",
+    "2139110fbdc93cba8c1e2b7d7a03a52a4fad24121a69950f24647fd2b55c84dd",
+    "투린딜"
+  ],
+  "Oblivion.esm/00007DF9.FULL.0": [
+    "DIAL",
+    -1,
+    "1e56e9fe7415f4049b33b5bc1a18882f2dfe3198ef9edbe1e74ef0814175df9f",
+    "e9359211d74797248a782cce06a932466655c860b2df608116d70aa5ed89d7bc",
+    "아만티우스 알렉투스"
+  ],
+  "Oblivion.esm/00002E3E.FULL.0": [
+    "DIAL",
+    -1,
+    "9290bfb2f8945a08c804d3b19ae28d6d036052d0f0f5785ca5b04dcb7e5ef20c",
+    "41302800de46594f70e86bdb8569275fabd85903a53f68fc17eec5e2e03ee2bf",
+    "알리노르의 엘란테"
+  ],
+  "Oblivion.esm/0003568B.FULL.0": [
+    "DIAL",
+    -1,
+    "ca1f3ac60fd2017891682b5b8ba7c24a83d2ced81897b52c54fc0283d18e5d73",
+    "5e332f09fd225f9aa8bbb466894bd988e26bac35a0641bf5e10bd9175eccc6dc",
+    "아르베나 텔라스"
+  ],
+  "Oblivion.esm/0003566F.FULL.0": [
+    "DIAL",
+    -1,
+    "fb55f1f398b16efbd89898a369711af8d9fe9836f30f3da43e8761912580f227",
+    "8ebbb9db0cb178a073b6864a5d6bd376044c4ca7523b7aeea7af2c3719d835d0",
+    "메르카토르 호시두스"
+  ],
+  "Oblivion.esm/00016240.FULL.0": [
+    "DIAL",
+    -1,
+    "f8bacb1fdb685e63a8b03617ed999c7200d9f57f7b92c82ed8789334f2f13e6c",
+    "de4c04f5ba9898c79ca0a886f482a04aef6e8c11028a7c99d7b465cc72f732cf",
+    "메스레델"
+  ],
+  "Oblivion.esm/0001624A.FULL.0": [
+    "DIAL",
+    -1,
+    "f8bacb1fdb685e63a8b03617ed999c7200d9f57f7b92c82ed8789334f2f13e6c",
+    "de4c04f5ba9898c79ca0a886f482a04aef6e8c11028a7c99d7b465cc72f732cf",
+    "메스레델"
+  ],
+  "Oblivion.esm/000301C6.FULL.0": [
+    "DIAL",
+    -1,
+    "aa7b81b013672010ee19b0bacc4703e5dbf5a8c94891dae2709ecb79371f3566",
+    "17b3635d96db92281f24764381ce0adc7ddd07cc78f678fb9a97b481b4546ff3",
+    "레이븐 캐모런"
+  ],
+  "Oblivion.esm/0002D28C.FULL.0": [
+    "DIAL",
+    -1,
+    "eebec179947001b555421f2ba2f2c4d9ea5ba216a4b0c1432b73d219741312f1",
+    "4ab502c22991c4a1a9d160cf5f878d675805699f8a3de738c43320ea8cd49c97",
+    "에르토르"
+  ],
+  "Oblivion.esm/0002D758.FULL.0": [
+    "DIAL",
+    -1,
+    "e0f86fcb8b177fd35b7bbd1806daef0c6a0cc6d006012f74d809c427fb4547a8",
+    "eaacc0d0544624f21f84e3ab786b06d96166e4c97eeed58fa2ed2f94aee5bc0d",
+    "일라브 드랄고네르"
+  ],
+  "Oblivion.esm/0002D70A.FULL.0": [
+    "DIAL",
+    -1,
+    "0ae424c807b24abc4634d1f014489d09be33ed62f9f1e815dc6ffbe286548d71",
+    "89d2300db31c64add2c53a0a29f477073ef2442a037006928c8367804b87b85b",
+    "갈투스 프레비아"
+  ],
+  "Oblivion.esm/0002AE1D.FULL.0": [
+    "DIAL",
+    -1,
+    "bdbc23d3a543b7baef511636e699a0633c169525a63a35b7e1b023c38ce448a1",
+    "76d754dde725c8448d2d3ed33656a900391ddeb5cbf60f6d7e34add4e9fcc9b9",
+    "반투스 프렐리우스"
+  ],
+  "Oblivion.esm/0002AE1E.FULL.0": [
+    "DIAL",
+    -1,
+    "ae7f39a181b18159f9e531b10ce5742aacdddbe359e94ffef985c0dac54bd920",
+    "946523faf08a2d44c42fa1343a0dd6cd7428041df4b704458a64db9fb81addda",
+    "두복 그로-샤크"
+  ],
+  "Oblivion.esm/0002365B.FULL.0": [
+    "DIAL",
+    -1,
+    "edf8b603494fc1c6e12a9ffbdd8773f0ea6f7991926259dab412872ea17a7b29",
+    "963e4ffd31061a76fd0f560a015350fc45f64a6d76afea9444777b10655d593b",
+    "다비드 서릴리"
+  ],
+  "Oblivion.esm/0001DCB8.FULL.0": [
+    "DIAL",
+    -1,
+    "7c99e9c5dfee004c8fa7522a476c9131398f3c545ec6217ecaa733bb6840f51f",
+    "b13f393390cf59b635d2a183da28bbdb32c3761c052fb6d5f21bb80f607a054b",
+    "베르나데트 페넬레스"
+  ],
+  "Oblivion.esm/0001DC10.FULL.0": [
+    "DIAL",
+    -1,
+    "d872a2dfcdd0c77b5cc280d9ff786dcbe18b034f9676a47c42bc8c1e971dafa4",
+    "7e4d9fb98e467b5368cd7edd5b57b660b3294d7954d35c87d54c7fb6f10eb225",
+    "투티우스 섹스티우스"
+  ],
+  "Oblivion.esm/0000BF7A.FULL.0": [
+    "DIAL",
+    -1,
+    "a4cffb0b56e9f33f0e9aa962a92caad13462f850c087f921bd18b538c0f567d8",
+    "13f5c1768c9fbc1a9d080ef2c91ef1f0e32213026323fc201d5cd25aa20a9c34",
+    "셤 그로-야루그"
+  ],
+  "Oblivion.esm/00038A7F.FULL.0": [
+    "DIAL",
+    -1,
+    "109df91cf60fb3a60f04bb34d3f2e17f4c43807342a04220e855cd9d74d38203",
+    "b23bf645055820986e764d9d7da7decc2be6f5f95933007fa836d00320572063",
+    "우가크 그라-모가크"
+  ],
+  "Oblivion.esm/0002247E.FULL.0": [
+    "DIAL",
+    -1,
+    "b4ef2f114f44ef50061df8b9f80f79699351fae2898bddd5f87ee0d43b83c637",
+    "afbebe0e368ab5cdf986749de1d8744516d8b35efda6ec16ee2997ef6c0d8e48",
+    "사블리안 마티우스"
+  ],
+  "Oblivion.esm/00023E78.FULL.0": [
+    "DIAL",
+    -1,
+    "e068f82210e3736b0881cdb9c91f41bd930d3e828e05f8048040725eb05c1592",
+    "50d44046b0c2844155e2abed92b37c6e088f6bd2b53cdc4af35e422ef59c97ea",
+    "길버트 저메인"
+  ],
+  "Oblivion.esm/000247E5.FULL.0": [
+    "DIAL",
+    -1,
+    "aba55b2251da5760d61d4a68d68720dc9b3e8ee1d02a5e8d560b768fbea2d32d",
+    "069377192b8be44667dd86eb73e67ddabb14707990fa7ba5baa913fe6352b867",
+    "파이너 수사"
+  ],
+  "Oblivion.esm/00024108.FULL.0": [
+    "DIAL",
+    -1,
+    "81f65bbda2dfd0ea949cf79fb13170d05e2a0889bfc2c3739fbca2b35b01a11a",
+    "8ae6b7cafef61b7a283b8bc7d31ae476c45c685dd4077c1e67c0cff4a0b24b86",
+    "빌레나 던튼"
+  ],
+  "Oblivion.esm/000234A7.FULL.0": [
+    "NPC_",
+    -1,
+    "f5e522f4c23a2fc2b7303c26cf17e9caf61211817fd8fb4c696498b148cede4a",
+    "f01c5ab9a05258cc801a992e2e8b2760d1c85e779a8d5845afa47d8c69ef91bc",
+    "저주를 부르는 자 비트넬드"
+  ],
+  "Oblivion.esm/000289ED.FULL.0": [
+    "DIAL",
+    -1,
+    "f5e522f4c23a2fc2b7303c26cf17e9caf61211817fd8fb4c696498b148cede4a",
+    "82acbea3fa9af49239c76a048737af47e165bb3be35119135c698400f6d7ebed",
+    "저주를 부르는 자 비트넬드"
+  ],
+  "Oblivion.esm/00022486.FULL.0": [
+    "DIAL",
+    -1,
+    "57a54cdbc0e48d48f5c4b2fcc7b7896ce97fc4907f3d329965d3dc257ac4a7b8",
+    "b624da4d2152c162831d1c2fe38a35df5bdf6662d765b729b9784b0e5b590e2c",
+    "발루스 오딜"
+  ],
+  "Oblivion.esm/0002ACDA.FULL.0": [
+    "DIAL",
+    -1,
+    "57a54cdbc0e48d48f5c4b2fcc7b7896ce97fc4907f3d329965d3dc257ac4a7b8",
+    "b624da4d2152c162831d1c2fe38a35df5bdf6662d765b729b9784b0e5b590e2c",
+    "발루스 오딜"
+  ],
+  "Oblivion.esm/000319C4.FULL.0": [
+    "DIAL",
+    -1,
+    "198474c00db41929359467c6101ab99ebb0d90456622629b42df9fadaf904fc6",
+    "488fdb874935c00d9b284a36f46832ffc4943e0f0bc6b2ae2aebee1dfaa53486",
+    "고블린"
+  ],
+  "Oblivion.esm/00002D9D.FULL.0": [
+    "DIAL",
+    -1,
+    "66377ad8c36f737804c3284f9665b2a8ec3d11938bf0a98ab3d423392f5f82ed",
+    "613ce56a782867ec93cde7feea56b06e5024418f4747f91b3cdf050df252ea49",
+    "<아무 말도 하지 않는다.>"
+  ],
+  "Oblivion.esm/00002DA0.FULL.0": [
+    "DIAL",
+    -1,
+    "66377ad8c36f737804c3284f9665b2a8ec3d11938bf0a98ab3d423392f5f82ed",
+    "613ce56a782867ec93cde7feea56b06e5024418f4747f91b3cdf050df252ea49",
+    "<아무 말도 하지 않는다.>"
+  ],
+  "Oblivion.esm/00002DA3.FULL.0": [
+    "DIAL",
+    -1,
+    "66377ad8c36f737804c3284f9665b2a8ec3d11938bf0a98ab3d423392f5f82ed",
+    "613ce56a782867ec93cde7feea56b06e5024418f4747f91b3cdf050df252ea49",
+    "<아무 말도 하지 않는다.>"
+  ],
+  "Oblivion.esm/00002DA6.FULL.0": [
+    "DIAL",
+    -1,
+    "66377ad8c36f737804c3284f9665b2a8ec3d11938bf0a98ab3d423392f5f82ed",
+    "613ce56a782867ec93cde7feea56b06e5024418f4747f91b3cdf050df252ea49",
+    "<아무 말도 하지 않는다.>"
+  ],
+  "Oblivion.esm/00035DEB.FULL.0": [
+    "DIAL",
+    -1,
+    "66377ad8c36f737804c3284f9665b2a8ec3d11938bf0a98ab3d423392f5f82ed",
+    "613ce56a782867ec93cde7feea56b06e5024418f4747f91b3cdf050df252ea49",
+    "<아무 말도 하지 않는다.>"
+  ],
+  "Oblivion.esm/0001F415.FULL.0": [
+    "DIAL",
+    -1,
+    "869ce5286eb3e57eae49635f070cd24974e3250a29125fac55ddd55a178ee130",
+    "0fa529a78cf2dea5237fae553ee8d3fc526df66e02e969330946a120e309ca38",
+    "네. 준비됐소."
+  ],
+  "Oblivion.esm/000092C6.FULL.0": [
+    "DIAL",
+    -1,
+    "23ab9ff67401baa7009fcaff45547254404da03bc6aedba9cc61cb387915a728",
+    "bdee2c19c5948f22ea4698d980eb971fe28c768ae788ceb584406d54dc1141d7",
+    "[아무 말도 하지 않는다.]"
+  ],
+  "Oblivion.esm/0008583B.FULL.0": [
+    "DIAL",
+    -1,
+    "23ab9ff67401baa7009fcaff45547254404da03bc6aedba9cc61cb387915a728",
+    "bdee2c19c5948f22ea4698d980eb971fe28c768ae788ceb584406d54dc1141d7",
+    "[아무 말도 하지 않는다.]"
+  ],
+  "Oblivion.esm/0008583E.FULL.0": [
+    "DIAL",
+    -1,
+    "23ab9ff67401baa7009fcaff45547254404da03bc6aedba9cc61cb387915a728",
+    "bdee2c19c5948f22ea4698d980eb971fe28c768ae788ceb584406d54dc1141d7",
+    "[아무 말도 하지 않는다.]"
+  ],
+  "Oblivion.esm/0008583F.FULL.0": [
+    "DIAL",
+    -1,
+    "23ab9ff67401baa7009fcaff45547254404da03bc6aedba9cc61cb387915a728",
+    "bdee2c19c5948f22ea4698d980eb971fe28c768ae788ceb584406d54dc1141d7",
+    "[아무 말도 하지 않는다.]"
+  ],
+  "Oblivion.esm/00085A5D.FULL.0": [
+    "DIAL",
+    -1,
+    "23ab9ff67401baa7009fcaff45547254404da03bc6aedba9cc61cb387915a728",
+    "bdee2c19c5948f22ea4698d980eb971fe28c768ae788ceb584406d54dc1141d7",
+    "[아무 말도 하지 않는다.]"
+  ],
+  "Oblivion.esm/00085A60.FULL.0": [
+    "DIAL",
+    -1,
+    "23ab9ff67401baa7009fcaff45547254404da03bc6aedba9cc61cb387915a728",
+    "bdee2c19c5948f22ea4698d980eb971fe28c768ae788ceb584406d54dc1141d7",
+    "[아무 말도 하지 않는다.]"
+  ],
+  "Oblivion.esm/0008603F.FULL.0": [
+    "DIAL",
+    -1,
+    "23ab9ff67401baa7009fcaff45547254404da03bc6aedba9cc61cb387915a728",
+    "bdee2c19c5948f22ea4698d980eb971fe28c768ae788ceb584406d54dc1141d7",
+    "[아무 말도 하지 않는다.]"
+  ],
+  "Oblivion.esm/00090789.FULL.0": [
+    "DIAL",
+    -1,
+    "23ab9ff67401baa7009fcaff45547254404da03bc6aedba9cc61cb387915a728",
+    "bdee2c19c5948f22ea4698d980eb971fe28c768ae788ceb584406d54dc1141d7",
+    "[아무 말도 하지 않는다.]"
+  ],
+  "Oblivion.esm/0009078C.FULL.0": [
+    "DIAL",
+    -1,
+    "23ab9ff67401baa7009fcaff45547254404da03bc6aedba9cc61cb387915a728",
+    "bdee2c19c5948f22ea4698d980eb971fe28c768ae788ceb584406d54dc1141d7",
+    "[아무 말도 하지 않는다.]"
+  ],
+  "Oblivion.esm/00013308.FULL.0": [
+    "DIAL",
+    -1,
+    "a7700a56086f054423bba189f2a6d5cd1855f7fd86d05e93b10002e5a55cf991",
+    "5c5ef2a1ec62c3208f1dd31dac4a36ac5f16b5d920a72094632feb09e246aa9c",
+    "이미 알고 있소."
+  ],
+  "Oblivion.esm/0002808F.FULL.0": [
+    "DIAL",
+    -1,
+    "e923e49cc5a5663d7a0830b7e52c5cfa5088c852042af639db78cdc572ce739b",
+    "7b7bcd9b2526b7d5dd839676e686c4d9f141701adb3b7e120a2f7fbf513e4184",
+    "상관하지 마."
+  ],
+  "Oblivion.esm/00015DF7.FULL.0": [
+    "DIAL",
+    -1,
+    "bf4c1325b2151bc1f0b5fb1b4d8287ec3d5f335d5b4391d78c6bb38b76c7963a",
+    "473d84be0c067ce5604408f22188868724bb9fb693e8df5c5282378582b6a154",
+    "한 푼 받으시죠, 거지."
+  ],
+  "Oblivion.esm/0001E063.FULL.0": [
+    "DIAL",
+    -1,
+    "48cf8171870c19944594e40f51bc76ba6274e2f88346f444298ca078c0687693",
+    "5fe2966a95a3f7504dc62605458d4da56417a32981cb1a2ccb343bbdc9bfecac",
+    "아니오, 안 되겠습니다."
+  ],
+  "Oblivion.esm/00022478.FULL.0": [
+    "DIAL",
+    -1,
+    "48cf8171870c19944594e40f51bc76ba6274e2f88346f444298ca078c0687693",
+    "5c13fc33f4dcb00444dabe487c91a539c3dca00320e0fb8b30d14303808bb34a",
+    "아니요, 그럴 생각 없습니다."
+  ],
+  "Oblivion.esm/00022477.FULL.0": [
+    "DIAL",
+    -1,
+    "70814c2d3e40914b799b69fceac4fe1b778d5d20c544b49c2b1484154cdce0f6",
+    "d3f4fe55efd0520f6c2bf531684d2817e6c79a6ac65048f64a3fe4f70ef462a8",
+    "준비됐습니다. 갑시다."
+  ],
+  "Oblivion.esm/00022AFF.FULL.0": [
+    "DIAL",
+    -1,
+    "6cf521869dfca50a3aebcfd15feddf253cd848a9bff99c69c2a46a33dd9a170f",
+    "3d7edd770cb35c5fa03da16310215af494459aad9f7805dfdddf0fc0e7979e10",
+    "준비되시면 저도 바로 갈 수 있습니다."
+  ],
+  "Oblivion.esm/000A31B5.FULL.0": [
+    "DIAL",
+    -1,
+    "6cf521869dfca50a3aebcfd15feddf253cd848a9bff99c69c2a46a33dd9a170f",
+    "7f38958923158f2ca9e891bc89a5d763fa4ffbce889a22f13a727080f8820167",
+    "네가 준비되면 난 언제든 출발할 수 있어."
+  ],
+  "Oblivion.esm/0004F21B.FULL.0": [
+    "DIAL",
+    -1,
+    "e9bdd5e0bb23eaec8ef6d4a96c5e60b0a1542b884d395e75472adf759970dd46",
+    "b6e0cfefe2b1373bc5da4974b87f9429c7cb77f6862970d1dbff3594400144cf",
+    "계속해 봐요."
+  ],
+  "Oblivion.esm/0002D40C.FULL.0": [
+    "DIAL",
+    -1,
+    "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+    "51ae5759df6ee3e3ac41404d11684248f25a417a5111af07b3a3ab60de9c82ea",
+    "아니, 지금 말고."
+  ],
+  "Oblivion.esm/0002DCF2.FULL.0": [
+    "DIAL",
+    -1,
+    "15889bd57858a4e43528bd86c7ef5c26771784a79cdfa8f2ab3a20188e14826e",
+    "7ed48edd12b436be3d89dc17663637a2c5119531683aec383906a4effb265f63",
+    "미식 던에게 죽음을!"
+  ],
+  "Oblivion.esm/0003E8EC.FULL.0": [
+    "DIAL",
+    -1,
+    "b0b30886787e77ef948bb05d5e59d641d5b4d78490c14395ec589c3f20a0a4f7",
+    "a8525a69b2fa913c70743df619fb15ca92ca54377aa5e396c7324b6f30284b2c",
+    "물어볼 게 있소."
+  ],
+  "Oblivion.esm/00084475.FULL.0": [
+    "DIAL",
+    -1,
+    "ddf8b3c22fb00140f71772bf1139601db0ea41397fda198903567c3878cd954a",
+    "280b490a3779920d2f3ffb0357658ad8343cdc9c6d77ec2ecc93803e4979b2f5",
+    "스크리바"
+  ],
+  "Oblivion.esm/00045F61.FULL.0": [
+    "DIAL",
+    -1,
+    "c534a9d685081e11e7616c1f7f82da4e52f9bd014cfeb457051061d210769c9c",
+    "41c27edad6d03785091bc9d2cc449437526992347a85e10cfc03aab613fce223",
+    "트레이너들에 대해 알려 주시오."
+  ],
+  "Oblivion.esm/000A78A9.FULL.0": [
+    "DIAL",
+    -1,
+    "4fcb8b80d2997cd4008e7bdd5718f86c9d7991ad53de3547ecd1d923886f7baa",
+    "8902d30a163663776d1da5964e0dc40141a3a2089824363a0d4d029d4612d591",
+    "밤그늘꽃"
+  ]
+}

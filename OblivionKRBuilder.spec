@@ -2,6 +2,7 @@
 from pathlib import Path
 tables = [
     'canonical_translation_v2.csv',
+    'reviewed_v128.json',
     'reviewed_dialogue_v125.json',
     'script_messages_v126.json',
     'canonical_ui_supplement_v1.csv',

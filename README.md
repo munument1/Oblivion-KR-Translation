@@ -1,4 +1,4 @@
-> 최신 본편 설치기: [v1.2.7](https://github.com/munument1/Oblivion-KR-Translation/releases/tag/v1.2.7). 언오피셜 패치 사용자는 Nexus의 UOP 3.5.9a-KR1.19 / USIP 1.6.2-KR1.15 / UODP 27-KR1.16을 함께 사용하세요. 자세한 변경은 [v1.2.7 릴리즈 노트](release_notes_v1.2.7.md)를 참조하세요.
+> 최신 본편 설치기: [v1.2.8](https://github.com/munument1/Oblivion-KR-Translation/releases/tag/v1.2.8). 언오피셜 패치 사용자는 Nexus의 UOP 3.5.9a-KR1.19 / USIP 1.6.2-KR1.15 / UODP 27-KR1.16을 함께 사용하세요. 자세한 변경은 [v1.2.8 릴리즈 노트](release_notes_v1.2.8.md)를 참조하세요.
 
 > **번역 데이터 주의:** `canonical_translation_v2.csv`에는 과거 초안이 혼재합니다. 신규 모드 번역 메모리로 직접 쓰지 마세요. [검수 출처 규칙](docs/translation_memory/README.md)을 따르세요.
 

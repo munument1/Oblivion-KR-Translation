@@ -258,6 +258,15 @@ def build(args):
             print(f"{name}: {report['messages']} script messages in {report['scripts']} scripts; "
                   f"{report['labels']} rank/marker names")
 
+        if args.csv.resolve() == (HERE / 'canonical_translation_v2.csv').resolve():
+            import reviewed_v128
+            for name in reports:
+                report = reviewed_v128.apply(source / name, output / name, edits / name)
+                if report:
+                    reports[name]['reviewed_v128'] = report
+                    reports[name]['output_sha256'] = report['output_sha256']
+                    print(f"{name}: {report['applied']} reviewed fields, skipped {report['skipped']}")
+
         shutil.copyfile(locations / 'location_validation.json', output / 'location_validation.json')
 
     ui_report = build_ui(HERE / 'assets/menus/strings.xml', output / 'menus/strings.xml')
