@@ -1,15 +1,12 @@
 name: Apply second source-verified dialogue review
+# One-time, SHA-pinned migration. Never run automatically on later releases.
 on:
-  push:
-    paths:
-      - 'scripts/apply_manual_canonical_review_round2.py'
-      - 'docs/translation_memory/manual_source_review_round2.json'
-      - '.github/workflows/manual-canonical-review-round2.yml'
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   apply:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -48,9 +45,11 @@ jobs:
           python - <<'PY'
           import subprocess
           s=subprocess.check_output(['git','diff','--numstat','--','canonical_translation_v2.csv'],text=True).strip()
-          a,d,_=s.split('\t')
-          if a!='2' or d!='2':
-            raise SystemExit('Unexpected canonical mutation: '+s)
+          # A verified output SHA in the preceding step also permits an idempotent no-op.
+          if s:
+            fields=s.split('\t')
+            if len(fields)!=3 or fields[:2]!=['2','2']:
+              raise SystemExit('Unexpected canonical mutation: '+s)
           PY
       - name: Commit narrow reviewed changes and QA reports
         run: |

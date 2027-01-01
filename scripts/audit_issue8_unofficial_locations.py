@@ -76,7 +76,9 @@ def run(baseline, current, released, outdir):
 if __name__=="__main__":
  p=argparse.ArgumentParser()
  p.add_argument("--baseline",type=Path,required=True)
+ p.add_argument("--current",type=Path,default=ROOT/"canonical_locations_v2.csv",
+                help="Target location snapshot (pin to v1.2.0 for historical audit)")
  p.add_argument("--released",type=Path,required=True)
  p.add_argument("--outdir",type=Path,required=True)
  args=p.parse_args()
- run(args.baseline,ROOT/"canonical_locations_v2.csv",args.released,args.outdir)
+ run(args.baseline,args.current,args.released,args.outdir)

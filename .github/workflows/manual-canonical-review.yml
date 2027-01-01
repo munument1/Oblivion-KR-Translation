@@ -1,15 +1,12 @@
 name: Apply two source-verified canonical semantic corrections
+# One-time, SHA-pinned migration. Never run automatically on later releases.
 on:
-  push:
-    paths:
-      - 'scripts/apply_manual_canonical_review.py'
-      - 'docs/translation_memory/manual_source_review_fixes.json'
-      - '.github/workflows/manual-canonical-review.yml'
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   review:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

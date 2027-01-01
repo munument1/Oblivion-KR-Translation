@@ -1,9 +1,6 @@
 name: Safe OCRP canonical Unicode reconciliation
+# One-time, SHA-pinned migration. Never run automatically on later releases.
 on:
-  push:
-    paths:
-      - 'scripts/sync_canonical_ocrp_unicode.py'
-      - '.github/workflows/canonical-ocrp-unicode-sync.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,6 +9,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   reconcile:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
